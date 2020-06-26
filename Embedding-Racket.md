@@ -33,7 +33,7 @@ All that said, here are the steps:
 1. `ln -s 7.7_CS Current`
 1. if "embed and sign" was chosen:
   `ln -s 7.7_CS A` (xcode is hard coded to sign the major version A, see above)
-1. `cp /path/to/Info.plist 7.7_CS/Resources`
+1. `cp /path/to/Info.plist 7.7_CS/Resources` ([Info.plist](files/Info.plist "Apple Info Plist"))
 1. `cd ..`
 1. `rm -f Racket`
 1. `ln -s Versions/Current/Racket`
