@@ -4,6 +4,7 @@ Each issue displayed here is labeled `good first issue` and is selected for its 
 
 * [Issues labeled `good first issue` in the Racket repository](https://github.com/racket/racket/contribute)
 * [Issues labeled `good first issue` in in Racket GitHub repositories](https://github.com/search?q=type:issue+org:racket+state:open+label:%22good+first+issue%22)
+* [Issues labeled `help wanted` in in Racket GitHub repositories](https://github.com/search?q=type:issue+org:racket+state:open+label:%22help+wanted%22)
 
 [Racket](https://github.com/racket/racket/contribute) | [typed-racket](https://github.com/racket/typed-racket/contribute) | [DrRacket](https://github.com/racket/drracket/contribute) | [math](https://github.com/racket/math/contribute) | [scribble](https://github.com/racket/scribble/contribute) | [rebellion](https://github.com/jackfirth/rebellion/contribute) | [web-server](https://github.com/racket/web-server/contribute) | [draw](https://github.com/racket/draw/contribute)
 
@@ -31,44 +32,12 @@ See also: [Typed Racket "Good first bugs"](https://github.com/racket/typed-racke
 ## NEW: Bugs from [[Racketeer Office Hours 2017 Task Ideas]]
 _Potential "Good first bugs"_
 
-racket
-- [https://github.com/racket/racket/issues/1653](https://github.com/racket/racket/issues/1653)
-- [https://github.com/racket/racket/issues/1636](https://github.com/racket/racket/issues/1636)
-- [https://github.com/racket/racket/issues/1463](https://github.com/racket/racket/issues/1463) (most of the detective work has already been done)
-- [https://github.com/racket/racket/issues/1400](https://github.com/racket/racket/issues/1400)
-- [https://github.com/racket/racket/issues/1342](https://github.com/racket/racket/issues/1342) (candidate solution exists, need to push it the rest of the way, and other potential directions)
+These are all now available via the links above. 
 
-pict
-- [https://github.com/racket/pict/issues/2](https://github.com/racket/pict/issues/2) (may be deep)
+_All been labeled as `good first issue` or `help wanted`(where `good fist issue` wasn't available)._
 
-db
-- [https://github.com/racket/db/issues/10](https://github.com/racket/db/issues/10) (move old-style logging to actual loggers, document topics, etc.)
 
-lazy
-- [https://github.com/racket/lazy/issues/3](https://github.com/racket/lazy/issues/3) (some (most?) of the detective work appears to be done)
-
-math
-- [https://github.com/racket/math/issues/2](https://github.com/racket/math/issues/2) (for someone well-versed in numerical analysis)
-
-draw
-- [https://github.com/racket/draw/issues/8](https://github.com/racket/draw/issues/8)
-
-plot
-- [https://github.com/racket/plot/issues/7](https://github.com/racket/plot/issues/7)
-- [https://github.com/racket/plot/issues/6](https://github.com/racket/plot/issues/6)
-
-rackunit
-- [https://github.com/racket/rackunit/issues/71](https://github.com/racket/rackunit/issues/71) (probably requires decent macro-fu)
-
-gui
-- [https://github.com/racket/gui/issues/32](https://github.com/racket/gui/issues/32)
-- [https://github.com/racket/gui/issues/16](https://github.com/racket/gui/issues/16) (cross-platform gui toolkit work)
-
-scribble
-- [https://github.com/racket/scribble/issues/112](https://github.com/racket/scribble/issues/112) (front end work)
-- [https://github.com/racket/scribble/issues/76](https://github.com/racket/scribble/issues/76)
-- [https://github.com/racket/scribble/issues/47](https://github.com/racket/scribble/issues/47)
-
+I like the bug: 
 
 
 
