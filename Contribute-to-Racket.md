@@ -11,9 +11,14 @@
 4. make a new branch, `git checkout -b my-edits`
 5. do edits
 6. rebuild documentation using `scribble colour.scrbl` or `raco pkg update gui`  
-7. commit changes, `git commit`
-8. push to the fork, `git push fork my-edits`
-9. create a pull request on GitHub
+7. always do the following:
+```
+raco pkg setup [package]
+raco test [package]
+```
+8. commit changes, `git commit`
+9. push to the fork, `git push fork my-edits`
+10. create a pull request on GitHub
 
 If you are new to GitHub, the following GitHub documentation is helpful;
 
