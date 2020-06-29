@@ -66,6 +66,9 @@ Repositories not listed below are managed by *clements*.
  - **racket/profile**
  - **stamourv/optimization-coach**
 
+*[@alex-hhh](https://github.com/alex-hh)*
+ - **racket/plot**
+
 
 ## Listing by repository
 
@@ -119,5 +122,6 @@ Repositories not listed below are managed by *clements*.
  - **racket/web-server** is managed by *jay*
  - **racket/wxme** is managed by *mflatt*
  - **stamourv/optimization-coach** is managed by *stamourv*
+ - **racket/plot** is managed by *[@alex-hhh](https://github.com/alex-hhh)*
 
 All repositories not listed above are managed by *clements*
