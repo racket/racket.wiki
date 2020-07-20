@@ -1,39 +1,35 @@
-This is the master copy of the history updates and testing checklist for Racket releases. Edit this version to add testing responsibilities or to include the commands used to run listed tests.
-
-A copy of this checklist for the current release in progress is at [[Release-Checklist-7.7]]. That page is edited when testing items are completed.
-
 Although github has a nifty syntax for checking the boxes below, you should probably just go ahead and delete the items, rather than check them off; it's much easier to see what remains to be done when everything else is simply not there.
 
 # History Updates
 
 * [ ] {Matthew Flatt <mflatt@cs.utah.edu>}
   - [ ] Updates:
-    + [ ] Racket Updates: update HISTORY (updates should show `v$RKTNVER` as the most current version)
+    + [ ] Racket Updates: update HISTORY (updates should show `v7.8` as the most current version)
     + [ ] Update man pages in `racket/man/man1`: `racket.1`, `gracket.1`, `raco.1`
 
 * [ ] {Robby Findler <robby@cs.northwestern.edu>}
    - [ ] Updates:
      + [ ] DrRacket Updates: update HISTORY
-     + [ ] Redex Updates: update HISTORY (updates should show `v$RKTNVER` as the most current version)
+     + [ ] Redex Updates: update HISTORY (updates should show `v7.8` as the most current version)
      + [ ] Update man pages in `racket/man/man1`: `drracket.1`
 
 * [ ] {John Clements <clements@racket-lang.org>}
   - [ ] Updates:
     + [ ] Stepper Updates: update HISTORY
-      (updates should show `v$RKTNVER` as the most current version; include
+      (updates should show `v7.8` as the most current version; include
       the text "merge" in the commit message, or tell me if there
       are no such changes.)
 
 * [ ] {Sam Tobin-Hochstadt <samth@ccs.neu.edu>}
   - [ ] Typed Racket Updates: update HISTORY
-      (updates should show `v$RKTNVER` as the most current version; include
+      (updates should show `v7.8` as the most current version; include
       the text "merge" in the commit message, or tell me if there 
       are no such changes.)
 
 * [ ] {Matthias Felleisen <matthias@ccs.neu.edu>}
   - [ ] Updates:
     + [ ] Teachpack Updates: update HISTORY
-      (updates should show `v$RKTNVER` as the most current version; include
+      (updates should show `v7.8` as the most current version; include
       the text "merge" in the commit message, or tell me if there are no such
       changes.)
 
