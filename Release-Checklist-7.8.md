@@ -20,12 +20,6 @@ Although github has a nifty syntax for checking the boxes below, you should prob
       the text "merge" in the commit message, or tell me if there
       are no such changes.)
 
-* [ ] {Sam Tobin-Hochstadt <samth@ccs.neu.edu>}
-  - [ ] Typed Racket Updates: update HISTORY
-      (updates should show `v7.8` as the most current version; include
-      the text "merge" in the commit message, or tell me if there 
-      are no such changes.)
-
 * [ ] {Matthias Felleisen <matthias@ccs.neu.edu>}
   - [ ] Updates:
     + [ ] Teachpack Updates: update HISTORY
@@ -36,6 +30,8 @@ Although github has a nifty syntax for checking the boxes below, you should prob
 # Testing
 
 * [ ] {Blockers}
+  - [ ] Typed Racket test failure (fail/wrong-arity2.rkt)
+  - [ ] Documentation build failure for `tjson` package
 
 * [ ] {Matthew Flatt <mflatt@cs.utah.edu>}
   - [ ] Racket Tests
@@ -128,36 +124,11 @@ Although github has a nifty syntax for checking the boxes below, you should prob
     + [ ] Test that the binary installers for both work.
 
 * [ ] {Sam Tobin-Hochstadt <samth@ccs.neu.edu>}
-  - [ ] Match Tests:
-  ```
-  raco test -l tests/match/main
-  ```
   
   - [ ] Typed Racket Tests:
   ```
   racket -l typed-racket-test -- --all
   ```
-
-  - [ ] Unit Contract Tests
-    ```
-    raco test -l tests/units/test-unit-contracts
-    ```
-
-  - [ ] Contract Region Tests
-    ```
-    racket -l tests/racket/contract/define-contract
-    racket -l tests/racket/contract/with-contract
-    ```
-
-  - [ ] Class Contract Tests
-    ```
-    racket -l tests/racket/contract/class
-    ```
-
-  - [ ] EoPL Tests
-    ```
-    raco test -c eopl/tests
-    ```
 
 * [ ] {Matthias Felleisen <matthias@ccs.neu.edu>}
   - [ ] Teachpacks Tests: check that new teachpacks are addable
