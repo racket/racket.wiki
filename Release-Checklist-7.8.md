@@ -30,7 +30,6 @@ Although github has a nifty syntax for checking the boxes below, you should prob
 # Testing
 
 * [ ] {Blockers}
-  - [ ] Typed Racket test failure (fail/wrong-arity2.rkt)
   - [ ] Documentation build failure for `tjson` package
 
 * [ ] {Matthew Flatt <mflatt@cs.utah.edu>}
