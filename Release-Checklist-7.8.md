@@ -30,7 +30,7 @@ Although github has a nifty syntax for checking the boxes below, you should prob
 # Testing
 
 * [ ] {Blockers}
-  - [ ] Documentation build failure for `tjson` package
+  - [ ] Documentation build failure for `planning` package (has a patch to be merged)
 
 * [ ] {Matthew Flatt <mflatt@cs.utah.edu>}
   - [ ] Racket Tests
