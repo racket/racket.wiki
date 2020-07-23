@@ -122,12 +122,6 @@ Although github has a nifty syntax for checking the boxes below, you should prob
     + [ ] Test that the `racket-minimal` source release compiles fine; follow the instructions in `src/README`.
     + [ ] Test that the binary installers for both work.
 
-* [ ] {Sam Tobin-Hochstadt <samth@ccs.neu.edu>}
-  
-  - [ ] Typed Racket Tests:
-  ```
-  racket -l typed-racket-test -- --all
-  ```
 
 * [ ] {Matthias Felleisen <matthias@ccs.neu.edu>}
   - [ ] Teachpacks Tests: check that new teachpacks are addable
