@@ -28,17 +28,6 @@ Although github has a nifty syntax for checking the boxes below, you should prob
   - [ ] Documentation build failure for `planning` package (has a patch to be merged)
 
 * [ ] {Matthew Flatt <mflatt@cs.utah.edu>}
-  - [ ] GRacket Tests (Also check that `gracket -z` and `gracket-text`
-        still work in Windows and Mac OS X)
-   ```
-   racket -l tests/gracket/test
-   gracket -z
-   gracket-text
-   ```
-  - [ ] R6RS Tests
-   ```
-   racket -l tests/r6rs/run.sps   # 3 failures expected
-   ```
   - [ ] Create an executable from a BSL program
    ```
    # make big-bang program with literal image in DrRacket, 
