@@ -32,10 +32,6 @@ Although github has a nifty syntax for checking the boxes below, you should prob
    ```
    racket -l tests/racket/embed-in-c
    ```
-  - [ ] Run the unix installer tests (in "distro-build-test" package)
-   ```
-   racket -l distro-build/tests/unix-installer <version>
-   ```
 
 * [ ] {Robby Findler <robby@cs.northwestern.edu>}
   - [ ] DrRacket Tests: 
