@@ -28,15 +28,6 @@ Although github has a nifty syntax for checking the boxes below, you should prob
   - [ ] Documentation build failure for `planning` package (has a patch to be merged)
 
 * [ ] {Matthew Flatt <mflatt@cs.utah.edu>}
-  - [ ] Create an executable from a BSL program
-   ```
-   # make big-bang program with literal image in DrRacket, 
-   # then create executable
-   ```
-  - [ ] Run COM tests
-   ```
-   racket -l tests/racket/com
-   ```
   - [ ] Embed-in-c test
    ```
    racket -l tests/racket/embed-in-c
