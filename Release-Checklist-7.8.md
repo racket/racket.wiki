@@ -2,11 +2,6 @@ Although github has a nifty syntax for checking the boxes below, you should prob
 
 # History Updates
 
-* [ ] {Matthew Flatt <mflatt@cs.utah.edu>}
-  - [ ] Updates:
-    + [ ] Racket Updates: update HISTORY (updates should show `v7.8` as the most current version)
-    + [ ] Update man pages in `racket/man/man1`: `racket.1`, `gracket.1`, `raco.1`
-
 * [ ] {Robby Findler <robby@cs.northwestern.edu>}
    - [ ] Updates:
      + [ ] DrRacket Updates: update HISTORY
@@ -33,14 +28,6 @@ Although github has a nifty syntax for checking the boxes below, you should prob
   - [ ] Documentation build failure for `planning` package (has a patch to be merged)
 
 * [ ] {Matthew Flatt <mflatt@cs.utah.edu>}
-  - [ ] Racket Tests
-   ```
-   racket -l tests/racket/test
-   ```
-  - [ ] Languages Tests
-   ```
-   racket -l tests/htdp-lang/test-htdp
-   ```
   - [ ] GRacket Tests (Also check that `gracket -z` and `gracket-text`
         still work in Windows and Mac OS X)
    ```
@@ -48,35 +35,14 @@ Although github has a nifty syntax for checking the boxes below, you should prob
    gracket -z
    gracket-text
    ```
-  - [ ] `mzc --exe` tests
-   ```
-   racket -l tests/compiler/embed/test
-   ```
-  - [ ] .plt-packing Tests
-   ```
-   racket -l tests/racket/test-pack
-   ```
-  - [ ] Games Tests
-   ```
-   plt-games
-   ```
   - [ ] R6RS Tests
    ```
    racket -l tests/r6rs/run.sps   # 3 failures expected
-   ```
-  - [ ] PCPS test suite (in "pcps-test" repo)
-   ```
-   racket <file in pcps-test repo>
    ```
   - [ ] Create an executable from a BSL program
    ```
    # make big-bang program with literal image in DrRacket, 
    # then create executable
-   ```
-  - [ ] Try creating a BSL sandbox in DrRacket
-   ```
-   (require racket/sandbox)
-   (define e (make-evaluator 'lang/htdp-beginner))
    ```
   - [ ] Run COM tests
    ```
@@ -85,14 +51,6 @@ Although github has a nifty syntax for checking the boxes below, you should prob
   - [ ] Embed-in-c test
    ```
    racket -l tests/racket/embed-in-c
-   ```
-  - [ ] Try compiling with `-funsigned-char`
-   ```
-   configure CPPFLAGS=-funsigned-char ; make
-   ```
-  - [ ] Try compiling with `TEST_ALTERNATE_TARGET_REGISTER`
-   ```
-   configure CPPFLAGS=-DTEST_ALTERNATE_TARGET_REGISTER=1 ; make
    ```
   - [ ] Run the unix installer tests (in "distro-build-test" package)
    ```
