@@ -78,13 +78,6 @@ Although github has a nifty syntax for checking the boxes below, you should prob
 
   - [ ] Test #lang htdp/* languages
 
-* [ ] {Ryan Culpepper <ryanc@ccs.neu.edu>}
-  - [ ] DB Tests
-    ```
-    # basic tests with sqlite3; other tests require local software & configuration
-    racket -l tests/db/all-tests
-    ```
-
 * [ ] {John Clements <clements@racket-lang.org>}
   - [ ] Stepper Tests
    ```
