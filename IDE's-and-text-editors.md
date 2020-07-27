@@ -8,6 +8,7 @@ Racket is supported by a number of IDE's and text editors.
 * [Atom](https://atom.io/packages/atom-ide-racket)
 * [Racket for Visual Studio Code](https://marketplace.visualstudio.com/search?term=Racket&target=VSCode&category=Programming%20Languages&sortBy=Relevance) (search)
   * [Magic Racket](https://github.com/Eugleo/magic-racket) for VS Code
+* [IntelliJ plugin for Racket](https://plugins.jetbrains.com/plugin/14752-racket)
 
 IDE not included? [racket-langserver](https://github.com/jeapostrophe/racket-langserver) is a Language Server Protocol implementation for Racket
 
