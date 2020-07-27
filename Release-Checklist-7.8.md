@@ -27,12 +27,6 @@ Although github has a nifty syntax for checking the boxes below, you should prob
 * [ ] {Blockers}
   - [ ] Documentation build failure for `planning` package (has a patch to be merged)
 
-* [ ] {Matthew Flatt <mflatt@cs.utah.edu>}
-  - [ ] Embed-in-c test
-   ```
-   racket -l tests/racket/embed-in-c
-   ```
-
 * [ ] {Robby Findler <robby@cs.northwestern.edu>}
   - [ ] DrRacket Tests: 
    + [ ] Ensure that previous version of DrRacket's preference files still starts up with new DrRacket
