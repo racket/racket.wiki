@@ -24,9 +24,6 @@ Although github has a nifty syntax for checking the boxes below, you should prob
 
 # Testing
 
-* [ ] {Blockers}
-  - [ ] Documentation build failure for `planning` package (has a patch to be merged)
-
 * [ ] {Robby Findler <robby@cs.northwestern.edu>}
   - [ ] DrRacket Tests: 
    + [ ] Ensure that previous version of DrRacket's preference files still starts up with new DrRacket
