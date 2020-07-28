@@ -20,12 +20,6 @@ Although github has a nifty syntax for checking the boxes below, you should prob
    + [ ] Ensure that previous version of DrRacket's preference files still starts up with new DrRacket
      
   - [ ] Games Tests: play a bunch of games (not automated)
-
-  - [ ] PLaneT Tests: 
-   ```
-   # (the output of these tests is hard to read)
-   raco test -l tests/planet/run-all
-   ```
    
   - [ ] Release tests for the Windows release:
     + [ ] Test that the `racket-minimal` source release compiles fine; follow the instructions in `src/README`.
