@@ -15,13 +15,6 @@ Although github has a nifty syntax for checking the boxes below, you should prob
 
 # Testing
 
-* [ ] {Robby Findler <robby@cs.northwestern.edu>}
-  - [ ] DrRacket Tests: 
-   + [ ] Ensure that previous version of DrRacket's preference files still starts up with new DrRacket
-     
-  - [ ] Release tests for the Windows release:
-    + [ ] Test that the binary installers for both work.
-
 
 * [ ] {Matthias Felleisen <matthias@ccs.neu.edu>}
   - [ ] Teachpacks Tests: check that new teachpacks are addable
