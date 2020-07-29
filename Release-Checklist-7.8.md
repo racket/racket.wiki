@@ -2,10 +2,6 @@ Although github has a nifty syntax for checking the boxes below, you should prob
 
 # History Updates
 
-* [ ] {Robby Findler <robby@cs.northwestern.edu>}
-   - [ ] Updates:
-     + [ ] Update man pages in `racket/man/man1`: `drracket.1`
-
 * [ ] {Matthias Felleisen <matthias@ccs.neu.edu>}
   - [ ] Updates:
     + [ ] Teachpack Updates: update HISTORY
