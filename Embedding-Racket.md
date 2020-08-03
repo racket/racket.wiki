@@ -20,7 +20,7 @@ Note also that Xcode is hard coded to codesign in the Versions/A subdirectory an
 
 Note also for a proper framework structure (see https://developer.apple.com/library/archive/documentation/MacOSX/Conceptual/BPFrameworks/Concepts/FrameworkAnatomy.html), the framework should have an Info.plist in Resources and both of `Versions/Current/Racket` and `Versions/Current/Resources`, symlinks in the top level.
 
-Note you would have to modify the steps if you were using normal (non-CS) Racket.
+Note you would have to modify the steps if you were using Racket BC.
 
 All that said, here are the steps:
 
