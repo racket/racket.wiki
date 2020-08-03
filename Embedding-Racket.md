@@ -1,12 +1,12 @@
 # General
 
-Information about embedding Racket (CS) can be found at [[https://docs.racket-lang.org/inside/cs-embedding.html]]. Information about embedding Racket (Normal) can be found at [[https://docs.racket-lang.org/inside/embedding.html]]
+Information about embedding Racket CS can be found at [[https://docs.racket-lang.org/inside/cs-embedding.html]]. Information about embedding Racket BC can be found at [[https://docs.racket-lang.org/inside/embedding.html]]
 
 ## Mac OS X Specific Notes
 
 ### Embedding and signing Racket.framework in Xcode
 
-The Racket.framework distributed with the Racket distribution currently requires some modification to embed and sign. Here is a list of steps to modify the currently distributed Racket.framework for the Racket 7.7 (CS) distribution.
+The Racket.framework distributed with the Racket distribution currently requires some modification to embed and sign. Here is a list of steps to modify the currently distributed Racket.framework for the Racket 7.7 CS distribution.
 
 Note there are two uses of the term embedding in the following: One refers to embedding racket in your executable, and the other refers to embedding Racket.framework in your Mac OS X app's bundle.
 
