@@ -1,4 +1,4 @@
-Hot Tip: [[Set your PATH environment variable]] so you can use `raco` and other Racket command line functions.
+Hot Tip: [[Set your PATH environment variable]] so you can use [`raco`](https://docs.racket-lang.org/raco/index.html) and other Racket command line functions.
 
 On macOS:
 
