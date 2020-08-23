@@ -28,6 +28,7 @@ _The ffi/unsafe library enables the direct use of C-based APIs within Racket pro
 ### [Syntax Parse macros](https://docs.racket-lang.org/syntax/stxparse.html)  
 * _"[syntax/parse](https://docs.racket-lang.org/syntax/stxparse.html) helps you build robust embedded DSLs in minutes"_
 * [syntax-parse-example](https://github.com/bennn/syntax-parse-example) Example macros, written using syntax/parse.
+* [Macros and Languages in Racket](http://rmculpepper.github.io/malr/prelim.html) by Ryan Culpepper <ryanc@racket-lang.org>
 
 ### Libraries
 _libraries to aid languages construction_ 
