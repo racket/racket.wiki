@@ -3,12 +3,14 @@ It’s nice to a little video or gif for your documentation and/or blog post. He
 # Linux
 * 'OBS studio' to record the screen. 
 * Converting to a gif can be done with ffmpeg directly, or through a graphical program like kdenlive.
-
 * RecordMyDesktop works well on Ubuntu
+* https://www.cockos.com/licecap/ 
 
 # MacOS
 * [shift][command][5] will bring up a screen recording dialog
-* don't have a gif solution but ffmpeg is available
+* https://www.cockos.com/licecap/  (example: https://github.com/sorawee/fishy-completion )
+* ffmpeg?
+
 
 # Windows 
 * ‘ScreenToGif’ will create GIF's and video: https://github.com/NickeManarin/ScreenToGif
