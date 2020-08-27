@@ -13,6 +13,8 @@ The [getting-started](https://docs.racket-lang.org/getting-started/index.html) g
 * [Portable (USB Stick) Racket for Windows](https://github.com/plicatibu/racket-portable)  
 * [Scheme and Racket books](https://erkin.party/scheme/bibliography/)
 
+* [[Intro Projects]]
+
 **Hot Tip**: [[Set your PATH environment variable]] so you can use `raco` and other Racket command line functions.
 
 ### Other tasks
