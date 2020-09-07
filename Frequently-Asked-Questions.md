@@ -8,3 +8,10 @@ Yes, Racket is one of the few languages that support this? (The other significan
 
 While the core functionality is provided by [`dynamic-require`](https://docs.racket-lang.org/reference/Module_Names_and_Loading.html?q=Dynamic-require#%28def._%28%28quote._~23~25kernel%29._dynamic-require%29%29) you can use the  [racket-reloadable](https://github.com/tonyg/racket-reloadable) library to add this functionality to your own applications.
 
+## Why is the Racket REPL different to
+Common Lisp?
+
+See [the DrScheme repl isn’t the one in Emacs](https://blog.racket-lang.org/2009/03/the-drscheme-repl-isnt-the-one-in-emacs.html)
+
+
+
