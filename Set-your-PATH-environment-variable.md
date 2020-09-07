@@ -7,8 +7,6 @@ On macOS:
 
 * To use command line tools (`raco`) you will also need to run the command `sudo xattr -r -d com.apple.quarantine /Applications/Racket\ v7.8/`  
 
-On Windows one of the following 
- * add the racket bin path to `Path` in 'Envi­ron­ment Vari­ables' (under System Properties, Advanced tab)
- * right click on Start menu and select Command Prompt(Admin), then `setx /m PATH "C:\my\installed\racket\bin\;%PATH%"` (restart command prompt required)
- * HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Control\Session Manager\Environment (restart windows required)
+On Windows 10:
 
+The follow page does a great job of showing all the steps for editing environment variables under Windows, including the `Path`: [https://www.hows.tech/2019/03/how-to-set-environment-variables-in-windows-10.html](https://www.hows.tech/2019/03/how-to-set-environment-variables-in-windows-10.html).
