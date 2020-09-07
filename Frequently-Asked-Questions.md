@@ -12,5 +12,12 @@ While the core functionality is provided by [`dynamic-require`](https://docs.rac
 
 See [the DrScheme repl isn’t the one in Emacs](https://blog.racket-lang.org/2009/03/the-drscheme-repl-isnt-the-one-in-emacs.html)
 
+## Why Hygienic Macros?
+
+Hygienic Macros were developed to address the problem of Identifier Capture in symbol-based macro systems. Racket has advanced macro functionality in the form of `syntax-parse`, and supporting tooling like the Macro Stepper to help you write an debug macros.
+
+(If you need to break hygiene [you can](https://cs.brown.edu/courses/cs173/2012/book/Desugaring_as_a_Language_Feature.html))
+
+
 
 
