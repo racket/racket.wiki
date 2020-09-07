@@ -10,6 +10,7 @@ See <https://racket-news.com> for the latest updates!
 
 * **[[How to get started]]**  
 * **[[How to get help]]** 
+* **[[Frequently Asked Questions]]** (draft)
 * **[[Support Racket]]**: Racket needs your support!
 * **[[Ways to contribute to Racket]]**
 * **[Rhombus Brainstorming](https://github.com/racket/rhombus-brainstorming)** (previously known as Racket2 RFC): discuss and give feedback on the design of a next generation language based on Racket.
