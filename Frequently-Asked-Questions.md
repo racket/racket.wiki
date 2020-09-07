@@ -2,7 +2,9 @@
 
 In some ways this is a silly question because it depends greatly on the code. Ranking doesn’t make sense with code because programs and systems are complex artifacts. If you still want a rank I’d say say pure racket is faster than pure python, but both these languages can use their *[FFI](https://docs.racket-lang.org/foreign/index.html#%28tech._ffi%29 )
 
-## Can you **Hot-Load** code in long running processes like Smalltalk, Common Lisp, Erlang 
+## Can you **Hot-Load** or hot-swap code without having to restart long running processes?
 
-Yes
+Yes, Racket is one of the few languages that support this? (The other significant languages are Smalltalk, Common Lisp and Erlang)
+
+While the core functionality is provided by [`dynamic-require`](https://docs.racket-lang.org/reference/Module_Names_and_Loading.html?q=Dynamic-require#%28def._%28%28quote._~23~25kernel%29._dynamic-require%29%29) you can use the  [racket-reloadable](https://github.com/tonyg/racket-reloadable) library to add this functionality to your own applications.
 
