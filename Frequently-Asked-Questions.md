@@ -4,9 +4,7 @@ In some ways this is a silly question because it depends greatly on the code. Ra
 
 ## Can you **Hot-Load** or hot-swap code without having to restart long running processes?
 
-Yes, Racket is one of the few languages that support this? (The other significant languages are Smalltalk, Common Lisp and Erlang)
-
-While the core functionality is provided by [`dynamic-require`](https://docs.racket-lang.org/reference/Module_Names_and_Loading.html?q=Dynamic-require#%28def._%28%28quote._~23~25kernel%29._dynamic-require%29%29) you can use the  [racket-reloadable](https://github.com/tonyg/racket-reloadable) library to add this functionality to your own applications.
+While the core functionality is provided by [`dynamic-rerequire`](https://docs.racket-lang.org/reference/interactive.html?q=dynamic-rerequire#%28def._%28%28lib._racket%2Frerequire..rkt%29._dynamic-rerequire%29%29) you can use the  [racket-reloadable](https://github.com/tonyg/racket-reloadable) library to add this functionality to your own applications.
 
 ## Why is the Racket REPL different to Common Lisp?
 
