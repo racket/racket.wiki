@@ -9,4 +9,6 @@ On macOS:
 
 On Windows 10:
 
-The follow page does a great job of showing all the steps for editing environment variables under Windows, including the `Path`: [https://www.hows.tech/2019/03/how-to-set-environment-variables-in-windows-10.html](https://www.hows.tech/2019/03/how-to-set-environment-variables-in-windows-10.html).
+* Add the location of the racket folder to your `Path`(`%Path%`) environment variable. The default location is `C:\Program Files\Racket\`.
+
+* The follow page does a great job of showing all the steps for editing environment variables under Windows, including the `Path`: [https://www.hows.tech/2019/03/how-to-set-environment-variables-in-windows-10.html](https://www.hows.tech/2019/03/how-to-set-environment-variables-in-windows-10.html).
