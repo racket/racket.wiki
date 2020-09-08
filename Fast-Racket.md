@@ -2,7 +2,7 @@ The performance of Racket programs is usually faster than equivalent Python prog
 the same category. For mode details see [The Computer Language Benchmarks Game](https://benchmarksgame-team.pages.debian.net/benchmarksgame/fastest/racket-python3.html) page.
 
 The performance of an individual program will depend both on the chosen algorithms data structures and the Racket environment in which it is run:
-* Run your program using `racket`.
+* Run your program using `racket`. Non-interactive mode should be used instead of the REPL to benefit from the module system. 
 * Consider **[creating an executable](https://docs.racket-lang.org/guide/running.html)** to reduce startup time. 
 * if your program uses a lot of mathematical calculation, consider using Typed Racket.
 * Consider using Typed Racket if your application uses a lot of mathematical calculation
@@ -36,3 +36,5 @@ Here are a few tips for ensuring your Racket programs run fast:
 * Racket provides a FFI interface and you can write performance sensitive
   parts of your application in C or C++ -- this is the approach that Python
   takes with their numpy and scipy libraries.
+
+For more details on Racket Performance, Virtual Machine Implementations, byte code, machine code, and Just-in-Time (JIT) Compilers see the [Performance Chapter](https://docs.racket-lang.org/guide/performance.html) in the Racket Guide.
