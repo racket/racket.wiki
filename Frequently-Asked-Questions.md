@@ -27,7 +27,9 @@ It is free to use and has a GPLv2 licence.
 
 ## Can I run Racket on Android?
 
-See [[Android]]
+* [racket-android](https://github.com/jeapostrophe/racket-android) lets you write Apps for Android in Racket.
+
+* you can also run Racket with Termux:  [[Android]]
 
 
 
