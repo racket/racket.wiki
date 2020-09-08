@@ -1,8 +1,8 @@
 
 
-## [[How fast is Racket]]?
+## How fast is Racket?
 
-[[Fast Racket]]
+See [[Fast Racket]].
 
 ## Can you **Hot-Load** or hot-swap code without having to restart long running processes?
 
