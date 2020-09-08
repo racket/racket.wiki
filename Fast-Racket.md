@@ -2,19 +2,19 @@ The performance of Racket programs is usually faster than equivalent Python prog
 the same category. For mode details see [The Computer Language Benchmarks Game](https://benchmarksgame-team.pages.debian.net/benchmarksgame/fastest/racket-python3.html) page.
 
 The performance of an individual program will depend both on the chosen algorithms data structures and the Racket environment in which it is run:
-* Run your program using `racket`. Non-interactive mode should be used instead of the REPL to benefit from the module system. 
-* Consider **[creating an executable](https://docs.racket-lang.org/guide/running.html)** to reduce startup time. 
+* run your program using `racket` from the command line. Non-interactive mode should be used instead of the REPL to benefit from the module system. 
+* consider **[creating an executable](https://docs.racket-lang.org/guide/running.html)** to reduce startup time. 
 * if your program uses a lot of mathematical calculation, consider using Typed Racket.
-* Consider using Typed Racket if your application uses a lot of mathematical calculation
-* Consider using [`futures`](https://docs.racket-lang.org/guide/parallelism.html#%28part._effective-futures%29) for parts of your application that are parallelizable.
+* consider using Typed Racket if your application uses a lot of mathematical calculation.
+* consider using [`futures`](https://docs.racket-lang.org/guide/parallelism.html#%28part._effective-futures%29) for parts of your application that are parallelizable.
 * use the **[FFI](https://docs.racket-lang.org/foreign/index.html#%28tech._ffi%29)** to run for performance sensitive parts of your application in C or C++. e.g. [flomat](https://docs.racket-lang.org/manual-flomat/index.html) lets you call out to BLAS and LAPACK from standard Racket.
 
 When writing your program
 * make use of the profiler in DrRacket to better understand the performance of your code.
 * make DrRacket to perform more like `racket` by using the `Choose Language...` dialog `Show Details` panel to;  
 
-    1. disable debugging & profiling
-    2. disable `Preserve stacktrace` (checkbox) 
+    1. disable debugging & profiling.
+    2. disable `Preserve stacktrace` (checkbox).
 
 * Profile parallel programs written using [**`future`'s**](https://docs.racket-lang.org/guide/parallelism.html) using the [**`futures visualizer`** graphical profiling tool](https://docs.racket-lang.org/future-visualizer/index.html).
 
