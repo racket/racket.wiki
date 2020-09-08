@@ -16,7 +16,7 @@ When writing your program
     1. disable debugging & profiling
     2. disable `Preserve stacktrace` (checkbox) 
 
-* Profile parallel programs written using **`future`'s** using the **`futures visualizer`** graphical profiling tool.
+* Profile parallel programs written using [**`future`'s**](https://docs.racket-lang.org/guide/parallelism.html) using the [**`futures visualizer`** graphical profiling tool](https://docs.racket-lang.org/future-visualizer/index.html).
 
 
 When evaluating the performance of your own Racket programs please be aware of
