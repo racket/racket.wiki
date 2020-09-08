@@ -25,3 +25,9 @@ see https://github.com/Metaxal/MrEd-Designer/wiki for some screenshots
 
 It is free to use and has a GPLv2 licence.
 
+## Can I run Racket on Android?
+
+See [[Android]]
+
+
+
