@@ -18,6 +18,12 @@ Hygienic Macros were developed to address the problem of Identifier Capture in s
 
 (If you need to break hygiene [you can](https://cs.brown.edu/courses/cs173/2012/book/Desugaring_as_a_Language_Feature.html))
 
+For more background see 
+
+> William D. Clinger and Mitchell Wand. 2020. Hygienic macro technology. Proc. ACM Program. Lang. 4, HOPL, Article 80 (June 2020), 110 pages. DOI:https://doi.org/10.1145/3386330
+ 
+
+
 ## Where is the GUI builder?
 
 Racket has a gui builder: MrEd-Designer by @Metaxal ->
