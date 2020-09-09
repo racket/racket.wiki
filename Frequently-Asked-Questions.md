@@ -14,7 +14,7 @@ See [the DrScheme repl isn’t the one in Emacs](https://blog.racket-lang.org/20
 
 ## Why Hygienic Macros?
 
-Hygienic Macros were developed to address the problem of Identifier Capture in symbol-based macro systems. Racket has advanced macro functionality in the form of `syntax-parse`, and supporting tooling like the Macro Stepper to help you write an debug macros.
+Hygienic Macros were developed to address the problem of Identifier Capture in symbol-based macro systems. Racket has advanced macro functionality in the form of `syntax-parse`, and supporting tooling like the Macro Stepper to help you write and debug macros.
 
 (If you need to break hygiene [you can](https://cs.brown.edu/courses/cs173/2012/book/Desugaring_as_a_Language_Feature.html))
 
