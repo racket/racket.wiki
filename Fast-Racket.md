@@ -4,7 +4,6 @@ the same category. For mode details see [The Computer Language Benchmarks Game](
 The performance of an individual program will depend both on the chosen algorithms data structures and the Racket environment in which it is run:
 * run your program using `racket` from the command line. Non-interactive mode should be used instead of the REPL to benefit from the module system. 
 * consider **[creating an executable](https://docs.racket-lang.org/guide/running.html)** to reduce startup time. 
-* if your program uses a lot of mathematical calculation, consider using Typed Racket.
 * consider using Typed Racket if your application uses a lot of mathematical calculation.
 * consider using [`futures`](https://docs.racket-lang.org/guide/parallelism.html#%28part._effective-futures%29) for parts of your application that are parallelizable.
 * use the **[FFI](https://docs.racket-lang.org/foreign/index.html#%28tech._ffi%29)** to run for performance sensitive parts of your application in C or C++. e.g. [flomat](https://docs.racket-lang.org/manual-flomat/index.html) lets you call out to BLAS and LAPACK from standard Racket.
