@@ -7,4 +7,5 @@ https://github.com/Metaxal/quickscript
 * [Quickscript Competition 2020](https://github.com/Quickscript-Competiton/July2020entries/issues?q=is%3Aissue+is%3Aopen+label%3Aentry)
 * [classify-position](https://gist.github.com/Metaxal/6a25ca345e829a65a0bcfa3db3d5a82f)
 * [move-line up/down](https://gist.github.com/Metaxal/77f5f33d558b0739ee6eff27e1d4f62e)
+* [delete-line](https://gist.github.com/StevenKW/362707021bfe42bd5389aa5bce16d550)
 * [add yours here] ...
