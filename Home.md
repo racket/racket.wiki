@@ -13,6 +13,8 @@ See <https://racket-news.com> for the latest updates!
 * **[[Frequently Asked Questions]]** (draft)
 * **[[Support Racket]]**: Racket needs your support!
 * **[[Ways to contribute to Racket]]**
+* Racket Templates: install `raco pkg install from-template` ; use `raco new gui-app` or `raco new web-app` 
+  * More [Racket Templates](https://github.com/racket-templates) and [documentation](https://docs.racket-lang.org/from-template/index.html)
 * **[Rhombus Brainstorming](https://github.com/racket/rhombus-brainstorming)** (previously known as Racket2 RFC): discuss and give feedback on the design of a next generation language based on Racket.
 
 [[Events]]  |  [[Racket on the web]] | [[Easy bugs to fix]] | [[Project Ideas]] | [[Embedding Racket]]
