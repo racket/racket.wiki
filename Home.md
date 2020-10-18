@@ -1,11 +1,6 @@
-**What is Racket?**: Racket is a [general-purpose programming language](https://docs.racket-lang.org/quick/index.html) that’s also an ecosystem for developing programming languages. 
+**What is Racket?**: Racket is a [general-purpose programming language](https://docs.racket-lang.org/quick/index.html) that’s also an ecosystem for developing programming languages. _[The Racket Manifesto](http://felleisen.org/matthias/manifesto/) outlines the origin, purpose and future direction of Racket from its creators._
 
-_[The Racket Manifesto](http://felleisen.org/matthias/manifesto/) outlines the origin, purpose and future direction of Racket from its creators._
-
-The [Racket Distribution](https://download.racket-lang.org) includes the Racket language(s), command line tools, and [[DrRacket]] IDE.
-
-Racket is supported by a variety of [[IDE's and text editors]] 
-
+The [Racket Distribution](https://download.racket-lang.org) includes the Racket language(s), command line tools, and [[DrRacket]] IDE (but Racket is supported by a variety of [[IDE's and text editors]] )
 
 ***
 
@@ -26,7 +21,6 @@ Feel free to email Ben if you have more feedback or questions.
 
 The survey will remain open for 1 week. After it's closed, we will
 share the (anonymized) results.
-
 
 ***
 
