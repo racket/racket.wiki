@@ -12,12 +12,6 @@ Although github has a nifty syntax for checking the boxes below, you should prob
 
 * [ ] {Blockers}
 
-* [ ] {Matthew Flatt <mflatt@cs.utah.edu>}
-  - [ ] Run the unix installer tests (in "distro-build-test" package)
-   ```
-   racket -l distro-build/tests/unix-installer <version>
-   ```
-
 * [ ] {Robby Findler <robby@cs.northwestern.edu>}
   - [ ] Ensure that previous version of DrRacket's preference files still starts up with new DrRacket
      
