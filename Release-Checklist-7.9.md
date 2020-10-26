@@ -156,11 +156,6 @@ Although github has a nifty syntax for checking the boxes below, you should prob
    tests/stepper/run-manual-tests.rkt ;; run in DrRacket, ensure that expected failures occur.
    tests/stepper/manual-tests.txt ;; follow the instructions in this file
    ```
-  - [ ] Release tests for (a chosen) linux release:
-    + [ ] Test that the binary installer for linux works in unix-style mode
-          (install then start racket) [FIXME: is this enough?]
-  - [ ] Release tests for the Mac OS release:
-    + [ ] Test that the binary installer for MacOS works (install, start DrRacket)
   - [ ] FrTime Tests (in frtime/demos)
     + [ ] Test that expressions with time-varying values (e.g., `seconds`,
         `(build-list (modulo seconds 10) identity)`) render and update as
