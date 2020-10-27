@@ -15,7 +15,6 @@ Although github has a nifty syntax for checking the boxes below, you should prob
   - decide if the 32 bit issues are a problem or not
 
 * [ ] {Robby Findler <robby@cs.northwestern.edu>}
-  - [ ] Ensure that previous version of DrRacket's preference files still starts up with new DrRacket
      
   - [ ] Release tests for the Windows release:
     + [ ] Test that the `racket-minimal` source release compiles fine; follow the instructions in `src/README`.
