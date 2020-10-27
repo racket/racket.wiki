@@ -22,13 +22,6 @@ Although github has a nifty syntax for checking the boxes below, you should prob
    raco test .
    ```
 
-  - [ ] Contracts Tests:
-   ```
-   racket -l tests/racket/contract/all
-   racket -l tests/racket/contract-stress-argmin
-   racket -l tests/racket/contract-stress-take-right
-   ```
-
   - [ ] Games Tests: play a bunch of games (not automated)
   - [ ] Teachpacks Tests: image tests
    ```
