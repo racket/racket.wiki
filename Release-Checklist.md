@@ -289,7 +289,7 @@ Although github has a nifty syntax for checking the boxes below, you should prob
           have to be platform-specific, such as the one that supplies
           "libintl.9.dylib".)
     + [ ] Test that the binary installer for MacOS works (install, start DrRacket)
-  - [ ] FrTime Tests (in frtime/demos)
+  - [ ] FrTime Tests (in frtime/demos) *set language level to frtime before running*
     + [ ] Test that expressions with time-varying values (e.g., `seconds`,
         `(build-list (modulo seconds 10) identity)`) render and update as
         expected in the FrTime language level. Check that they continue
