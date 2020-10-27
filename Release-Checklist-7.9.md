@@ -6,11 +6,6 @@ Although github has a nifty syntax for checking the boxes below, you should prob
 
   - decide if the 32 bit mac os x issues are a problem or not
 
-* [ ] {Robby Findler <robby@cs.northwestern.edu>}
-     
-  - [ ] Release tests for the Windows release:
-    + [ ] Test that the `racket-minimal` source release compiles fine; follow the instructions in `src/README`.
-
 * [ ] {Sam Tobin-Hochstadt <samth@ccs.neu.edu>}
   - [ ] Match Tests:
   ```
