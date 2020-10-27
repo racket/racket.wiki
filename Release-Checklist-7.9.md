@@ -12,13 +12,12 @@ Although github has a nifty syntax for checking the boxes below, you should prob
 
 * [ ] {Blockers}
 
-  - decide if the 32 bit issues are a problem or not
+  - decide if the 32 bit mac os x issues are a problem or not
 
 * [ ] {Robby Findler <robby@cs.northwestern.edu>}
      
   - [ ] Release tests for the Windows release:
     + [ ] Test that the `racket-minimal` source release compiles fine; follow the instructions in `src/README`.
-    + [ ] Test that the binary installers for both work.
 
 * [ ] {Sam Tobin-Hochstadt <samth@ccs.neu.edu>}
   - [ ] Match Tests:
