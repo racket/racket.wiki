@@ -213,25 +213,25 @@ Although github has a nifty syntax for checking the boxes below, you should prob
 
   - [ ] Test #lang htdp/* languages
 
-* [ ] {Ryan Culpepper <ryanc@ccs.neu.edu>}
-  - [ ] Macro Debugger Tests
-    ```
-    racket -l tests/macro-debugger/all-tests.rkt -- --gui
-    ```
-
+* [ ] {Ryan Culpepper <ryanc@racket-lang.org>}
   - [ ] syntax-parse Tests
     ```
     raco test -c tests/stxparse
     ```
 
-  - [ ] RackUnit GUI Tests
-    ```
-    # not automated
-    ```
-
   - [ ] Data Tests
     ```
     raco test -c tests/data
+    ```
+
+  - [ ] Macro Debugger Tests
+    ```
+    racket -l tests/macro-debugger/all-tests -- --gui
+    ```
+
+  - [ ] RackUnit GUI Tests
+    ```
+    # not automated; use the Macro Stepper tests to exercise the RackUnit GUI
     ```
 
   - [ ] DB Tests
