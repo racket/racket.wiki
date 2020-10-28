@@ -5,7 +5,6 @@ Although github has a nifty syntax for checking the boxes below, you should prob
 * [ ] {Blockers}
 
   - decide if the 32 bit mac os x issues are a problem or not
-  - https://github.com/racket/rackunit/pull/126
   - quickscript failures
 
 
