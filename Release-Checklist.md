@@ -156,6 +156,12 @@ Although github has a nifty syntax for checking the boxes below, you should prob
    racket -l redex/tests/color-tests 
    ```
 
+  - [ ] Pict Tests. Uncomment the tests disabled [here](https://github.com/racket/pict/commit/eec716eabe1018226cb674f672388f1f709c6423) then
+
+    ```
+    raco test -p pict pict-lib pict-doc pict-test
+    ```
+
   - [ ] Release tests for the Windows release:
     + [ ] Test that the `racket-minimal` source release compiles fine; follow the instructions in `src/README`.
     + [ ] Test that the binary installers for both work.
@@ -356,10 +362,3 @@ Although github has a nifty syntax for checking the boxes below, you should prob
 
 * [ ] {Doug Williams <m.douglas.williams@gmail.com>}
   - [ ] Additional Plot Tests
-
-* [ ] {Spencer Florence <spencer.florence@eecs.northwestern.edu>}
-  - [ ] Pict Tests. Uncomment the tests disabled [here](https://github.com/racket/pict/commit/eec716eabe1018226cb674f672388f1f709c6423) then
-
-    ```
-    raco test -p pict pict-lib pict-doc pict-test
-    ```
