@@ -153,7 +153,7 @@ Although github has a nifty syntax for checking the boxes below, you should prob
    ```
    racket -l redex/tests/run-tests
    # the results of color-tests require interpretation (and clicking)
-   racket -l redex/tests/color-tests 
+   racket -l redex/tests/color-test
    ```
 
   - [ ] Pict Tests. Uncomment the tests disabled [here](https://github.com/racket/pict/commit/eec716eabe1018226cb674f672388f1f709c6423) then
