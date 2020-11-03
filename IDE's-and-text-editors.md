@@ -1,6 +1,10 @@
 
 Racket is supported by a number of IDE's and text editors. 
 
+
+
+* (NEW) 之前用來寫 clojure 的 vim plugin 現在支援 racket 了https://github.com/Olical/conjure/wiki/Quick-start:-Racket-(stdio)
+
 * [DrRacket](http://docs.racket-lang.org/drracket/index.html) IDE is a graphical environment for developing programs using the Racket programming languages. (see also [[Extending DrRacket]] )
 * [Emacs](https://docs.racket-lang.org/guide/Emacs.html) support including [**Racket Mode**](https://racket-mode.com)
 * [Vim](https://docs.racket-lang.org/guide/Vim.html)
