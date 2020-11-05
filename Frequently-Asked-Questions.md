@@ -1,6 +1,6 @@
 # Racket FAQ
 
-*  [What is 'BC' in Racket(BC)?]()
+*  [What is 'BC' in Racket(BC)?](https://github.com/racket/racket/wiki/Frequently-Asked-Questions#what-is-bc-in-racketbc)
 *  [How fast is Racket?]()
 *  [Can you **Hot-Load** or hot-swap code without having to restart long running processes?]()
 *  [Why is the Racket REPL different to Common Lisp?]()
