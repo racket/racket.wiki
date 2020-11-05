@@ -2,29 +2,7 @@
 
 The [Racket Distribution](https://download.racket-lang.org) includes the Racket language(s), command line tools, and [[DrRacket]] IDE (but Racket is supported by a variety of [[IDE's and text editors]] )
 
-***
-
-## News
-
-Typed Racket was designed by a few people to serve a broad community —
-you included.
-
-Today, we are looking for feedback to guide the design going forward.
-
-Please share your thoughts and experiences (if any) regarding Typed
-Racket. Even if you've never used --- or even heard about --- Typed
-Racket, we want to hear from you!
-
-https://tinyurl.com/typed-racket-survey
-
-Feel free to email Ben if you have more feedback or questions.
-
-The survey will remain open for 1 week. After it's closed, we will
-share the (anonymized) results.
-
-***
-
-See <https://racket-news.com> for the latest updates!
+**Racket News: ** <https://racket-news.com> for the latest updates!
 
 **Past Events:** [racket-2019-gamejam](https://itch.io/jam/racket-2019-gamejam) | [standard-fish summer picture competition 2019](https://github.com/standard-fish/summer-competititon-2019/blob/master/RESULTS.md) | [2019 Advent if Code Racket Leaderboard](https://adventofcode.com/2019/leaderboard/private/view/22197) | [QuickScript competition 2020](https://github.com/Quickscript-Competiton/July2020entries) | 
 
