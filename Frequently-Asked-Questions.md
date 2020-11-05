@@ -23,9 +23,9 @@ https://docs.racket-lang.org/guide/performance.html
 
 ## What is 'BC' in Racket(BC)?
 
-The 'BC' means "Before Chez [Scheme]" , this is currently the standard version of Racket. (as at version 7.8)
+The 'BC' means "Before Chez [Scheme]" , this is currently the standard version of Racket. (as at version 7.9)
 
-Racket also comes in the 'CS' variant (Chez Scheme). This will probably be the 'standard' version from version 7.9 or 8.2.
+Racket also comes in the 'CS' variant (Chez Scheme). This will probably be the 'standard' at the next release.(January 2021)
 
 For more information see [Racket Virtual Machine Implementations](https://docs.racket-lang.org/guide/performance.html#%28part._virtual-machines%29) in the Racket Guide.
 
