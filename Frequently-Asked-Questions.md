@@ -1,13 +1,13 @@
 # Racket FAQ
 
-*  [What is 'BC' in Racket(BC)?](https://github.com/racket/racket/wiki/Frequently-Asked-Questions#what-is-bc-in-racketbc)
-*  [How fast is Racket?](https://github.com/racket/racket/wiki/Frequently-Asked-Questions#how-fast-is-racket)
-*  [Can you **Hot-Load** or hot-swap code without having to restart long running processes?]()
-*  [Why is the Racket REPL different to Common Lisp?]()
-*  [Why Hygienic Macros?]()
-*  [Where is the GUI builder?]()
-*  [Can I run Racket on Android?]()
-*  [Can I integrate Racket with other programming languages?]()
+*  [What is 'BC' in Racket(BC)?](#what-is-bc-in-racketbc)
+*  [How fast is Racket?](#how-fast-is-racket)
+*  [Can you **Hot-Load** or hot-swap code without having to restart long running processes?](#can-you-hot-load-or-hot-swap-code-without-having-to-restart-long-running-processes)
+*  [Why is the Racket REPL different to Common Lisp?](#why-is-the-racket-repl-different-to-common-lisp)
+*  [Why Hygienic Macros?](#why-hygienic-macros)
+*  [Where is the GUI builder?](#where-is-the-gui-builder)
+*  [Can I run Racket on Android?](#can-i-run-racket-on-android)
+*  [Can I integrate Racket with other programming languages?](#can-i-integrate-racket-with-other-programming-languages)
 
 
 ***
@@ -59,7 +59,7 @@ It is free to use and has a GPLv2 licence.
 
 * you can also run Racket with Termux:  [[Android]]
 
-# Can I integrate Racket with other programming languages?
+## Can I integrate Racket with other programming languages?
 
 There are lots of options; 
 
