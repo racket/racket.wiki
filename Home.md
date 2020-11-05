@@ -2,11 +2,11 @@
 
 The [Racket Distribution](https://download.racket-lang.org) includes the Racket language(s), command line tools, and [[DrRacket]] IDE (but Racket is supported by a variety of [[IDE's and text editors]] )
 
-**Racket News: ** <https://racket-news.com> for the latest updates!
+**Racket News:** **<https://racket-news.com>** for the latest updates!
 
 **Past Events:** [racket-2019-gamejam](https://itch.io/jam/racket-2019-gamejam) | [standard-fish summer picture competition 2019](https://github.com/standard-fish/summer-competititon-2019/blob/master/RESULTS.md) | [2019 Advent if Code Racket Leaderboard](https://adventofcode.com/2019/leaderboard/private/view/22197) | [QuickScript competition 2020](https://github.com/Quickscript-Competiton/July2020entries) | 
 
-Featured Project: [fishy-completion](https://github.com/sorawee/fishy-completion) by [Oak](https://github.com/sorawee)
+**Featured Project:** [**fishy-completion**](https://github.com/sorawee/fishy-completion) by [Oak](https://github.com/sorawee)
 
 * **[[How to get started]]**  
 * **[[How to get help]]** 
