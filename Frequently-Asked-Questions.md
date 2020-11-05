@@ -12,6 +12,14 @@
 
 ***
 
+## Is Racket compiled?
+
+Yes, Racket is compiled, but it also includes an interpreter.  You might be interested in [[Fast Racket]].
+
+Racket currently has two backends; a bytecode compiler and a nanopass compiler that compiles to machine code.
+
+https://docs.racket-lang.org/guide/performance.html
+
 ## What is 'BC' in Racket(BC)?
 
 The 'BC' means "Before Chez [Scheme]" , this is currently the standard version of Racket. (as at version 7.8)
@@ -22,7 +30,7 @@ For more information see [Racket Virtual Machine Implementations](https://docs.r
 
 ## How fast is Racket?
 
-See [[Fast Racket]].
+See [[Fast Racket]]. 
 
 ## Can you **Hot-Load** or hot-swap code without having to restart long running processes?
 
