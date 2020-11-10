@@ -2,6 +2,9 @@
 
 [mflatt/talks](https://github.com/mflatt/talks/)
 
+New!:  progressive pict slideshow template: https://github.com/racket-templates/ppict-slideshow-template
+
+
 [packages tagged slideshow](https://pkgd.racket-lang.org/pkgn/search?tags=slideshow)
 
 [slideshow-repl](https://github.com/mflatt/slideshow-repl)
