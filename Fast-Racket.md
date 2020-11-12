@@ -10,7 +10,7 @@ The performance of an individual program will depend both on the chosen algorith
 
 When writing your program
 * make use of the profiler in DrRacket to better understand the performance of your code.
-* make DrRacket to perform more like `racket` by using the `Choose Language...` dialog `Show Details` panel to;  
+* make DrRacket perform more like `racket` by using the `Choose Language...` dialog `Show Details` panel to;  
 
     1. disable debugging & profiling.
     2. disable `Preserve stacktrace` (checkbox).
