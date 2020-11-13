@@ -2,7 +2,4 @@ Although github has a nifty syntax for checking the boxes below, you should prob
 
 # Testing
 
-* [ ] {Blockers}
-
-  - decide if the 32 bit mac os x issues are a problem or not
-  - quickscript failures
+Done!
