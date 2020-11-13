@@ -22,6 +22,7 @@ _Please contribute your own!_
 * [[How to transform a Tree (see above) into an x-expression]]  
 * [[at sign in scribble]]
 * [[qresults list table with a right click menu]]
+* [[Object Methods]]
 
 ## OpenSSL   
 * [[Directly calling the OpenSSL executable from Racket|Directly calling OpenSSL]]  
