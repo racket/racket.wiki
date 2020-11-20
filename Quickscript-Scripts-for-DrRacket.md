@@ -10,4 +10,5 @@ https://github.com/Metaxal/quickscript
 * [delete-line](https://gist.github.com/StevenKW/362707021bfe42bd5389aa5bce16d550)
 * [interactions2pdf](https://gist.github.com/Metaxal/8e22dcdd48cefb61fcd843e02b345493)
 * [rename-file](https://gist.github.com/Metaxal/31859c787804b4e40a1b2154172edcc3)
+* [clipboard->text+url](https://gist.github.com/Metaxal/66bfe03ea875100933fea017187c8a1c)
 * [add yours here] ...
