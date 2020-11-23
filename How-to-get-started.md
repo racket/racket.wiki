@@ -17,7 +17,7 @@ DrRacket can be used **out-of-the-box** to create, debug and compile programs. (
 IDE/Editor: 
 * DrRacket IDE (included in Racket installer)
 * Emacs: [Racket Mode](https://www.racket-mode.com) 
-* [Vim, VSC, Neovim, and many others](IDE's and text editors)
+* [[Vim, VSC, Neovim, and many others|IDE's and text editors]]
 
 Environment:
 * [[Set your PATH environment variable]] so you can use [`raco`](https://docs.racket-lang.org/raco/index.html) and other Racket command line functions (e.g. `scribble` & `slideshow`)
