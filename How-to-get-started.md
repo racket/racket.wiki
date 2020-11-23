@@ -1,4 +1,45 @@
-The [getting-started](https://docs.racket-lang.org/getting-started/index.html) guide covers installation, and learning resources for both beginners and experienced programmers. (Note: [[Chromebook Install]])
+The [getting-started](https://docs.racket-lang.org/getting-started/index.html) guide covers installation, and learning resources for both beginners and experienced programmers.
+
+## Getting Racket:
+
+* [Download official Racket](https://download.racket-lang.org) -> includes Linux, MacOS, Windows and UNIX. 
+   * The Linux build is generic enough that it should work on most distributions, including relatively old distributions.
+* [Racket Ubuntu PPA](https://launchpad.net/~plt/+archive/ubuntu/racket) is now updated for version 7.9 as well, and available on
+[current Ubuntu versions](https://wiki.ubuntu.com/Releases):
+* [[Chromebook Install]] (also PPA based) 
+* [Build from source](https://docs.racket-lang.org/racket-build-guide/build.html) 
+* [Android](https://github.com/racket/racket/wiki/Android)
+
+## Configuring your environment/editor
+
+DrRacket can be used **out-of-the-box** to create, debug and compile programs. (menu: `Racket`-> `Create Executable...`)
+
+IDE/Editor: 
+* DrRacket IDE (included in Racket installer)
+* Emacs: [Racket Mode](https://www.racket-mode.com) 
+* [Vim, VSC, Neovim, and many others](IDE's and text editors)
+
+Environment:
+* [[Set your PATH environment variable]] so you can use [`raco`](https://docs.racket-lang.org/raco/index.html) and other Racket command line functions (e.g. `scribble` & `slideshow`)
+* Install any packages you need; 
+  * [`raco pkg install quickscript-extra`](https://docs.racket-lang.org/quickscript/index.html) - useful scripts that extend DrRacket
+  * `raco pkg install DrRacketTheme` set the background image for DrRacket  menu: `View` -> `Set Background`
+  * `raco pkg install ...`: `pollen`, `Rebellion`,`Redex`,`Frog`,`metapict`,`nanopass`, `graph`, `zeromq`, `urlang`,`files-viewer`, `cover`,`gregor`,...
+
+When you upgrade Racket: `raco pkg update --all`
+
+### Other tasks
+1. `raco setup --doc-index`  rebuild the local copy of the documentation
+2. rebuild installed packages e.g. `raco setup -l quickscript-extra`
+
+There is also a [Note to Readers with Lisp/Scheme Experience](https://docs.racket-lang.org/guide/intro.html#%28part._use-module%29) in the Racket Guide.
+
+## First tasks 
+There are various tasks you can attempt to learn Racket; 
+* [[Easy bugs to fix]]
+* let us know if you have trouble with the [Racket Documentation](https://docs.racket-lang.org): When you find the documentation obscure, _treat it as a documentation bug and report it_ by sending an email with your observations and suggestions to the [Racket mailing list](https://lists.racket-lang.org) or  https://groups.google.com/forum/#!forum/racket-users **This is an important way you can contribute even if you are very new to Racket**
+* use http://timb.net/popular-languages.html to find incomplete rosetta-code tasks
+* [[Intro Projects]]
 
 ## Useful resources:  
 * [How to Program Racket: a Style Guide](http://docs.racket-lang.org/style/index.html)
@@ -12,19 +53,3 @@ The [getting-started](https://docs.racket-lang.org/getting-started/index.html) g
 * [[API support in Racket]]
 * [Portable (USB Stick) Racket for Windows](https://github.com/plicatibu/racket-portable)  
 * [Scheme and Racket books](https://erkin.party/scheme/bibliography/)
-
-* [[Intro Projects]]
-
-**Hot Tip**: [[Set your PATH environment variable]] so you can use `raco` and other Racket command line functions.
-
-### Other tasks
-1. `raco setup --doc-index`  rebuild the local copy of the documentation
-2. rebuild installed packages e.g. `raco setup -l quickscript-extra`
-
-There is also a [Note to Readers with Lisp/Scheme Experience](https://docs.racket-lang.org/guide/intro.html#%28part._use-module%29) in the Racket Guide.
-
-## First tasks 
-There are various tasks you can attempt to learn Racket; 
-* [[Easy bugs to fix]]
-* let us know if you have trouble with the [Racket Documentation](https://docs.racket-lang.org): When you find the documentation obscure, _treat it as a documentation bug and report it_ by sending an email with your observations and suggestions to the [Racket mailing list](https://lists.racket-lang.org) or  https://groups.google.com/forum/#!forum/racket-users **This is an important way you can contribute even if you are very new to Racket**
-* use http://timb.net/popular-languages.html to find incomplete rosetta-code tasks
