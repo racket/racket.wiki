@@ -34,6 +34,14 @@ When you upgrade Racket: `raco pkg update --all`
 
 There is also a [Note to Readers with Lisp/Scheme Experience](https://docs.racket-lang.org/guide/intro.html#%28part._use-module%29) in the Racket Guide.
 
+### MacOS Save Problems
+
+Newer versions of MacOS may run programs with restricted permissions.  Using
+DrRacket this usually manifests itself as not being able to save or open files.
+This can be fixed by giving DrRacket permission to access your computer by
+going to "System Preferences" -> "Security & Privacy" -> "Privacy" -> "Full Disk Access", 
+and then making sure "DrRacket" is checked.
+
 ## First tasks 
 There are various tasks you can attempt to learn Racket; 
 * [[Easy bugs to fix]]
