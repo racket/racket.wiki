@@ -36,4 +36,4 @@ Here are a few tips for ensuring your Racket programs run fast:
   parts of your application in C or C++ -- this is the approach that Python
   takes with their numpy and scipy libraries.
 
-For more details on Racket Performance, Virtual Machine Implementations, byte code, machine code, and Just-in-Time (JIT) Compilers see the [Performance Chapter](https://docs.racket-lang.org/guide/performance.html) in the Racket Guide.
+For more details on Racket Performance, Virtual Machine Implementations, byte code, machine code, and Just-in-Time (JIT) Compilers see the [Performance Chapter](https://docs.racket-lang.org/guide/performance.html) in the Racket Guide and [more information about compilation](https://docs.racket-lang.org/reference/compiler.html#%28part._cs-compiler-modes%29).
