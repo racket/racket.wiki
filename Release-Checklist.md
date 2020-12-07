@@ -108,6 +108,9 @@ Although github has a nifty syntax for checking the boxes below, you should prob
    racket -l distro-build/tests/unix-installer <version>
    ```
 
+  - [ ] Mac OS release tests
+    + [ ] Test that the binary installer for MacOS Aarch64 works (install, start DrRacket)
+
 * [ ] {Robby Findler <robby@cs.northwestern.edu>}
   - [ ] DrRacket Tests: 
    ```
