@@ -75,3 +75,12 @@ There are lots of options;
 * The [Racket Foreign Interface](https://docs.racket-lang.org/foreign/index.html) enables the direct use of C-based APIs within Racket programs
 * The [Inside: Racket C API](https://docs.racket-lang.org/inside/index.html) manual describes [embedding the Racket run-time system in larger programs](https://docs.racket-lang.org/inside/cs-embedding.html) and extending Racket directly with C-implemented libraries.
 * You can use pipes like [remember](https://github.com/bogdanp/remember)
+
+
+**what is the difference between pict, draw, and 2htdp image?**
+
+> The pict library is one of the standard Racket functional picture libraries (the other being 2htdp/image). This library was originally designed for use with Slideshow, and is re-provided by the slideshow language.
+- https://docs.racket-lang.org/pict/index.html
+
+> The racket/draw library provides a drawing API that is based on the PostScript drawing model. It supports line drawing, shape filling, bitmap copying, alpha blending, and affine transformations (i.e., scale, rotation, and translation).
+- https://docs.racket-lang.org/draw/overview.html
