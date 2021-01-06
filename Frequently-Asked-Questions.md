@@ -9,7 +9,7 @@
 * [Where is the GUI builder?](#where-is-the-gui-builder)
 * [Can I run Racket on Android?](#can-i-run-racket-on-android)
 * [Can I integrate Racket with other programming languages?](#can-i-integrate-racket-with-other-programming-languages)
-* [What is the difference between pict, draw, metapict and 2htdp image?](https://github.com/racket/racket/wiki/Frequently-Asked-Questions#what-is-the-difference-between-pict-draw-and-2htdpimage)
+* [What is the difference between pict, draw, metapict and 2htdp image?](https://github.com/racket/racket/wiki/Frequently-Asked-Questions#what-is-the-difference-between-pict-metapict-draw-and-2htdpimage)
 
 
 ***
@@ -77,7 +77,7 @@ There are lots of options;
 * The [Inside: Racket C API](https://docs.racket-lang.org/inside/index.html) manual describes [embedding the Racket run-time system in larger programs](https://docs.racket-lang.org/inside/cs-embedding.html) and extending Racket directly with C-implemented libraries.
 * You can use pipes like [remember](https://github.com/bogdanp/remember)
 
-## What is the difference between pict, draw, and 2htdp/image?
+## What is the difference between pict, metapict, draw, and 2htdp/image?
 
 Draw is the underlying toolkit used by both `pict` and `2htdp/image`.
 
