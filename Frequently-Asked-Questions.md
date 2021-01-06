@@ -9,7 +9,7 @@
 * [Where is the GUI builder?](#where-is-the-gui-builder)
 * [Can I run Racket on Android?](#can-i-run-racket-on-android)
 * [Can I integrate Racket with other programming languages?](#can-i-integrate-racket-with-other-programming-languages)
-* [What is the difference between pict, draw, and 2htdp image?](https://github.com/racket/racket/wiki/Frequently-Asked-Questions#what-is-the-difference-between-pict-draw-and-2htdpimage)
+* [What is the difference between pict, draw, metapict and 2htdp image?](https://github.com/racket/racket/wiki/Frequently-Asked-Questions#what-is-the-difference-between-pict-draw-and-2htdpimage)
 
 
 ***
@@ -82,6 +82,11 @@ There are lots of options;
 Draw is the underlying toolkit used by both `pict` and `2htdp/image`.
 
 > The `pict` library is one of the standard Racket functional picture libraries (the other being `2htdp/image`). This library was originally designed for use with Slideshow, and is re-provided by the slideshow language. - https://docs.racket-lang.org/pict/index.html
+
+> The `metapict` library extends `pict` with a bunch of extra functionality. In particular MetaPict provides
+a notation for constructing nice curves through a given set of points. The curves can be drawn, filled,
+intersected etc. MetaPict uses the same approach similar as MetaPost and TikZ.
+https://docs.racket-lang.org/metapict/index.html
 
 > The `2htdp/image` package provides a number of basic image construction functions, along with combinators for building more complex images out of existing images. Basic images include various polygons, ellipses and circles, and text, as well as bitmaps. Existing images can be rotated, scaled, flipped, and overlaid on top of each other. - https://docs.racket-lang.org/teachpack/2htdpimage.html
 
