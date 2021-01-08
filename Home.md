@@ -1,3 +1,18 @@
+![Racket Logo](https://racket-lang.org/logo-and-text-1-2.png)  
+[Racket website](http://racket-lang.org)  |  [Blog](https://blog.racket-lang.org)  
+[Documentation](http://docs.racket-lang.org) |  [Packages](https://pkgs.racket-lang.org)
+[mailing list](https://lists.racket-lang.org)  |  [[help|How to get help]]  
+[#Slack](https://racket.slack.com/) channel ([sign up](http://racket-slack.herokuapp.com/))  
+[#racket IRC on freenode.net](https://botbot.me/freenode/racket/) | 
+[@racketlang on Twitter](https://twitter.com/racketlang) | 
+[Books](https://racket-lang.org/books.html), [[Videos]] & [[resources|Racket resources]]  
+[Team & map](http://www.racket-lang.org/team.html) | [[Artifacts]] |
+[[Meetups]] | [[Sponsor/donate|Sponsor or make a donation]]
+
+
+***
+
+
 **What is Racket?**: Racket is a [general-purpose programming language](https://docs.racket-lang.org/quick/index.html) that’s also an ecosystem for developing programming languages. _[The Racket Manifesto](http://felleisen.org/matthias/manifesto/) outlines the origin, purpose and future direction of Racket from its creators._
 
 The [Racket Distribution](https://download.racket-lang.org) includes the Racket language(s), command line tools, and [[DrRacket]] IDE (but Racket is supported by a variety of [[IDE's and text editors]] )
