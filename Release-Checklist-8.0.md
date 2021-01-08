@@ -7,12 +7,6 @@ Although github has a nifty syntax for checking the boxes below, you should prob
     + [ ] Racket Updates: update HISTORY (updates should show `v8.0` as the most current version)
     + [ ] Update man pages in `racket/man/man1`: `racket.1`, `gracket.1`, `raco.1`
 
-* [ ] {Robby Findler <robby@cs.northwestern.edu>}
-   - [ ] Updates:
-     + [ ] DrRacket Updates: update HISTORY
-     + [ ] Redex Updates: update HISTORY (updates should show `v8.0` as the most current version)
-     + [ ] Update man pages in `racket/man/man1`: `drracket.1`
-
 * [ ] {John Clements <clements@racket-lang.org>}
   - [ ] Updates:
     + [ ] Stepper Updates: update HISTORY
