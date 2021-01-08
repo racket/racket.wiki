@@ -12,6 +12,7 @@
 
 ***
 
+New!: Racket guide translated to Chinese: https://github.com/OnRoadZy/RackGuideInChinese  
 
 **What is Racket?**: Racket is a [general-purpose programming language](https://docs.racket-lang.org/quick/index.html) that’s also an ecosystem for developing programming languages. _[The Racket Manifesto](http://felleisen.org/matthias/manifesto/) outlines the origin, purpose and future direction of Racket from its creators._
 
