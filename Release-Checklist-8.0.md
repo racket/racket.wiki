@@ -111,14 +111,7 @@ Although github has a nifty syntax for checking the boxes below, you should prob
    env RACKET=~/Desktop/Racket\ v6.3.90.900/bin/racket ./run.sh
    ```
    + [ ] Ensure that previous version of DrRacket's preference files still starts up with new DrRacket
-     
-  - [ ] Contracts Tests:
-   ```
-   racket -l tests/racket/contract/all
-   racket -l tests/racket/contract-stress-argmin
-   racket -l tests/racket/contract-stress-take-right
-   ```
-
+    
   - [ ] Games Tests: play a bunch of games (not automated)
   - [ ] Teachpacks Tests: image tests
    ```
