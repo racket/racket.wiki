@@ -26,26 +26,6 @@ Although github has a nifty syntax for checking the boxes below, you should prob
 
 * [ ] {Blockers}
 
-* [ ] {Matthew Flatt <mflatt@cs.utah.edu>}
-  - [ ] Create an executable from a BSL program
-   ```
-   # make big-bang program with literal image in DrRacket, 
-   # then create executable
-   ```
-  - [ ] Try creating a BSL sandbox in DrRacket
-   ```
-   (require racket/sandbox)
-   (define e (make-evaluator 'lang/htdp-beginner))
-   ```
-  - [ ] Run COM tests
-   ```
-   racket -l tests/racket/com
-   ```
-  - [ ] Run the unix installer tests (in "distro-build-test" package)
-   ```
-   racket -l distro-build/tests/unix-installer <version>
-   ```
-
 * [ ] {Robby Findler <robby@cs.northwestern.edu>}
   - [ ] DrRacket Tests: 
    ```
