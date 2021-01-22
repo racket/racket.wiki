@@ -172,11 +172,13 @@ Although github has a nifty syntax for checking the boxes below, you should prob
 * [ ] {Sam Tobin-Hochstadt <samth@ccs.neu.edu>}
   - [ ] Match Tests:
   ```
+  raco pkg install --skip-installed --auto racket-test
   raco test -l tests/match/main
   ```
   
   - [ ] Typed Racket Tests:
   ```
+  raco pkg install --skip-installed --auto typed-racket-test
   racket -l typed-racket-test -- --all
   ```
 
@@ -351,6 +353,7 @@ Although github has a nifty syntax for checking the boxes below, you should prob
   - [ ] Lazy stepper tests
 
     ```
+    raco pkg install --skip-installed --auto htdp-test
     raco test -l tests/stepper/automatic-tests.rkt
     ```
 
