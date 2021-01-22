@@ -9,19 +9,6 @@ Although github has a nifty syntax for checking the boxes below, you should prob
       the text "merge" in the commit message, or tell me if there
       are no such changes.)
 
-* [ ] {Sam Tobin-Hochstadt <samth@ccs.neu.edu>}
-  - [ ] Typed Racket Updates: update HISTORY
-      (updates should show `v8.0` as the most current version; include
-      the text "merge" in the commit message, or tell me if there 
-      are no such changes.)
-
-* [ ] {Matthias Felleisen <matthias@ccs.neu.edu>}
-  - [ ] Updates:
-    + [ ] Teachpack Updates: update HISTORY
-      (updates should show `v8.0` as the most current version; include
-      the text "merge" in the commit message, or tell me if there are no such
-      changes.)
-
 # Testing
 
 * [ ] {Blockers}
@@ -55,38 +42,6 @@ Although github has a nifty syntax for checking the boxes below, you should prob
   - [ ] Release tests for the Windows release:
     + [ ] Test that the `racket-minimal` source release compiles fine; follow the instructions in `src/README`.
     + [ ] Test that the binary installers for both work.
-
-* [ ] {Sam Tobin-Hochstadt <samth@ccs.neu.edu>}
-  - [ ] Match Tests:
-  ```
-  raco test -l tests/match/main
-  ```
-  
-  - [ ] Typed Racket Tests:
-  ```
-  racket -l typed-racket-test -- --all
-  ```
-
-  - [ ] Unit Contract Tests
-    ```
-    raco test -l tests/units/test-unit-contracts
-    ```
-
-  - [ ] Contract Region Tests
-    ```
-    racket -l tests/racket/contract/define-contract
-    racket -l tests/racket/contract/with-contract
-    ```
-
-  - [ ] Class Contract Tests
-    ```
-    racket -l tests/racket/contract/class
-    ```
-
-  - [ ] EoPL Tests
-    ```
-    raco test -c eopl/tests
-    ```
 
 * [x] {Matthias Felleisen <matthias@ccs.neu.edu>}
   - [x] Teachpacks Tests: check that new teachpacks are addable
