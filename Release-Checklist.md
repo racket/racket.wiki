@@ -71,7 +71,7 @@ Although github has a nifty syntax for checking the boxes below, you should prob
    ```
   - [ ] R6RS Tests
    ```
-   racket -l tests/r6rs/run.sps   # 3 failures expected
+   racket -l tests/r6rs/run.sps   # 1 failure expected; 3 failures expected for BC
    ```
   - [ ] PCPS test suite (in "pcps-test" repo)
    ```
