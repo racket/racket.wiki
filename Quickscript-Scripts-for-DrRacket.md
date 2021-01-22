@@ -9,7 +9,7 @@ https://github.com/Metaxal/quickscript
 * [move-line up/down](https://gist.github.com/Metaxal/77f5f33d558b0739ee6eff27e1d4f62e)
 * [delete-line](https://gist.github.com/StevenKW/362707021bfe42bd5389aa5bce16d550)
 * [interactions2pdf](https://gist.github.com/Metaxal/8e22dcdd48cefb61fcd843e02b345493)
-* [rename-file](https://gist.github.com/Metaxal/31859c787804b4e40a1b2154172edcc3)
+* [rename current file](https://gist.github.com/Metaxal/31859c787804b4e40a1b2154172edcc3)
 * [clipboard->text+url](https://gist.github.com/Metaxal/66bfe03ea875100933fea017187c8a1c)
-* [open-multi](https://gist.github.com/Metaxal/3ed323747e1af0bd4df5acd56b03b45e)
+* [open multiple files at once](https://gist.github.com/Metaxal/3ed323747e1af0bd4df5acd56b03b45e)
 * [add yours here] ...
