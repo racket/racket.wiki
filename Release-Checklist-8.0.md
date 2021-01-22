@@ -22,7 +22,6 @@ Although github has a nifty syntax for checking the boxes below, you should prob
    tests/stepper/manual-tests.txt ;; follow the instructions in this file
    ```
   - [ ] Release tests for (a chosen) linux release:
-    + [ ] Test that the `racket-minimal` source release compiles on linux
     + [ ] Test that the binary installer for linux works in unix-style mode
           (install then start racket) [FIXME: is this enough?]
   - [ ] Release tests for the Mac OS release:
