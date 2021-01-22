@@ -35,26 +35,6 @@ Although github has a nifty syntax for checking the boxes below, you should prob
     + [ ] Test that the `racket-minimal` source release compiles fine; follow the instructions in `src/README`.
     + [ ] Test that the binary installers for both work.
 
-* [x] {Matthias Felleisen <matthias@ccs.neu.edu>}
-  - [x] Teachpacks Tests: check that new teachpacks are addable
-      ```
-      1. create foo.rkt: #lang racket (define x 0) (provide x)
-      2. create bar.rkt: #lang htdp/bsl (require "foo.rkt") x; RUN and check for 0 to pop out
-      3. delete require line, use teach pack menu to add foo.rkt; RUN and check for 0 to pop out
-      4. delete foo.rkt and bar.rkt
-      ```
-
-  - [x] Teachpack Docs: check teachpack docs in the bundles
-      ```
-      type "big-bang" into Definitions area, highlight, use F1; check for manuals 
-      ```
-
-  - [x] Try teaching-languages testing framework (check-expect)
-      ```
-      run tests in plt: extra-pkgs/htdp/htdp-test/tests/test-engine/
-      ```
-
-  - [x] Test #lang htdp/* languages
 
 * [ ] {John Clements <clements@racket-lang.org>}
   - [ ] Stepper Tests
