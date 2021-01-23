@@ -7,8 +7,6 @@ Although github has a nifty syntax for checking the boxes below, you should prob
 
 * [ ] {Robby Findler <robby@cs.northwestern.edu>}
     
-  - [ ] Games Tests: play a bunch of games (not automated)
-
   - [ ] Release tests for the Windows release:
     + [ ] Test that the `racket-minimal` source release compiles fine; follow the instructions in `src/README`.
     + [ ] Test that the binary installers for both work.
