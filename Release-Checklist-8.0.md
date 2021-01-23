@@ -6,7 +6,6 @@ Although github has a nifty syntax for checking the boxes below, you should prob
 * [ ] {Blockers}
 
 * [ ] {Robby Findler <robby@cs.northwestern.edu>}
-   + [ ] Ensure that previous version of DrRacket's preference files still starts up with new DrRacket
     
   - [ ] Games Tests: play a bunch of games (not automated)
 
