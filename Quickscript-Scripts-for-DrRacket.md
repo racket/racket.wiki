@@ -12,4 +12,5 @@ https://github.com/Metaxal/quickscript
 * [rename current file](https://gist.github.com/Metaxal/31859c787804b4e40a1b2154172edcc3)
 * [clipboard->text+url](https://gist.github.com/Metaxal/66bfe03ea875100933fea017187c8a1c)
 * [open multiple files at once](https://gist.github.com/Metaxal/3ed323747e1af0bd4df5acd56b03b45e)
+* [new file in same directory](https://gist.github.com/Metaxal/e66dc7bdfadd3002252ddb5caecae124)
 * [add yours here] ...
