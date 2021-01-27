@@ -1,5 +1,14 @@
 The following page attempts to bring together resources for language developers.
 
+## Videos
+* [All Programming Language Suck? Just Build Your Own! – Language-Oriented Programming with Racket](https://media.ccc.de/v/rc3-257534-all_programming_language_suck_just_build_your_own_language_oriented_programming_with_racket#t=845)
+* [Make your own language with Racket](https://fosdem.org/2019/schedule/event/makeownlangracket/) by Jérôme Martin at FOSDEM2019
+* [(#lang) Video at BOB 2018](https://lang.video/blog/2018/04/17/video-at-bob-2018/)
+* [Building languages in an afternoon](https://youtu.be/TfehOLha-18)
+* [#lang overscan: Transform live video streams with code and a REPL!!](https://youtu.be/2aOqaE6oByA)
+* Building Languages in Racket  [video](https://youtu.be/y1rOWZkALto) [code](http://www.cs.utah.edu/plt/scratchy/)  (tutorial at Racket-Con 2012)
+* [First lecture of Brown cs173 programming languages course](https://youtu.be/3N__tvmZrzc?t=2412) rest: <http://cs.brown.edu/courses/cs173/2012/Videos/>
+
 ## Learning 
 * [The Racket Guide: (17) Creating Languages](https://docs.racket-lang.org/guide/languages.html)
 * _[Beautiful Racket](https://beautifulracket.com): Make your own programming languages with Racket_ by Matthew But­t­er­ick (book)
@@ -22,13 +31,6 @@ The following page attempts to bring together resources for language developers.
 
 Search: [`#lang` in the documentation](http://docs.racket-lang.org/search/index.html?q=H%3A) 
 
-## Videos
-* [Make your own language with Racket](https://fosdem.org/2019/schedule/event/makeownlangracket/) by Jérôme Martin at FOSDEM2019
-* [(#lang) Video at BOB 2018](https://lang.video/blog/2018/04/17/video-at-bob-2018/)
-* [Building languages in an afternoon](https://youtu.be/TfehOLha-18)
-* [#lang overscan: Transform live video streams with code and a REPL!!](https://youtu.be/2aOqaE6oByA)
-* Building Languages in Racket  [video](https://youtu.be/y1rOWZkALto) [code](http://www.cs.utah.edu/plt/scratchy/)  (tutorial at Racket-Con 2012)
-* [First lecture of Brown cs173 programming languages course](https://youtu.be/3N__tvmZrzc?t=2412) rest: <http://cs.brown.edu/courses/cs173/2012/Videos/>
 
 ## Papers
 [A Programmable Programming Language](https://cacm.acm.org/magazines/2018/3/225475-a-programmable-programming-language/fulltext) by Matthias Felleisen, Robert Bruce Findler, Matthew Flatt, Shriram Krishnamurthi, Eli Barzilay, Jay McCarthy, Sam Tobin-Hochstadt. Communications of the ACM, March 2018, Vol. 61 No. 3, Pages 62-71. DOI 10.1145/3127323
