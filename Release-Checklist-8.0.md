@@ -15,7 +15,6 @@ Although github has a nifty syntax for checking the boxes below, you should prob
 * [ ] {John Clements <clements@racket-lang.org>}
   - [ ] Stepper Tests
    ```
-   tests/stepper/run-manual-tests.rkt ;; run in DrRacket, ensure that expected failures occur.
    tests/stepper/manual-tests.txt ;; follow the instructions in this file
    ```
   - [ ] FrTime Tests (in frtime/demos) *set language level to frtime before running*
@@ -26,11 +25,6 @@ Although github has a nifty syntax for checking the boxes below, you should prob
     + [ ] Test that a sampling of graphical demos (e.g., `analog-clock.rkt`,
         `tetris.rkt`) work as expected, responding to relevant key and mouse
         events and interactions with control widgets.
-  - [ ] Inspect icons
-    ```
-    raco docs icons # then look at them (look for icons, ensure no red error text on the page)
-    ```
-
 * [ ] {Stephen Chang <stchang@ccs.neu.edu>}
   - [ ] Lazy Racket Tests
     
