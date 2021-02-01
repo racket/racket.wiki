@@ -27,6 +27,9 @@ Although github has a nifty syntax for checking the boxes below, you should prob
 ### Blockers (Don't delete when finished)
 
 * [ ] package regressions
-  - [ ] quickscript... Laurent surprised by new #%app arrows pointing to zero-width snips
+  - [x] quickscript... Laurent surprised by new #%app arrows pointing to zero-width snips,
+        but says (2021-02-01 email) that it shouldn't affect the release.
 
 * [ ] doc commits?
+
+* [ ] odbc bug fix from ryan: matthew, robby, sam all say okay.
