@@ -2,8 +2,8 @@
  
 https://github.com/Metaxal/quickscript
 
-* [quickscript-extra](https://github.com/Metaxal/quickscript-extra): package with many scripts
-* [Quickscript Competition 2020](https://github.com/Quickscript-Competiton/July2020entries/issues?q=is%3Aissue+is%3Aopen+label%3Aentry): package with many scripts
+* [quickscript-extra](https://pkgs.racket-lang.org/package/quickscript-extra): package with many scripts
+* [Quickscript Competition 2020](https://pkgs.racket-lang.org/package/quickscript-competition-2020): package with many scripts
 * [url2script](https://gist.github.com/Metaxal/77391e388303af5513d09bcd640f116c): A script to easily install other scripts from gist, gitlab snippets, pasterack, pastebin
 * [Plot Selection](https://github.com/Metaxal/quickscript-extra/issues/1) (in progress) 
 * [classify-position](https://gist.github.com/Metaxal/6a25ca345e829a65a0bcfa3db3d5a82f)
