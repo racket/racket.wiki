@@ -6,7 +6,7 @@ https://github.com/Metaxal/quickscript
 * [Quickscript Competition 2020](https://pkgs.racket-lang.org/package/quickscript-competition-2020): package with many scripts
 * [url2script](https://gist.github.com/Metaxal/77391e388303af5513d09bcd640f116c): A script to easily install other scripts from gist, gitlab snippets, pasterack, pastebin
 * [Plot Selection](https://github.com/Metaxal/quickscript-extra/issues/1) (in progress) 
-* [classify-position](https://gist.github.com/Metaxal/6a25ca345e829a65a0bcfa3db3d5a82f)
+* [classify-position](https://gist.github.com/Metaxal/6a25ca345e829a65a0bcfa3db3d5a82f) (for debugging purposes)
 * [move-line up/down](https://gist.github.com/Metaxal/77f5f33d558b0739ee6eff27e1d4f62e)
 * [delete-line](https://gist.github.com/StevenKW/362707021bfe42bd5389aa5bce16d550)
 * [clipboard->text+url](https://gist.github.com/Metaxal/66bfe03ea875100933fea017187c8a1c)
