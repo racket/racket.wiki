@@ -12,11 +12,6 @@ Although github has a nifty syntax for checking the boxes below, you should prob
     + [ ] Test that the binary installers for both work.
 
 
-* [ ] {John Clements <clements@racket-lang.org>}
-  - [ ] Stepper Tests
-   ```
-   tests/stepper/manual-tests.txt ;; follow the instructions in this file
-   ```
 * [ ] {Stephen Chang <stchang@ccs.neu.edu>}
   - [ ] Lazy Racket Tests
     
@@ -29,3 +24,9 @@ Although github has a nifty syntax for checking the boxes below, you should prob
     raco test -l tests/stepper/automatic-tests.rkt
     ```
 
+### Blockers (Don't delete when finished)
+
+* [ ] package regressions
+  - [ ] quickscript?
+
+* [ ] doc commits?
