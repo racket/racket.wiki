@@ -3,8 +3,6 @@ Although github has a nifty syntax for checking the boxes below, you should prob
 
 # Testing
 
-* [ ] {Blockers}
-
 * [ ] {Robby Findler <robby@cs.northwestern.edu>}
     
   - [ ] Release tests for the Windows release:
@@ -30,6 +28,8 @@ Although github has a nifty syntax for checking the boxes below, you should prob
   - [x] quickscript... Laurent surprised by new #%app arrows pointing to zero-width snips,
         but says (2021-02-01 email) that it shouldn't affect the release.
 
-* [ ] doc commits?
+* [x] doc commits? (mostly picked)
 
-* [ ] odbc bug fix from ryan: matthew, robby, sam all say okay.
+* [ ] odbc bug fix from ryan: matthew, robby, sam all say okay. Picked, some tests not passing?
+
+* [ ] blue warning box on windows for Racket install?
