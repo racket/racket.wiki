@@ -34,3 +34,7 @@ Although github has a nifty syntax for checking the boxes below, you should prob
 
 * [ ] windows smartscreen showing a blue warning box on install. Microsoft response to submission
   appears to suggest buying an EV certificate.
+
+* [ ] release notes trumpets
+
+* [ ] release notes sperber (matthias rewrite)
