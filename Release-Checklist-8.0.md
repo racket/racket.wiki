@@ -10,27 +10,15 @@ Although github has a nifty syntax for checking the boxes below, you should prob
     + [ ] Test that the binary installers for both work.
 
 
-* [ ] {Stephen Chang <stchang@ccs.neu.edu>}
-  - [ ] Lazy Racket Tests
-    
-    ```
-    raco test -l lazy/tests/main.rkt
-    ```
-  - [ ] Lazy stepper tests
-
-    ```
-    raco test -l tests/stepper/automatic-tests.rkt
-    ```
-
 ### Blockers (Don't delete when finished)
 
-* [ ] package regressions
+* [x] package regressions
   - [x] quickscript... Laurent surprised by new #%app arrows pointing to zero-width snips,
         but says (2021-02-01 email) that it shouldn't affect the release.
 
 * [x] doc commits? (mostly picked)
 
-* [ ] odbc bug fix from ryan: matthew, robby, sam all say okay. Picked, some tests not passing?
+* [x] odbc bug fix from ryan: matthew, robby, sam all say okay. Picked, some tests not passing?
 
 * [ ] windows smartscreen showing a blue warning box on install. Microsoft response to submission
   appears to suggest buying an EV certificate.
