@@ -32,4 +32,5 @@ Although github has a nifty syntax for checking the boxes below, you should prob
 
 * [ ] odbc bug fix from ryan: matthew, robby, sam all say okay. Picked, some tests not passing?
 
-* [ ] blue warning box on windows for Racket install?
+* [ ] windows smartscreen showing a blue warning box on install. Microsoft response to submission
+  appears to suggest buying an EV certificate.
