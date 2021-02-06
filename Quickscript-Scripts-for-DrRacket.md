@@ -15,5 +15,5 @@ https://github.com/Metaxal/quickscript
 * [open multiple files at once](https://gist.github.com/Metaxal/3ed323747e1af0bd4df5acd56b03b45e)
 * [new file in same directory](https://gist.github.com/Metaxal/e66dc7bdfadd3002252ddb5caecae124)
 * [workspaces](https://gist.github.com/Metaxal/f5ea8e94b802eac947fe9ea72870624b)
-* [save-an-run](https://gist.github.com/Metaxal/2f4a301af488448c9f26a5bf10b1c4c5)
+* [save-and-run](https://gist.github.com/Metaxal/2f4a301af488448c9f26a5bf10b1c4c5)
 * [add yours here] ...
