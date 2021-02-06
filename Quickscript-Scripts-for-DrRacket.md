@@ -5,7 +5,7 @@ Note that if you install a package with several scripts, you can disable the scr
 
 * [quickscript-extra](https://pkgs.racket-lang.org/package/quickscript-extra): package with many scripts
 * [Quickscript Competition 2020](https://pkgs.racket-lang.org/package/quickscript-competition-2020): package with many scripts
-* [url2script](https://gist.github.com/Metaxal/77391e388303af5513d09bcd640f116c): A script to easily install other scripts from gist, gitlab snippets, pasterack, pastebin
+* [url2script](https://gist.github.com/Metaxal/77391e388303af5513d09bcd640f116c): A script to **easily install and update other scripts** from gist, gitlab snippets, pasterack, pastebin, etc.
 * [Plot Selection](https://github.com/Metaxal/quickscript-extra/issues/1) (in progress) 
 * [classify-position](https://gist.github.com/Metaxal/6a25ca345e829a65a0bcfa3db3d5a82f) (for debugging purposes)
 * [move-line up/down](https://gist.github.com/Metaxal/77f5f33d558b0739ee6eff27e1d4f62e)
