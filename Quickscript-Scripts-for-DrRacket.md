@@ -1,6 +1,7 @@
-## A collection of scripts for DrRacket's Quickscript
- 
-https://github.com/Metaxal/quickscript
+## A collection of scripts for DrRacket's [Quickscript](https://github.com/Metaxal/quickscript)
+
+Note that if you install a package with several scripts, you can disable the scripts you don't want from the Script Library. You can also configure them with [shadow scripts](https://docs.racket-lang.org/quickscript/index.html#%28part._.Shadow_scripts%29).
+
 
 * [quickscript-extra](https://pkgs.racket-lang.org/package/quickscript-extra): package with many scripts
 * [Quickscript Competition 2020](https://pkgs.racket-lang.org/package/quickscript-competition-2020): package with many scripts
