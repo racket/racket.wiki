@@ -12,6 +12,7 @@ Note that if you install a package with several scripts, you can disable the scr
 * [delete-line](https://gist.github.com/StevenKW/362707021bfe42bd5389aa5bce16d550)
 * [clipboard->text+url](https://gist.github.com/Metaxal/66bfe03ea875100933fea017187c8a1c)
 * [interactions2pdf](https://gist.github.com/Metaxal/8e22dcdd48cefb61fcd843e02b345493)
+* [print-editor](https://gist.github.com/Metaxal/0b65f604bb7c7f5a446e7ad22fff85a2)
 * [rename current file](https://gist.github.com/Metaxal/31859c787804b4e40a1b2154172edcc3)
 * [open multiple files at once](https://gist.github.com/Metaxal/3ed323747e1af0bd4df5acd56b03b45e)
 * [new file in same directory](https://gist.github.com/Metaxal/e66dc7bdfadd3002252ddb5caecae124)
