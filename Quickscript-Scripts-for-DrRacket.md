@@ -18,4 +18,5 @@ Note that if you install a package with several scripts, you can disable the scr
 * [new file in same directory](https://gist.github.com/Metaxal/e66dc7bdfadd3002252ddb5caecae124)
 * [workspaces](https://gist.github.com/Metaxal/f5ea8e94b802eac947fe9ea72870624b)
 * [save-and-run](https://gist.github.com/Metaxal/2f4a301af488448c9f26a5bf10b1c4c5)
+* [fix-true-false](https://gist.github.com/Metaxal/52ec3ee6fc43b0e8917d19c3daf2c57b)
 * [add yours here] ...
