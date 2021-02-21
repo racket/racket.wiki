@@ -17,11 +17,15 @@ Notes:
    * response from racket-users+subconfirm@googlegroups.com classified as spam (Microsoft hosted account tied to teams 365 etc etc)
    * subject ** Join request for Racket Users [{ENSiyYEGGM26U3XNXRQ0}]**
    * Message body
-` We received your request to join racket-users.
+
+```
+We received your request to join racket-users.
 
 In order for us to complete the request, please reply to this email or click below:
 
-Join This Group`
+Join This Group
+
+```
 
 
 # announce@racket-lang.org	
