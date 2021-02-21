@@ -14,7 +14,8 @@ Notes:
 * https://lists.racket-lang.org/listinfo broken link in text _ The complete list of public mailing lists is available on this page._
 * https://groups.google.com/forum/#!forum/racket-users/join requires signin from mobile
 * blank email to racket-users+subscribe@googlegroups.com from account with no (known) google account
-   * no immediate response
+   * response from racket-users+subconfirm@googlegroups.com classified as spam (Microsoft hosted account tied to teams 365 etc etc)
+   * 
 
 # announce@racket-lang.org	
 
