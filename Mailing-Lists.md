@@ -26,7 +26,7 @@ In order for us to complete the request, please reply to this email or click bel
 Join This Group
 
 ```
-
+Join link: https://groups.google.com/group/racket-users/subscribe
 
 # announce@racket-lang.org	
 
