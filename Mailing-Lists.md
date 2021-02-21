@@ -28,6 +28,8 @@ Join This Group
 ```
 Join link: https://groups.google.com/group/racket-users/subscribe
 
+* you must **reply** to the email to join without using or creating a google account 
+
 # announce@racket-lang.org	
 
 A low-volume, moderated list for announcements, only. (These are posted on the users list too, no need to subscribe to both.)
