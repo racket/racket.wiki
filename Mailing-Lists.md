@@ -13,7 +13,8 @@ Notes:
 * https://github.com/racket/racket-lang-org/issues/154
 * https://lists.racket-lang.org/listinfo broken link in text _ The complete list of public mailing lists is available on this page._
 * https://groups.google.com/forum/#!forum/racket-users/join requires signin from mobile
-* 
+* blank email to racket-users+subscribe@googlegroups.com 
+   * no immediate response
 
 # announce@racket-lang.org	
 
