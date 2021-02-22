@@ -10,6 +10,7 @@
 * [Can I run Racket on Android?](#can-i-run-racket-on-android)
 * [Can I integrate Racket with other programming languages?](#can-i-integrate-racket-with-other-programming-languages)
 * [What is the difference between pict, draw, metapict and 2htdp image?](https://github.com/racket/racket/wiki/Frequently-Asked-Questions#what-is-the-difference-between-pict-metapict-draw-and-2htdpimage)
+* [Why do Racketeers say "The toplevel is hopeless?"](#the-toplevel-is-hopeless)
 
 
 ***
@@ -91,3 +92,13 @@ https://docs.racket-lang.org/metapict/index.html
 > The `2htdp/image` package provides a number of basic image construction functions, along with combinators for building more complex images out of existing images. Basic images include various polygons, ellipses and circles, and text, as well as bitmaps. Existing images can be rotated, scaled, flipped, and overlaid on top of each other. - https://docs.racket-lang.org/teachpack/2htdpimage.html
 
 > The racket/draw library provides a drawing API that is based on the PostScript drawing model. It supports line drawing, shape filling, bitmap copying, alpha blending, and affine transformations (i.e., scale, rotation, and translation). - https://docs.racket-lang.org/draw/overview.html
+
+## The toplevel is hopeless
+If you hear the phrase "The toplevel is hopeless", the speaker is 
+refering to a number of issues with the toplevel (often the repl).
+There are several issues, but boil down to a clash of expections
+of program behaviour in the repl vs inside a module.
+
+A series of posts and discussions on the topic can be found here:
+
+https://gist.github.com/samth/3083053
