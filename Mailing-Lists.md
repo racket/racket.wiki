@@ -4,31 +4,19 @@ _This information is taken from https://lists.racket-lang.org/ and **other sourc
 
 A discussion list for all things related to Racket. Ask your questions here!
 
-the link https://groups.google.com/forum/#!forum/racket-users/join - previously this didn't require a google account.
+* the link https://groups.google.com/forum/#!forum/racket-users/join requires a google account.
 
-I believe sending an email to racket-users+subscribe@googlegroups.com should work to subscribe.
-(Use racket-users+unsubscribe@googlegroups.com to unsubscribe)
+* Sending an email to racket-users+subscribe@googlegroups.com should work to subscribe does not require a google account. 
+  * you must **reply** to the email to join without using or creating a google account.
+
+* Use racket-users+unsubscribe@googlegroups.com to unsubscribe
 
 Notes: 
 * https://github.com/racket/racket-lang-org/issues/154
 * https://lists.racket-lang.org/listinfo broken link in text _ The complete list of public mailing lists is available on this page._
-* https://groups.google.com/forum/#!forum/racket-users/join requires signin from mobile
-* blank email to racket-users+subscribe@googlegroups.com from account with no (known) google account
-   * response from racket-users+subconfirm@googlegroups.com classified as spam (Microsoft hosted account tied to teams 365 etc etc)
-   * subject ** Join request for Racket Users [{ENSiyYEGGM26U3XNXRQ0}]**
-   * Message body
+* https://groups.google.com/forum/#!forum/racket-users/join requires google signin
 
-```
-We received your request to join racket-users.
-
-In order for us to complete the request, please reply to this email or click below:
-
-Join This Group
-
-```
-Join link: https://groups.google.com/group/racket-users/subscribe
-
-* you must **reply** to the email to join without using or creating a google account 
+* Join link: https://groups.google.com/group/racket-users/subscribe
 
 # announce@racket-lang.org	
 
