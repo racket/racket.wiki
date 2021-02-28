@@ -9,6 +9,7 @@
 [Team & map](http://www.racket-lang.org/team.html) | [[Artifacts]] |
 [[Meetups]] | [[Sponsor/donate|Sponsor or make a donation]]
 
+DrRacket can be used **out-of-the-box** to create, debug and compile programs. (menu: `Racket`-> `Create Executable...`)
 
 ***
 
