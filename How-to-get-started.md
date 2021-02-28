@@ -12,8 +12,6 @@ The [getting-started](https://docs.racket-lang.org/getting-started/index.html) g
 
 ## Configuring your environment/editor
 
-DrRacket can be used **out-of-the-box** to create, debug and compile programs. (menu: `Racket`-> `Create Executable...`)
-
 IDE/Editor: 
 * DrRacket IDE (included in Racket installer)
 * Emacs: [Racket Mode](https://www.racket-mode.com) 
