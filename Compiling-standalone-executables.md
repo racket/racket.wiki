@@ -6,7 +6,8 @@ DrRacket can be used **out-of-the-box** to create, debug and compile programs. (
 2. Start DrRacket
 3. Choose the language: **The Racket language** in the Language dialog. 
 _This shows up the first time you use DrRacket_
-4. Paste this simple GUI app into the
+4. Paste this simple GUI app into DrRacket. (the top 'Definitions' bit - take care to replace the `#lang racket` with the `#lang racket/gui` so you don't have two `#lang ...` lines)
+
 ```scheme
 #lang racket/gui
 
