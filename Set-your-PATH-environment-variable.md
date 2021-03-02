@@ -2,7 +2,9 @@ Hot Tip: [[Set your PATH environment variable]] so you can use [`raco`](https://
 
 On macOS:
 
-* `sudo sh -c 'echo "/Applications/Racket v8.0/bin" >> /etc/paths.d/racket'`
+* The menu item to configure Mac OS `$path` is in the "Help" menu: "Configure Command Line for Racket...".
+
+* you cal also do this manually with `sudo sh -c 'echo "/Applications/Racket v8.0/bin" >> /etc/paths.d/racket'`
   (If you have installed a previous version you may want to edit `/etc/paths.d/racket` to remove the old paths. I used `vi` but you may prefer to delete the file with `sudo rm /etc/paths.d/racket`, and recreate it with the above command)
 
 NB `sudo xattr -r -d com.apple.quarantine /Applications/Racket v8.0/` can be used if there is a signing problem.
