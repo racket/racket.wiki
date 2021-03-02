@@ -9,8 +9,8 @@ If you are using Linux, or if you are comfortable with the command line, you can
 First, download Racket: https://download.racket-lang.org
 
 Start the DrRacket IDE:
-* Windows: Click on the Windows menu and enter `drracket` in the search box
-* MacOS: Open `spotlight` and enter `drracket` 
+* **Windows:** Click on the Windows menu and enter `drracket` in the search box.
+* **MacOS X:** DrRacket is in the **Applications** folder. Otherwise, open Spotlight (Cmd+space) and enter `drracket`.
 
 ### 2. Option 1: You were handed out a single file, say `my-program.rkt`
 
@@ -21,8 +21,8 @@ Now, click on `Run` or press F5. If nothing happens or if you see an error in re
 or, if there's a corresponding website, look for more instructions there.
 
 If it works however, and you intend to run the program multiple times, you don't need to open DrRacket every time you want to run this program though.
-* Windows: In the Windows File Explorer, look for `my-program.rkt`, right click on it, and associate it with the `racket.exe` executable, which is found usually in `C:\Program Files\Racket`.
-* MacOS X: _please someone fill this in_
+* **Windows:** In the Windows File Explorer, look for `my-program.rkt`, right click on it, and associate it with the `racket.exe` executable, which is found usually in `C:\Program Files\Racket`.
+* **MacOS X:** _please someone fill this in_
 
 ### 2. Option 2: You were told to try out the package named `a-cool-game` (say)
 
@@ -44,8 +44,8 @@ and click on the Run button (top right) or press F5.
 If nothing happens, you'll have to look for more information on the package's website about how to use it.
 
 If it works however, you don't need to start DrRacket each time you want to start `a-cool-game`.
-* Windows: XXX
-* MacOS X: XXX
+* **Windows:** XXX
+* **MacOS X:** XXX
 
 **TODO**: _How to make a launcher without going through DrRacket?_
 _On Windows for example, one can right-click on a racket file then select a program and choose the racket executable in `C:\Program Files\Racket\racket.exe`._
