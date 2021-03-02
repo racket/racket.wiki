@@ -1,5 +1,11 @@
 The [getting-started](https://docs.racket-lang.org/getting-started/index.html) guide covers installation, and learning resources for both beginners and experienced programmers.
 
+
+Installing and running Racket for the first time on
+* Windows: https://youtu.be/PT9hbSFyP1k
+* MacOS https://youtu.be/o4-baTdEJWQ
+
+
 ## Getting Racket:
 
 * [Download official Racket](https://download.racket-lang.org) -> includes Linux, MacOS, Windows and UNIX. 
