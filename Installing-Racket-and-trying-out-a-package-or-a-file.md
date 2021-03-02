@@ -9,8 +9,8 @@ If you are using Linux, or if you are comfortable with the command line, you can
 First, download Racket: https://download.racket-lang.org
 
 Start the DrRacket IDE:
-* Windows: XXX
-* MacOS: XXX
+* Windows: Click on the Windows menu and enter `drracket` in the search box
+* MacOS: Open `spotlight` and enter `drracket` 
 
 ### 2. Option 1: You were handed out a single file, say `my-program.rkt`
 
