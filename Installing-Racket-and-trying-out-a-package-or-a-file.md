@@ -59,15 +59,9 @@ _But this doesn't work well when installing a package, as the latter is hidden i
 
 Download Racket: https://download.racket-lang.org
 
-Note for Linux users: The file to download is a `.sh`. Once downloaded, you can 
+Note for Linux users: The file to download is a `.sh`. Once downloaded, you can do `sudo sh racket-something.sh` to install it, and follow the instructions.
 
-### 2. Setting up PATH
-
-* Windows: Follow [these instructions](https://beautifulracket.com/setting-the-windows-path.html)
-* MacOS X: Follow [these instructions](https://beautifulracket.com/setting-the-mac-os-path.html)
-* Linux:
-  * If you have chosen a Unix-style installation, you shouldn't have anything to do.
-  * Otherwise, on Ubuntu, try [these instructions](https://askubuntu.com/a/3757/48734). For other Linux, you probably know what to do.
+Then [[set your PATH environment variable]].
 
 ### 3. Option 1: You were handed out a single file, say `my-program.rkt`
 
