@@ -6,9 +6,9 @@ If you are using Linux, or if you are comfortable with the command line, you can
 
 ### 1. Installation
 
-First, download Racket: https://download.racket-lang.org
+First, download and install Racket: https://download.racket-lang.org
 
-Start the DrRacket IDE:
+Once installed, start the DrRacket IDE:
 * **Windows:** Click on the Windows menu and enter `drracket` in the search box.
 * **macOS:** DrRacket is in the **Applications** folder. Otherwise, open Spotlight (Cmd+space) and enter `drracket`.
 
