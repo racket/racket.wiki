@@ -4,6 +4,14 @@
 
 * In DrRacket, click on **Help** then **Configure Command Line for Racket…**: This will configure your `$path` environment variable properly.
 
+You can also set the `$path` by configuring `/etc/paths.d/racket` from the command line:
+* If you have a single installation of Racket (the default), just type:
+`sudo sh -c 'echo "/Applications/Racket v8.0/bin" > /etc/paths.d/racket'`
+
+* If you have multiple installations of Racket (unusual), type instead:
+`sudo sh -c 'echo "/Applications/Racket v8.0/bin" >> /etc/paths.d/racket'`
+but you may wish to edit the file `/etc/paths.d/racket` to remove obsolete paths.
+
 * If you prefer the command line, you can do `sudo sh -c 'echo "/Applications/Racket v8.0/bin" >> /etc/paths.d/racket'`
   (If you have installed a previous version you may want to edit `/etc/paths.d/racket` to remove the old paths. I used `vi` but you may prefer to delete the file with `sudo rm /etc/paths.d/racket`, and recreate it with the above command)
 
