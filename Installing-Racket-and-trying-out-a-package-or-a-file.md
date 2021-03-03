@@ -14,7 +14,7 @@ Start the DrRacket IDE:
 
 ### 2. Option 1: You were handed out a single file, say `my-program.rkt`
 
-Save the file `my-program.rkt` somewhere in your home directory.
+Save the file `my-program.rkt` somewhere in your **Users** directory.
 Then, in DrRacket, click on `File | Open…` and look for `my-program.rkt`.
 
 Now, click on `Run` or press F5. If nothing happens or if you see an error in red, either you should reach out to the person who handed you the program,
@@ -36,7 +36,7 @@ If the package has a README, you should follow the instructions there to run it.
 In DrRacket, you should see two panels.
 In the top panel, type the following, replacing `a-cool-game` with the actual package name:
 ```racket
-#lang racket
+#lang racket/base
 (require a-cool-game)
 ```
 and click on the Run button (top right) or press F5.
@@ -44,13 +44,7 @@ and click on the Run button (top right) or press F5.
 If nothing happens, you'll have to look for more information on the package's website about how to use it.
 
 If it works however, you don't need to start DrRacket each time you want to start `a-cool-game`.
-* **Windows:** XXX
-* **macOS:** XXX
-
-**TODO**: _How to make a launcher without going through DrRacket?_
-_On Windows for example, one can right-click on a racket file then select a program and choose the racket executable in `C:\Program Files\Racket\racket.exe`._
-_But this doesn't work well when installing a package, as the latter is hidden in the hierarchy._
-
+Just save what you've just typed to a file: **File | Save Definitions** and choose a location on your disk with a name like `start-a-cool-game.rkt`, then just follow the instructions for **Option 1**.
 
 
 ## Command line users
@@ -59,11 +53,13 @@ _But this doesn't work well when installing a package, as the latter is hidden i
 
 Download Racket: https://download.racket-lang.org
 
-Note for Linux users: The file to download is a `.sh`. Once downloaded, you can do `sh racket-something.sh` to install it, and follow the instructions. You may need `sudo` if you choose a Unix-style installation.
+Linux users: 
+* The file to download is a `.sh`. Once downloaded, you can do `sh racket-something.sh` to install it, and follow the instructions. You may need `sudo` if you choose a Unix-style installation. 
+* Ubuntu/Debian: Racket is available via the Software Center (or `apt`) but it may be a few version behind, so this is not really the recommended way.
 
-Then [[set your PATH environment variable]].
+### 2. Follow these steps to [[set your PATH environment variable]].
 
-### 2. Option 1: You were handed out a single file, say `my-program.rkt`
+### 3. Option 1: You were handed out a single file, say `my-program.rkt`
 
 Save `my-program.rkt` somewhere in your home directory.
 Open a terminal, `cd` to the corresponding directory then enter:
@@ -73,7 +69,7 @@ racket my-program.rkt
 
 And voilà. If it doesn't work, you should reach out to the person who handed you the file.
 
-### 2. Option 2: You were told to try out the package named `a-cool-game` (say)
+### 3. Option 2: You were told to try out the package named `a-cool-game` (say)
 
 First, install the package (and its dependencies):
 ```shell
