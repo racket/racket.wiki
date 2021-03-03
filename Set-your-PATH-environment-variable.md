@@ -13,6 +13,8 @@ Note 2: If you have installed Racket via [homebrew](https://brew.sh/), you shoul
 
 **On Windows 10:**
 
+* On Racket 8.1 or later: and click on **Help** then **Configure Command Line for Racket…**: This will configure your `PATH` environment variable properly.
+
 * Add the location of the racket folder to your `%Path%` environment variable. The location is probably `C:\Program Files\Racket\`. If you don't know how to do that, [follow these steps](https://beautifulracket.com/setting-the-windows-path.html).
 
 **On Linux:**
