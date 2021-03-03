@@ -20,9 +20,7 @@ Then, in DrRacket, click on `File | Open…` and look for `my-program.rkt`.
 Now, click on `Run` or press F5. If nothing happens or if you see an error in red, either you should reach out to the person who handed you the program,
 or, if there's a corresponding website, look for more instructions there.
 
-If it works however, and you intend to run the program multiple times, you don't need to open DrRacket every time you want to run this program though.
-* **Windows:** In the Windows File Explorer, look for `my-program.rkt`, right click on it, and associate it with the `racket.exe` executable, which is found usually in `C:\Program Files\Racket`.
-* **macOS:** _please someone fill this in_
+If it works however, and you intend to run the program multiple times, you don't need to open DrRacket every time you want to run this program though: Jump to [these instructions](#3.-Creating-an-executable).
 
 ### 2. Option 2: You were told to try out the package named `a-cool-game` (say)
 
@@ -44,7 +42,16 @@ and click on the Run button (top right) or press F5.
 If nothing happens, you'll have to look for more information on the package's website about how to use it.
 
 If it works however, you don't need to start DrRacket each time you want to start `a-cool-game`.
-Just save what you've just typed to a file: **File | Save Definitions** and choose a location on your disk with a name like `start-a-cool-game.rkt`, then just follow the instructions for **Option 1**.
+Just save what you've just typed to a file: **File | Save Definitions** and choose a location on your disk with a name like `start-a-cool-game.rkt`, then follow the instructions just below.
+
+### 3. Creating an executable
+
+In DrRacket, click on **Racket | Create an executable**. 
+1. Choose a location on disk and a name. Maybe the default suits you.
+2. Check the box "Launcher".
+3. Click on **Create**.
+
+Now open a file browser, navigate to the location of the launcher and double-click on it, and voilà!
 
 
 ## Command line users
