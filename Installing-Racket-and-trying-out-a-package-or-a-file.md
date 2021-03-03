@@ -20,7 +20,7 @@ Then, in DrRacket, click on `File | Open…` and look for `my-program.rkt`.
 Now, click on `Run` or press F5. If nothing happens or if you see an error in red, either you should reach out to the person who handed you the program,
 or, if there's a corresponding website, look for more instructions there.
 
-If it works however, and you intend to run the program multiple times, you don't need to open DrRacket every time you want to run this program, though: Jump to [these instructions](#3.-Creating-an-executable).
+If it works however, and you intend to run the program multiple times, you don't need to open DrRacket every time you want to run this program, though: Jump to [these instructions](#3-creating-an-executable).
 
 ### 2. Option 2: You were told to try out the package named `a-cool-game` (say)
 
