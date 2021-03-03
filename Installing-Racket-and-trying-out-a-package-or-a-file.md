@@ -1,3 +1,8 @@
+<!-- NOTE TO EDITORS
+The purpose of this page is to guide really-new users who may not have a clue about Racket or the command line.
+Do NOT propose several options to do the same thing: Pick the most general and simplest one only.
+-->
+
 Someone handed you a Racket program, but you don't know Racket and you have no idea what to do? Read on.
 
 If you are using Linux, or if you are comfortable with the command line, you can skip to [here](#command-line-users).
