@@ -54,11 +54,12 @@ Just save what you've just typed to a file: **File | Save Definitions** and choo
 In DrRacket, click on **Racket | Create an executable**. 
 1. Choose a location on disk and a name in the field at the top. Maybe the default suits you.
 2. Check the box **Launcher**.
-3. Check the box **gracket** (unless you know it's not a graphical program)
+3. Check the box **racket**.
 4. Click on **Create**.
 
 Now open a file browser, navigate to the location of the launcher and double-click on it, and voilà!
 
+Note: If this opens a useless black window (a 'console'), you can try selecting **gracket** (instead of **racket**) on step 3. above.
 
 ## Command line users
 
