@@ -7,7 +7,9 @@
 * If you prefer the command line, you can do `sudo sh -c 'echo "/Applications/Racket v8.0/bin" >> /etc/paths.d/racket'`
   (If you have installed a previous version you may want to edit `/etc/paths.d/racket` to remove the old paths. I used `vi` but you may prefer to delete the file with `sudo rm /etc/paths.d/racket`, and recreate it with the above command)
 
-Note: `sudo xattr -r -d com.apple.quarantine /Applications/Racket v8.0/` can be used if there is a signing problem.
+Note 1: `sudo xattr -r -d com.apple.quarantine /Applications/Racket v8.0/` can be used if there is a signing problem.
+
+Note 2: If you have installed Racket via [homebrew](https://brew.sh/), you shouldn't have anything to do.
 
 **On Windows 10:**
 
