@@ -2,7 +2,13 @@ You can also develop/run Racket in a variety of online environments:
 
 In addition to [PasteRack http://pasterack.org](http://pasterack.org) it is possible to run racket in the cloud without too much effort.
 
-## https://www.jdoodle.com/execute-racket-online/  
+# http://pasterack.org/ 
+
+PasteRack is an evaluating pastebin for Racket. It is intended for development. Does not give any feedback about errors. Working demo: http://pasterack.org/pastes/47258
+
+Uncheck the "Submit as text only" box to see the output.
+
+## [www.jdoodle.com/execute-racket-online](https://www.jdoodle.com/execute-racket-online/)
 
 JDoodle is text-only. The designation of "interactive mode" means the text you type is provided to your program on the standard input.
 
@@ -14,7 +20,11 @@ rollApp - A lot like native DrRacket. Free mode does not provide a method to sav
 
   * RollApp could make sense for an administrator to choose in a school where students are Chromebook-based (primary/secondary in the US).
 
-## Glitch online IDE 
+## [Glitch online IDE https://glitch.com/~rantstack](https://glitch.com/~rantstack)
+
+Glitch: if you are comfortable with something like Docker. You include an installation of Racket into your setup step and then your program runs the web connection to be visible.
+
+Glitch.com -> RantStack source code image so you can see what is involved in setting up your own server in Racket.
 see example <https://glitch.com/~rantstack> (includes a console)
 
 
