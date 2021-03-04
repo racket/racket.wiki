@@ -2,7 +2,7 @@
 
 **On macOS:**
 
-* In DrRacket, click on **Help** then **Configure Command Line for Racket…**: This will configure your `$path` environment variable properly.
+* Open DrRacket, click on **Help** then **Configure Command Line for Racket…**: This will configure your `$path` environment variable properly.
 
 You can also set the `$path` by configuring `/etc/paths.d/racket` from the command line:
 
@@ -19,13 +19,13 @@ Note 2: If you have installed Racket via [homebrew](https://brew.sh/), you shoul
 
 **On Windows 10:**
 
-* Racket 8.1 or later: In DrRacket, click on **Help** then **Configure Command Line for Racket…**: This will configure your `PATH` environment variable properly.
+* Racket 8.1 or later: Open DrRacket, click on **Help** then **Configure Command Line for Racket…**: This will configure your `PATH` environment variable properly.
 
 * Racket 8.0 or earlier: Add the location of the racket folder to your `%Path%` environment variable. The location is probably `C:\Program Files\Racket\`. If you don't know how to do that, [follow these steps](https://beautifulracket.com/setting-the-windows-path.html).
 
 **On Linux:**
 
-* Ubuntu/Debian: If you have installed Racket via `apt` or the Software Center, or if you chose a Unix-style distribution, you shouldn't have anything to do.
+* Ubuntu/Debian: If you chose a Unix-style distribution, or youhave installed Racket via `apt` or the Software Center, you shouldn't have anything to do.
 
 * Otherwise, on Ubuntu, follow [these instructions](https://askubuntu.com/questions/3744/how-do-i-modify-my-path-so-that-the-changes-are-available-in-every-terminal-sess/3757#3757).
 
