@@ -1,5 +1,6 @@
-<!-- NOTE TO EDITORS
-The purpose of this page is to guide really-new users who may not have a clue about Racket or the command line.
+<!-- *** NOTE TO EDITORS ***
+The purpose of this page is to guide really-new users who may not have a clue about Racket or the command line,
+or users who barely know the basics of the command line and don't know Racket.
 Do NOT propose several options to do the same thing: Pick the most general and simplest one only.
 -->
 
