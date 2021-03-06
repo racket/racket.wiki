@@ -1,12 +1,20 @@
 ## A collection of scripts for DrRacket's [Quickscript](https://github.com/Metaxal/quickscript)
 
-Note that if you install a package with several scripts, you can disable the scripts you don't want from the Script Library. You can also configure them with [shadow scripts](https://docs.racket-lang.org/quickscript/index.html#%28part._.Shadow_scripts%29).
+## Packages of several scripts
 
+Below is a list of packages that contain multiple scripts. You can disable the scripts you don't want from the Script Library. You can also configure them with [shadow scripts](https://docs.racket-lang.org/quickscript/index.html#%28part._.Shadow_scripts%29).
 
 * [quickscript-extra](https://pkgs.racket-lang.org/package/quickscript-extra): package with many scripts
 * [Quickscript Competition 2020](https://pkgs.racket-lang.org/package/quickscript-competition-2020): package with many scripts
-* [url2script](https://gist.github.com/Metaxal/77391e388303af5513d09bcd640f116c): A script to **easily install and update other scripts** from gist, gitlab snippets, pasterack, pastebin, etc.
-* [Plot Selection](https://github.com/Metaxal/quickscript-extra/issues/1) (in progress) 
+
+## Standalone scripts
+
+Before you install any standalone script, you should first install the [url2script](https://gist.github.com/Metaxal/77391e388303af5513d09bcd640f116c) quickscript, as it simplifies the process and automates what it can.
+To install it, do:
+**Scripts | Manage scripts | New script…**, type url2script. This creates a new quickscript with a default template. replace the template with [this code](https://gist.githubusercontent.com/Metaxal/77391e388303af5513d09bcd640f116c/raw). Save the file and click on **Scripts | Manage scripts | Reload menu**. You now have a **Scripts | url2scripts** menu.
+
+Now, to install any of the scripts below, just copy the url of the script, then click in DrRacket on **Scripts | url2scripts | Fetch script…** and paste in the url.
+
 * [classify-position](https://gist.github.com/Metaxal/6a25ca345e829a65a0bcfa3db3d5a82f) (for debugging purposes)
 * [move-line up/down](https://gist.github.com/Metaxal/77f5f33d558b0739ee6eff27e1d4f62e)
 * [delete-line](https://gist.github.com/StevenKW/362707021bfe42bd5389aa5bce16d550)
@@ -19,4 +27,14 @@ Note that if you install a package with several scripts, you can disable the scr
 * [workspaces](https://gist.github.com/Metaxal/f5ea8e94b802eac947fe9ea72870624b)
 * [save-and-run](https://gist.github.com/Metaxal/2f4a301af488448c9f26a5bf10b1c4c5)
 * [fix-true-false](https://gist.github.com/Metaxal/52ec3ee6fc43b0e8917d19c3daf2c57b)
-* [add yours here] ...
+* [add yours here] …
+<!--
+Any script on gist, pastebin, pasterack, or any link to raw code can be imported by url2script.
+-->
+
+## Other standalone scripts
+
+Below is a list of scripts that can't be installed with url2script. So you'll have to do the copy/pasting work yourself.
+
+* [Plot Selection](https://github.com/Metaxal/quickscript-extra/issues/1) (in progress) 
+* [add yours here] …
