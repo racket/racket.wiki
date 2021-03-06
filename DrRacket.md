@@ -6,8 +6,9 @@ DrRacket can be customised;
 
 1. [Add user defined keybindings](https://docs.racket-lang.org/drracket/Keyboard_Shortcuts.html#%28part._defining-shortcuts%29)
 2. [Quickscript](https://docs.racket-lang.org/quickscript/index.html) provides the built-in scripting 
-3. [DrRacket Plugins](https://docs.racket-lang.org/tools/index.html) \- this is how many of the powerful tools such as Macro Stepper, [Todo List for DrRacket](https://docs.racket-lang.org/todo-list/index.html), [Quickscript](https://docs.racket-lang.org/quickscript/index.html) and [Files-viewer](https://docs.racket-lang.org/files-viewer/index.html) were created. Other include: 
-You can install these from the graphical package manager in DrRacket or [[Configure Command Line for Racket]] and use the following commands: 
+3. [DrRacket Plugins](https://docs.racket-lang.org/tools/index.html) - this is how many of the powerful tools included in DrRacket are created; e.g. macro-stepper and DrRacket Scripts ([Quickscript](https://docs.racket-lang.org/quickscript/index.html).
+
+There are many more DrRacket plugins in the in the [official package catalog](https://pkgs.racket-lang.org) and you can install them from the graphical package manager in DrRacket or [[Configure Command Line for Racket]] and use the following commands: 
 * `raco pkg install sicp` - SICP Support for DrRacket
 * `raco pkg install c` - This package is for writing C programs in DrRacket. 
 * `raco pkg install drracket-restore-workspace` - Restore workspace for DrRacket
