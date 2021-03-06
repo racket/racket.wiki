@@ -15,6 +15,7 @@ Installing and running Racket for the first time on
 * [[Chromebook Install]] (also PPA based) 
 * [Build from source](https://docs.racket-lang.org/racket-build-guide/build.html) 
 * [Android](https://github.com/racket/racket/wiki/Android)
+* You can also use [[Racket in the Cloud]], but these are either not free, or lack functionality you get with installing Racket and using DrRacket or Racket Mode(on Emacs).
 
 ## Configuring your environment/editor
 
