@@ -27,10 +27,16 @@ IDE/Editor:
 Environment:
 * [[Configure Command Line for Racket]]: set your PATH environment variable so you can use
   *  [`raco`](https://docs.racket-lang.org/raco/index.html) and other Racket command line tools (e.g. `scribble` & `slideshow`)
+
 Once configured you can install any packages you need from the command line; 
-  * [`raco pkg install quickscript-extra`](https://docs.racket-lang.org/quickscript/index.html) - useful scripts that extend DrRacket
-  * `raco pkg install DrRacketTheme` set the background image for DrRacket  menu: `View` -> `Set Background`
-  * `raco pkg install ...`: `pollen`, `Rebellion`,`Redex`,`Frog`,`metapict`,`nanopass`, `graph`, `zeromq`, `urlang`,`files-viewer`, `cover`,`gregor`,...
+* [`raco pkg install quickscript-extra`](https://docs.racket-lang.org/quickscript/index.html) - useful scripts that extend DrRacket.
+* `raco pkg install DrRacketTheme` - set the background image for DrRacket  menu: `View` -> `Set Background`
+* `raco pkg install files-viewer` - a file manager for DrRacket
+* `raco pkg install cover` - A code coverage tool 
+* `raco pkg install drcomplete` -  [DrComplete](https://github.com/yjqww6/drcomplete) is a set of DrRacket Plugins for better autocompletion.
+* 
+
+
 
 When you upgrade Racket: `raco pkg update --all`
 
