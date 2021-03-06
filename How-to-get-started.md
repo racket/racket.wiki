@@ -24,7 +24,7 @@ IDE/Editor:
 * [[Vim, VSC, Neovim, and many others|IDE's and text editors]]
 
 Environment:
-* [[Set your PATH environment variable]] so you can use [`raco`](https://docs.racket-lang.org/raco/index.html) and other Racket command line functions (e.g. `scribble` & `slideshow`)
+* Configure your Command Line for Racket: [[Set your PATH environment variable]] so you can use [`raco`](https://docs.racket-lang.org/raco/index.html) and other Racket command line tools (e.g. `scribble` & `slideshow`)
 * Install any packages you need; 
   * [`raco pkg install quickscript-extra`](https://docs.racket-lang.org/quickscript/index.html) - useful scripts that extend DrRacket
   * `raco pkg install DrRacketTheme` set the background image for DrRacket  menu: `View` -> `Set Background`
