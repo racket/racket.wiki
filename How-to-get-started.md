@@ -9,9 +9,9 @@ Installing and running Racket for the first time on
 ## Getting Racket:
 
 * [Download official Racket](https://download.racket-lang.org) -> includes Linux, MacOS, Windows and UNIX. 
-   * The Linux build is generic enough that it should work on most distributions, including relatively old distributions.
-* [Racket Ubuntu PPA](https://launchpad.net/~plt/+archive/ubuntu/racket) is now updated for version 7.9 as well, and available on
-[current Ubuntu versions](https://wiki.ubuntu.com/Releases):
+   * The Linux installer is the recommended way to install on Linux and should work on most distributions, including relatively old distributions.
+   * Many Linux package managers do not have the latest release: https://repology.org/project/racket/badges
+   * [Racket Ubuntu PPA](https://launchpad.net/~plt/+archive/ubuntu/racket) is available on [current Ubuntu versions](https://wiki.ubuntu.com/Releases)
 * [[Chromebook Install]] (also PPA based) 
 * [Build from source](https://docs.racket-lang.org/racket-build-guide/build.html) 
 * [Android](https://github.com/racket/racket/wiki/Android)
