@@ -72,7 +72,7 @@ Linux users:
 * The file to download is a `.sh`. Once downloaded, you can do `sh racket-something.sh` to install it, and follow the instructions. You may need `sudo` if you choose a Unix-style installation. 
 * Ubuntu/Debian: Racket is available via the Software Center (or `apt`) but it may be a few version behind, so this is not really the recommended way.
 
-### 2. Follow these steps to [[set your PATH environment variable]].
+### 2. Follow these steps to [[Configure Command Line for Racket]].
 
 ### 3. Option 1: You were handed out a single file, say `my-program.rkt`
 
