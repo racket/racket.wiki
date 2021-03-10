@@ -1,4 +1,4 @@
-## A collection of scripts for DrRacket's [Quickscript](https://github.com/Metaxal/quickscript)
+A collection of scripts for DrRacket's [Quickscript](https://github.com/Metaxal/quickscript).
 
 ## Packages of several scripts
 
