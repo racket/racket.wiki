@@ -1,4 +1,6 @@
-A collection of scripts for DrRacket's [Quickscript](https://github.com/Metaxal/quickscript).
+A collection of scripts for DrRacket's [Quickscript](https://github.com/Metaxal/quickscript). 
+
+Scripts can be install either by installing a package, or fetched from a url with `url2script` for single-file scripts, or merely copy/pasted in a new script.
 
 ## Packages of several scripts
 
