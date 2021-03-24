@@ -4,7 +4,7 @@ Scripts can be install either by installing a package, or fetched from a url wit
 
 ## Packages of several scripts
 
-Below is a list of packages that contain multiple scripts. You can disable the scripts you don't want from the Script Library. You can also configure them with [shadow scripts](https://docs.racket-lang.org/quickscript/index.html#%28part._.Shadow_scripts%29).
+Below is a list of packages that contain multiple scripts. You can install them with `raco pkg install` or from `File|Install package…` in DrRacket. You can disable the scripts you don't want from the Script Library. You can also configure them with [shadow scripts](https://docs.racket-lang.org/quickscript/index.html#%28part._.Shadow_scripts%29).
 
 * [quickscript-extra](https://pkgs.racket-lang.org/package/quickscript-extra): package with many scripts
 * [Quickscript Competition 2020](https://pkgs.racket-lang.org/package/quickscript-competition-2020): package with many scripts
