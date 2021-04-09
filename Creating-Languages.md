@@ -13,6 +13,7 @@ The following page attempts to bring together resources for language developers.
 * [The Racket Guide: (17) Creating Languages](https://docs.racket-lang.org/guide/languages.html)
 * _[Beautiful Racket](https://beautifulracket.com): Make your own programming languages with Racket_ by Matthew But­t­er­ick (book)
 * [Creating Languages in Racket](https://cacm.acm.org/magazines/2012/1/144809-creating-languages-in-racket/fulltext) By Matthew Flatt (includes code) ([github](https://github.com/spdegabrielle/flatt-languages))
+* [Macros and Languages in Racket](http://rmculpepper.github.io/malr/index.html)
 * [Programming Languages: Application and Interpretation](http://cs.brown.edu/courses/cs173/2012/book/) by [Shriram Krishnamurthi](https://cs.brown.edu/~sk/)
 * [Implement a programming language in 7 lines of Scheme](http://matt.might.net/articles/implementing-a-programming-language/) by Matt Might
 
@@ -23,6 +24,7 @@ The following page attempts to bring together resources for language developers.
 ### Documentation
 * [Intro to macros](https://docs.racket-lang.org/guide/macros.html)  (or start with [Fear of Macros](http://www.greghendershott.com/fear-of-macros/): A practical guide to Racket macros by Greg Hendershott.
 )  
+* [Macros and Languages in Racket](http://rmculpepper.github.io/malr/index.html)
 * [Macros in depth](https://docs.racket-lang.org/reference/Macros.html)  
 * [Syntax-Parse](https://docs.racket-lang.org/syntax/stxparse.html): introduction to writing robust macros with syntax-parse and syntax classes
 * [Racket syntax model](https://docs.racket-lang.org/reference/syntax-model.html)
