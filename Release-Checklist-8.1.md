@@ -366,5 +366,5 @@ Although github has a nifty syntax for checking the boxes below, you should prob
   - [X] Signature Tests
     [Test signatures](https://gist.github.com/mikesperber/1ba48601a944ecb38309)
 
-* [ ] {Alex Harsányi @alex-hhh}
-  - [ ] Additional Plot Tests
+* [X] {Alex Harsányi @alex-hhh}
+  - [X] Additional Plot Tests see [Manual Testing Page](https://github.com/racket/plot/wiki/Manual-Testing)
