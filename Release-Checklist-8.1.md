@@ -366,5 +366,5 @@ Although github has a nifty syntax for checking the boxes below, you should prob
   - [X] Signature Tests
     [Test signatures](https://gist.github.com/mikesperber/1ba48601a944ecb38309)
 
-* [ ] {Doug Williams <m.douglas.williams@gmail.com>}
+* [ ] @alex-hhh
   - [ ] Additional Plot Tests
