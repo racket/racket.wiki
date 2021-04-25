@@ -2,7 +2,7 @@ Although github has a nifty syntax for checking the boxes below, you should prob
 
 # Blockers
 
-(None yet, waiting for initial build)
+* [ ] See https://github.com/racket/racket/issues/3779
 
 # History Updates
 
