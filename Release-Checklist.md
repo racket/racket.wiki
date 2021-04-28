@@ -278,6 +278,7 @@ Although github has a nifty syntax for checking the boxes below, you should prob
   - [ ] Release tests for the Mac OS release:
     + [ ] On MacOS: Build from sources using the minimal distribution:
       ```
+      rm -r ~/Library/Racket/$RKTNVER/
       cd src
       mkdir build
       cd build
