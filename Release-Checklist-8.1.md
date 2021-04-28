@@ -3,6 +3,7 @@ Although github has a nifty syntax for checking the boxes below, you should prob
 # Blockers
 
 * [ ] See https://github.com/racket/racket/issues/3779
+* [ ] FrTime error
 
 # History Updates
 
@@ -94,16 +95,3 @@ Although github has a nifty syntax for checking the boxes below, you should prob
         `tetris.rkt`) work as expected, responding to relevant key and mouse
         events and interactions with control widgets.
  
-* [ ] {Stephen Chang <stchang@ccs.neu.edu>}
-  - [ ] Lazy Racket Tests
-    
-    ```
-    raco test -l lazy/tests/main.rkt
-    ```
-  - [ ] Lazy stepper tests
-
-    ```
-    raco pkg install --skip-installed --auto htdp-test
-    raco test -l tests/stepper/automatic-tests.rkt
-    ```
-
