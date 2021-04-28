@@ -20,36 +20,8 @@ Although github has a nifty syntax for checking the boxes below, you should prob
 
 * [ ] {Robby Findler <robby@cs.northwestern.edu>}
    + [ ] Ensure that previous version of DrRacket's preference files still starts up with new DrRacket
-     
-  - [ ] Contracts Tests:
-   ```
-   racket -l tests/racket/contract/all
-   racket -l tests/racket/contract-stress-argmin
-   racket -l tests/racket/contract-stress-take-right
-   ```
-
-  - [ ] Games Tests: play a bunch of games (not automated)
-  - [ ] Teachpacks Tests: image tests
-   ```
-   racket -l 2htdp/tests/bitmap-as-image-in-universe
-   racket -l 2htdp/tests/image-equality-performance-htdp
-   racket -l 2htdp/tests/image-equality-performance
-   racket -l 2htdp/tests/image-too-large
-   racket -l 2htdp/tests/test-image
-   ```
-
-  - [ ] PLaneT Tests: 
-   ```
-   # (the output of these tests is hard to read)
-   raco test -l tests/planet/run-all
-   ```
    
-   - [ ] Redex Tests:
-   ```
-   racket -l redex/tests/run-tests
-   # the results of color-tests require interpretation (and clicking)
-   racket -l redex/tests/color-test
-   ```
+  - [ ] Games Tests: play a bunch of games (not automated)
 
   - [ ] Pict Tests. Uncomment the tests disabled [here](https://github.com/racket/pict/commit/eec716eabe1018226cb674f672388f1f709c6423) then
 
