@@ -85,14 +85,8 @@ Although github has a nifty syntax for checking the boxes below, you should prob
 * [ ] {John Clements <clements@racket-lang.org>}
   - [ ] Stepper Tests
    ```
-   tests/stepper/run-manual-tests.rkt ;; run in DrRacket, ensure that expected failures occur.
    tests/stepper/manual-tests.txt ;; follow the instructions in this file
    ```
-  - [ ] Release tests for (a chosen) linux release:
-    + [ ] Test that the binary installer for linux works in normal mode (install
-          then start racket) [FIXME: is this enough?]
-    + [ ] Test that the binary installer for linux works in unix-style mode
-          (install then start racket) [FIXME: is this enough?]
   - [ ] Release tests for the Mac OS release:
     + [ ] On MacOS: Build from sources using the minimal distribution:
       ```
@@ -117,7 +111,6 @@ Although github has a nifty syntax for checking the boxes below, you should prob
           bundle, then it doesn't include the right versions of packages that
           have to be platform-specific, such as the one that supplies
           "libintl.9.dylib".)
-    + [ ] Test that the binary installer for MacOS works (install, start DrRacket)
   - [ ] FrTime Tests (in frtime/demos) *set language level to frtime before running*
     + [ ] Test that expressions with time-varying values (e.g., `seconds`,
         `(build-list (modulo seconds 10) identity)`) render and update as
