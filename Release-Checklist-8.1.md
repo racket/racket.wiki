@@ -81,43 +81,6 @@ Although github has a nifty syntax for checking the boxes below, you should prob
   - [ ] Release tests for the Windows release:
     + [ ] Test that the `racket-minimal` source release compiles fine; follow the instructions in `src/README`.
     + [ ] Test that the binary installers for both work.
-* [ ] {Ryan Culpepper <ryanc@racket-lang.org>}
-  - [ ] syntax-parse Tests
-    ```
-    raco test -c tests/stxparse
-    ```
-
-  - [ ] Data Tests
-    ```
-    raco test -c tests/data
-    ```
-
-  - [ ] Macro Debugger Tests
-    ```
-    racket -l tests/macro-debugger/all-tests -- --gui
-    ```
-
-  - [ ] RackUnit GUI Tests
-    ```
-    # not automated; use the Macro Stepper tests to exercise the RackUnit GUI
-    ```
-
-  - [ ] DB Tests
-    ```
-    # basic tests with sqlite3; other tests require local software & configuration
-    racket -l tests/db/all-tests
-    ```
-
-  - [ ] Rackunit Tests
-    ```
-    # note: some tests are intended to fail
-    racket -l tests/rackunit/run-tests
-    ```
-
-  - [ ] SRFI Tests
-    ```
-    racket -l tests/srfi/run-tests
-    ```
 
 * [ ] {John Clements <clements@racket-lang.org>}
   - [ ] Stepper Tests
