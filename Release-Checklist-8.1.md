@@ -21,9 +21,6 @@ Although github has a nifty syntax for checking the boxes below, you should prob
 * [ ] {Robby Findler <robby@cs.northwestern.edu>}
    + [ ] Ensure that previous version of DrRacket's preference files still starts up with new DrRacket
    
-  - [ ] Release tests for the Windows release:
-    + [ ] Test that the `racket-minimal` source release compiles fine; follow the instructions in `src/README`.
-
 * [ ] {John Clements <clements@racket-lang.org>}
   - [ ] FrTime Tests (in frtime/demos) *set language level to frtime before running*
     + [ ] Test that expressions with time-varying values (e.g., `seconds`,
