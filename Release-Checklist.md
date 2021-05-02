@@ -15,7 +15,6 @@ Although github has a nifty syntax for checking the boxes below, you should prob
    - [ ] Updates:
      + [ ] DrRacket Updates: update HISTORY
      + [ ] Redex Updates: update HISTORY (updates should show `v$RKTNVER` as the most current version)
-     + [ ] Update man pages in `racket/man/man1`: `drracket.1`
 
 * [ ] {John Clements <clements@racket-lang.org>}
   - [ ] Updates:
@@ -120,7 +119,6 @@ Although github has a nifty syntax for checking the boxes below, you should prob
    # adjust the RACKET environment variable to point to the right binary, eg:
    env RACKET=~/Desktop/Racket\ v6.3.90.900/bin/racket ./run.sh
    ```
-   + [ ] Ensure that previous version of DrRacket's preference files still starts up with new DrRacket
      
   - [ ] Framework Tests:
    ```
