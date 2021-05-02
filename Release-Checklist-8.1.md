@@ -8,8 +8,6 @@ Although github has a nifty syntax for checking the boxes below, you should prob
 
 * [ ] {Robby Findler <robby@cs.northwestern.edu>}
    - [ ] Updates:
-     + [ ] DrRacket Updates: update HISTORY
-     + [ ] Redex Updates: update HISTORY (updates should show `v8.1` as the most current version)
      + [ ] Update man pages in `racket/man/man1`: `drracket.1`
 
 
