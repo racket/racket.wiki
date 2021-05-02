@@ -9,7 +9,6 @@ Although github has a nifty syntax for checking the boxes below, you should prob
 * [ ] {Matthew Flatt <mflatt@cs.utah.edu>}
   - [ ] Updates:
     + [ ] Racket Updates: update HISTORY (updates should show `v$RKTNVER` as the most current version)
-    + [ ] Update man pages in `racket/man/man1`: `racket.1`, `gracket.1`, `raco.1`
 
 * [ ] {Robby Findler <robby@cs.northwestern.edu>}
    - [ ] Updates:
