@@ -3,19 +3,3 @@ Although github has a nifty syntax for checking the boxes below, you should prob
 # Blockers
 
 * [ ] See https://github.com/racket/racket/issues/3779
-
-# History Updates
-
-* [ ] {Robby Findler <robby@cs.northwestern.edu>}
-   - [ ] Updates:
-     + [ ] Update man pages in `racket/man/man1`: `drracket.1`
-
-
-# Testing
-
-* [ ] {Blockers}
-
-* [ ] {Robby Findler <robby@cs.northwestern.edu>}
-   + [ ] Ensure that previous version of DrRacket's preference files still starts up with new DrRacket
-   
- 
