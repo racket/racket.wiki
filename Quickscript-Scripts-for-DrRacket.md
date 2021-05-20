@@ -30,6 +30,7 @@ Now, to install any of the scripts below, just copy the url of the script, then 
 * [save-and-run](https://gist.github.com/Metaxal/2f4a301af488448c9f26a5bf10b1c4c5)
 * [fix-true-false](https://gist.github.com/Metaxal/52ec3ee6fc43b0e8917d19c3daf2c57b)
 * [join-lines](https://gist.github.com/maueroats/4482d93ea4d33332d14e427b491e6f4a)
+* [remove-trailing-spaces](https://gist.github.com/Metaxal/971e7a4d3098ac45930381beb02f8892)
 * [add yours here] …
 <!--
 Any script on gist, pastebin, pasterack, or any link to raw code can be imported by url2script.
