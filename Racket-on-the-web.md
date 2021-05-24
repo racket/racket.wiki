@@ -8,7 +8,7 @@ Racket presence elsewhere including official and unofficial
 * [StackOverflow](https://stackoverflow.com/questions/tagged/racket)
 * [Racket Slack](https://racket.slack.com/) ([signup](https://racket-slack.herokuapp.com/))
 * [Racket Discord](https://discord.gg/6Zq8sH5)
-* [#racket IRC on freenode.net](https://botbot.me/freenode/racket/)
+* [#racket IRC on libera.chat](https://kiwiirc.com/nextclient/irc.libera.chat/#racket)
 * [Reddit /r/Racket](https://www.reddit.com/r/Racket/)
 * [Facebook](https://www.facebook.com/groups/436305706723234/)
 * [Linkedin](https://www.linkedin.com/groups/119028/)
