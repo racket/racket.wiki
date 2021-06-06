@@ -11,7 +11,9 @@ The [Racket Distribution](https://download.racket-lang.org) includes the Racket 
 
 ***
 
-New!: Racket guide translated to Chinese: https://github.com/OnRoadZy/RackGuideInChinese  
+# New!:
+* [[Quickscript Scripts for DrRacket]]
+* Racket guide translated to Chinese: https://github.com/OnRoadZy/RackGuideInChinese  
 
 
 **Racket News:** **<https://racket-news.com>** for the latest updates!
