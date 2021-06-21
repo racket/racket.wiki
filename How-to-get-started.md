@@ -17,6 +17,7 @@ Installing and running Racket for the first time on
 * [Android](https://github.com/racket/racket/wiki/Android)
 * You can also use [[Racket in the Cloud]], but these are either not free, or lack functionality you get with installing Racket and using DrRacket or Racket Mode(on Emacs).
 
+
 ## Configuring your environment/editor
 
 IDE/Editor: 
@@ -45,21 +46,9 @@ Once configured you can install any packages you need from the command line;
 
 
 
-When you upgrade Racket: `raco pkg update --all`
-
-### Other tasks
-1. `raco setup --doc-index`  rebuild the local copy of the documentation
-2. rebuild installed packages e.g. `raco setup -l quickscript-extra`
 
 There is also a [Note to Readers with Lisp/Scheme Experience](https://docs.racket-lang.org/guide/intro.html#%28part._use-module%29) in the Racket Guide.
 
-### MacOS Save Problems
-
-Newer versions of MacOS may run programs with restricted permissions.  Using
-DrRacket this usually manifests itself as not being able to save or open files.
-This can be fixed by giving DrRacket permission to access your computer by
-going to "System Preferences" -> "Security & Privacy" -> "Privacy" -> "Full Disk Access", 
-and then making sure "DrRacket" is checked.
 
 ## First tasks 
 There are various tasks you can attempt to learn Racket; 
