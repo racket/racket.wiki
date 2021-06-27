@@ -6,6 +6,12 @@
 * [Meta-DSL's](#Meta-DSL's) - DSL's to support language development
 * [Lexers and Parsers](#Lexers-and-Parsers) - for supporting a variety of syntaxes
 
+New:
+* https://school.racket-lang.org/2019/plan/index.html
+* https://soegaard.github.io/mythical-macros/
+* http://rmculpepper.github.io/malr/index.html
+
+
 ### IDE (DrRacket)
 DrRacket includes support for multiple languages and supports extension to add more.
 
