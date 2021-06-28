@@ -13,12 +13,6 @@ Although github has a nifty syntax for checking the boxes below, you should prob
       the text "merge" in the commit message, or tell me if there
       are no such changes.)
 
-* [ ] {Sam Tobin-Hochstadt <samth@ccs.neu.edu>}
-  - [ ] Typed Racket Updates: update HISTORY
-      (updates should show `v8.2` as the most current version; include
-      the text "merge" in the commit message, or tell me if there 
-      are no such changes.)
-
 * [ ] {Matthias Felleisen <matthias@ccs.neu.edu>}
   - [ ] Updates:
     + [ ] Teachpack Updates: update HISTORY
