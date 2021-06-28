@@ -23,6 +23,7 @@ Although github has a nifty syntax for checking the boxes below, you should prob
 # Testing
 
 * [ ] {Blockers}
+  - [ ] rackunit problems: https://github.com/racket/rackunit/issues/144
 
 * [ ] {Matthew Flatt <mflatt@cs.utah.edu>}
   - [ ] Racket Tests
