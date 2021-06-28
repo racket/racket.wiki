@@ -6,11 +6,6 @@ Although github has a nifty syntax for checking the boxes below, you should prob
   - [ ] Updates:
     + [ ] Racket Updates: update HISTORY (updates should show `v8.2` as the most current version)
 
-* [ ] {Robby Findler <robby@cs.northwestern.edu>}
-   - [ ] Updates:
-     + [ ] DrRacket Updates: update HISTORY
-     + [ ] Redex Updates: update HISTORY (updates should show `v8.2` as the most current version)
-
 * [ ] {John Clements <clements@racket-lang.org>}
   - [ ] Updates:
     + [ ] Stepper Updates: update HISTORY
