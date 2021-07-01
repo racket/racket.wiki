@@ -21,7 +21,7 @@ Extending DrRacket:
 * [Adding Languages to DrRacket](https://docs.racket-lang.org/tools/adding-languages.html#%28part._.Adding_.Arbitrary_.Languages_to_.Dr.Racket%29)
 
 Other plugins for macro development
-  * [`Todo List`(for macros)](https://docs.racket-lang.org/todo-list/index.html) DrRacket plugin 'intended for use with cooperating languages, especially statically typed languages and proof assistants'.
+  * [`Todo List`](https://docs.racket-lang.org/todo-list/index.html) DrRacket plugin 'intended for use with cooperating languages, especially statically typed languages and proof assistants'.
   * ...
 
 ### [The C Foreign Function Interface](https://docs.racket-lang.org/foreign/index.html)  
