@@ -263,18 +263,6 @@ Although github has a nifty syntax for checking the boxes below, you should prob
     ```
     raco docs icons # then look at them (look for icons, ensure no red error text on the page)
     ```
-* [ ] {Stephen Chang <stchang@ccs.neu.edu>}
-  - [ ] Lazy Racket Tests
-    
-    ```
-    raco test -l lazy/tests/main.rkt
-    ```
-  - [ ] Lazy stepper tests
-
-    ```
-    raco pkg install --skip-installed --auto htdp-test
-    raco test -l tests/stepper/automatic-tests.rkt
-    ```
 
 * [ ] {Mike Sperber <sperber@deinprogramm.de>}
   - [ ] DMdA Tests
