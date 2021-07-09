@@ -27,11 +27,6 @@ Although github has a nifty syntax for checking the boxes below, you should prob
    # make big-bang program with literal image in DrRacket, 
    # then create executable
    ```
-  - [ ] Try creating a BSL sandbox in DrRacket
-   ```
-   (require racket/sandbox)
-   (define e (make-evaluator 'lang/htdp-beginner))
-   ```
   - [ ] Run the unix installer tests (in "distro-build-test" package)
    ```
    racket -l distro-build/tests/unix-installer <version>
