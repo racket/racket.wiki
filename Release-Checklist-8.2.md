@@ -2,10 +2,6 @@ Although github has a nifty syntax for checking the boxes below, you should prob
 
 # History Updates
 
-* [ ] {Matthew Flatt <mflatt@cs.utah.edu>}
-  - [ ] Updates:
-    + [ ] Racket Updates: update HISTORY (updates should show `v8.2` as the most current version)
-
 * [ ] {John Clements <clements@racket-lang.org>}
   - [ ] Updates:
     + [ ] Stepper Updates: update HISTORY
@@ -26,41 +22,6 @@ Although github has a nifty syntax for checking the boxes below, you should prob
   - [ ] rackunit problems: https://github.com/racket/rackunit/issues/144
 
 * [ ] {Matthew Flatt <mflatt@cs.utah.edu>}
-  - [ ] Racket Tests
-   ```
-   racket -l tests/racket/test
-   ```
-  - [ ] Languages Tests
-   ```
-   racket -l tests/htdp-lang/test-htdp
-   ```
-  - [ ] GRacket Tests (Also check that `gracket -z` and `gracket-text`
-        still work in Windows and Mac OS X)
-   ```
-   racket -l tests/gracket/test
-   gracket -z
-   gracket-text
-   ```
-  - [ ] `mzc --exe` tests
-   ```
-   racket -l tests/compiler/embed/test
-   ```
-  - [ ] .plt-packing Tests
-   ```
-   racket -l tests/racket/test-pack
-   ```
-  - [ ] Games Tests
-   ```
-   plt-games
-   ```
-  - [ ] R6RS Tests
-   ```
-   racket -l tests/r6rs/run.sps   # 1 failure expected; 3 failures expected for BC
-   ```
-  - [ ] PCPS test suite (in "pcps-test" repo)
-   ```
-   racket <file in pcps-test repo>
-   ```
   - [ ] Create an executable from a BSL program
    ```
    # make big-bang program with literal image in DrRacket, 
@@ -71,29 +32,10 @@ Although github has a nifty syntax for checking the boxes below, you should prob
    (require racket/sandbox)
    (define e (make-evaluator 'lang/htdp-beginner))
    ```
-  - [ ] Run COM tests
-   ```
-   racket -l tests/racket/com
-   ```
-  - [ ] Embed-in-c test
-   ```
-   racket -l tests/racket/embed-in-c
-   ```
-  - [ ] Try compiling with `-funsigned-char`
-   ```
-   configure CPPFLAGS=-funsigned-char ; make
-   ```
-  - [ ] Try compiling with `TEST_ALTERNATE_TARGET_REGISTER`
-   ```
-   configure CPPFLAGS=-DTEST_ALTERNATE_TARGET_REGISTER=1 ; make
-   ```
   - [ ] Run the unix installer tests (in "distro-build-test" package)
    ```
    racket -l distro-build/tests/unix-installer <version>
    ```
-
-  - [ ] Mac OS release tests
-    + [ ] Test that the binary installer for MacOS Aarch64 works (install, start DrRacket)
 
 * [ ] {Robby Findler <robby@cs.northwestern.edu>}
   - [ ] DrRacket Tests: 
