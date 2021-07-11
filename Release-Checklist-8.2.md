@@ -1,21 +1,4 @@
 Although github has a nifty syntax for checking the boxes below, you should probably just go ahead and delete the items, rather than check them off; it's much easier to see what remains to be done when everything else is simply not there.
-
-# History Updates
-
-* [ ] {John Clements <clements@racket-lang.org>}
-  - [ ] Updates:
-    + [ ] Stepper Updates: update HISTORY
-      (updates should show `v8.2` as the most current version; include
-      the text "merge" in the commit message, or tell me if there
-      are no such changes.)
-
-* [x] {Matthias Felleisen <matthias@ccs.neu.edu>}  DONE IN LATE JUNE (28 or so)
-  - [ ] Updates:
-    + [ ] Teachpack Updates: update HISTORY
-      (updates should show `v8.2` as the most current version; include
-      the text "merge" in the commit message, or tell me if there are no such
-      changes.)
-
 # Testing
 
 * [ ] {Blockers}
