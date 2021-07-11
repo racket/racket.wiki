@@ -12,13 +12,6 @@ Although github has a nifty syntax for checking the boxes below, you should prob
    racket -l distro-build/tests/unix-installer <version>
    ```
 
-* [ ] {Robby Findler <robby@cs.northwestern.edu>}     
-
-  - [ ] Release tests for the Windows release:
-    + [ ] Test that the `racket-minimal` source release compiles fine; follow the instructions in `src/README`.
-
-
-
 * [ ] {Ryan Culpepper <ryanc@racket-lang.org>}
   - [ ] syntax-parse Tests
     ```
