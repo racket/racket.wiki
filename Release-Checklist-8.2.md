@@ -6,12 +6,6 @@ Although github has a nifty syntax for checking the boxes below, you should prob
 
 # Testing
 
-* [ ] {Matthew Flatt <mflatt@cs.utah.edu>}
-  - [ ] Run the unix installer tests (in "distro-build-test" package)
-   ```
-   racket -l distro-build/tests/unix-installer <version>
-   ```
-
 * [ ] {Ryan Culpepper <ryanc@racket-lang.org>}
   - [ ] syntax-parse Tests
     ```
