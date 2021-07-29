@@ -2,6 +2,8 @@
 
 [mflatt/talks](https://github.com/mflatt/talks/)
 
+[Robby Findler's ICFP 2014 Keynote](https://github.com/rfindler/icfp-2014-contracts-talk/)
+
 New!:  progressive pict slideshow template: https://github.com/racket-templates/ppict-slideshow-template
 
 
