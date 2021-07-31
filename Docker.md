@@ -18,4 +18,4 @@ If you encounter this error when running racket app in docker, it may be due to 
    -v /tmp/.X11-unix:/tmp/.X11-unix \
     <racket-image>`
 
-Note: flag `-e DISPLAY`
+Note: flag `-e DISPLAY` and `-v /tmp/.X11-unix:/tmp/.X11-unix`
