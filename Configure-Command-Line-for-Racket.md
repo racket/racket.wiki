@@ -2,6 +2,8 @@
 
 **On macOS:**
 
+Note: If you have installed Racket via [homebrew](https://brew.sh/), you shouldn't have anything to do. Homebrew should already configure Racket for you.
+
 * Open DrRacket, click on **Help** then **Configure Command Line for Racket…**: This will configure your `$path` environment variable properly.
 
 You can also set the `$path` by configuring `/etc/paths.d/racket` from the command line:
@@ -13,9 +15,7 @@ You can also set the `$path` by configuring `/etc/paths.d/racket` from the comma
 `sudo sh -c 'echo "/Applications/Racket v8.0/bin" >> /etc/paths.d/racket'`
 but you may wish to edit the file `/etc/paths.d/racket` to remove obsolete paths.
 
-Note 1: `sudo xattr -r -d com.apple.quarantine /Applications/Racket v8.0/` can be used if there is a signing problem.
-
-Note 2: If you have installed Racket via [homebrew](https://brew.sh/), you shouldn't have anything to do.
+If there is a signing problem, `sudo xattr -r -d com.apple.quarantine /Applications/Racket v8.0/` might help fixing the problem.
 
 **On Windows 10:**
 
