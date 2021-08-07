@@ -13,7 +13,7 @@ Below is a list of packages that contain multiple scripts. You can install them 
 
 Before you install any standalone script, you should first install the [url2script](https://gist.github.com/Metaxal/77391e388303af5513d09bcd640f116c) quickscript, as it simplifies the process and automates what it can.
 To install it, do:
-**Scripts | Manage scripts | New script…**, type url2script. This creates a new quickscript with a default template. replace the template with [this code](https://gist.githubusercontent.com/Metaxal/77391e388303af5513d09bcd640f116c/raw). Save the file and click on **Scripts | Manage scripts | Reload menu**. You now have a **Scripts | url2scripts** menu.
+**Scripts | Manage | New script…**, type url2script. This creates a new quickscript with a default template. replace the template with [this code](https://gist.githubusercontent.com/Metaxal/77391e388303af5513d09bcd640f116c/raw). Save the file and click on **Scripts | Manage | Reload menu**. You now have a **Scripts | url2scripts** menu.
 
 Now, to install any of the scripts below, just copy the url of the script, then click in DrRacket on **Scripts | url2scripts | Fetch script…** and paste in the url.
 
