@@ -1,5 +1,8 @@
 _Resources on language design_
 
+Note: I’ve tried to focus this on *Design* as a distinct activity. I’ve tried not to include _implementation_ resources. 
+ —-  @spdegabrielle
+
 ***
 
 * [Growing a Language](https://www.youtube.com/watch?v=_ahvzDzKdB0) by Guy Steele (video)
