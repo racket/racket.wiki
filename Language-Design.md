@@ -15,6 +15,8 @@ _The remarks on language design begins at the 40 minute mark. (If you haven't se
 ## [HOPL proceedings](https://hopl4.sigplan.org/track/hopl-4-papers#History-of-HOPL)
 <http://research.ihost.com/hopl/HOPL.html>
 
+https://www.pldi21.org/track_hopl.html
+
 * [History of Lisp](http://jmc.stanford.edu/articles/lisp.html) <https://doi.org/10.1145/800025.1198360>
 * [A history of Erlang](http://www.cse.chalmers.se/edu/year/2009/course/TDA381_Concurrent_Programming/ARCHIVE/VT2009/general/languages/armstrong-erlang_history.pdf) by Joe Armstrong
 * [Early History of Smalltalk](http://worrydream.com/EarlyHistoryOfSmalltalk/) by Alan Kay
