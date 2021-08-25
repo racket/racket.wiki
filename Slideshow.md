@@ -6,6 +6,7 @@
 
 New!:  progressive pict slideshow template: https://github.com/racket-templates/ppict-slideshow-template
 
+[[Animated slideshow]]
 
 [packages tagged slideshow](https://pkgd.racket-lang.org/pkgn/search?tags=slideshow)
 
