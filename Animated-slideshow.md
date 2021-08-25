@@ -1,5 +1,7 @@
 # Animated slideshow
 
+|[[Slideshow]]|
+
 ```racket
 #lang slideshow
 
