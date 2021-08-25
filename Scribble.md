@@ -1,5 +1,6 @@
 # Scribble
 
+* [[Call raco scribble]]
 * [[@ in scribble|at sign in scribble]]
 * [[Add a tag to scribble]]
 * [Scribble + LaTeX utils](https://docs.racket-lang.org/utils/index.html)
