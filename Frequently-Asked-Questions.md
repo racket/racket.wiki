@@ -94,7 +94,7 @@ https://docs.racket-lang.org/metapict/index.html
 > The racket/draw library provides a drawing API that is based on the PostScript drawing model. It supports line drawing, shape filling, bitmap copying, alpha blending, and affine transformations (i.e., scale, rotation, and translation). - https://docs.racket-lang.org/draw/overview.html
 
 ## The toplevel is hopeless
-If you hear the phrase "The toplevel is hopeless", the speaker is 
+If you hear the phrase "[[The toplevel is hopeless]]", the speaker is 
 refering to a number of issues with the toplevel (often the repl).
 There are several issues, but boil down to a clash of expections
 of program behaviour in the repl vs inside a module.
