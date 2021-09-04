@@ -8,5 +8,6 @@ The Racket users email list is a great place to ask for help:
 * subscribe via email [Racket email lists](https://lists.racket-lang.org)
   
 Other great places to ask for help are; 
-* [#Slack](https://racket.slack.com/) channel ([sign up](http://racket-slack.herokuapp.com/))   
+* [Slack](http://racket-slack.herokuapp.com/))   
+* [Discord](https://discordapp.com/invite/6Zq8sH5)
 * [#racket IRC on libera.chat](https://kiwiirc.com/nextclient/irc.libera.chat/#racket)   
