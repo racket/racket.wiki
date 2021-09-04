@@ -20,15 +20,13 @@ The [Racket Distribution](https://download.racket-lang.org) includes the Racket 
 **Past Events:** [racket-2019-gamejam](https://itch.io/jam/racket-2019-gamejam) | [standard-fish summer picture competition 2019](https://github.com/standard-fish/summer-competititon-2019/blob/master/RESULTS.md) | [2019 Advent if Code Racket Leaderboard](https://adventofcode.com/2019/leaderboard/private/view/22197) | [QuickScript competition 2020](https://github.com/Quickscript-Competiton/July2020entries)
 
 * **[[How to get started]]**  
-* **[[How to get help]]** [[help|How to get help]]
-* **[[Frequently Asked Questions]]** (draft)
+* **[[How to get help]]**
+* **[[Frequently Asked Questions]]** 
 * **[[Support Racket]]**: Racket needs your support!
 * **[[Ways to contribute to Racket]]**
 * Racket Templates: install `raco pkg install from-template` ; use `raco new gui-app` or `raco new web-app` 
   * More [Racket Templates](https://github.com/racket-templates) and [documentation](https://docs.racket-lang.org/from-template/index.html)
-* **[Rhombus Brainstorming](https://github.com/racket/rhombus-brainstorming)** (previously known as Racket2 RFC): discuss and give feedback on the design of a next generation language based on Racket.
-
-
+* **[Rhombus Brainstorming](https://github.com/racket/rhombus-brainstorming)** designing a next generation language based on Racket.
 
 [[Events]]  |  [[Racket on the web]] | [[Easy bugs to fix]] | [[Project Ideas]] | [[Embedding Racket]]
 
