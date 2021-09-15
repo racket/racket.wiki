@@ -4,6 +4,8 @@ See also [[Gamejam]]
 
 New:
 
+https://github.com/samdphillips/racket-godot-experiment
+
 http://zone.dog/braindump/racket_and_opengl/
 
 ## example games
