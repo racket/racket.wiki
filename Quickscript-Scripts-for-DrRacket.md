@@ -17,6 +17,8 @@ To install it, do:
 
 Now, to install any of the scripts below, just copy the url of the script, then click in DrRacket on **Scripts | url2scripts | Fetch script…** and paste in the url.
 
+([This video](https://www.youtube.com/watch?v=bFB7-PKzFUo) gives step by step instructions.)
+
 * [classify-position](https://gist.github.com/Metaxal/6a25ca345e829a65a0bcfa3db3d5a82f) (for debugging purposes)
 * [move-line up/down](https://gist.github.com/Metaxal/77f5f33d558b0739ee6eff27e1d4f62e)
 * [delete-line](https://gist.github.com/StevenKW/362707021bfe42bd5389aa5bce16d550)
