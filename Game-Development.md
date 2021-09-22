@@ -1,12 +1,6 @@
 # Game development resources 
 
 See also [[Gamejam]]
-* [racket-godot-experiment](https://github.com/samdphillips/racket-godot-experiment) **EXPERIMENTAL** Embedding Racket in Godot.
-* [mode-lambda:](https://docs.racket-lang.org/mode-lambda/index.html) the best 2D graphics of the 90s, today!
-* [3D OpenGL documentation](http://docs.racket-lang.org/sgl/index.html)
-* [Pict3D](https://github.com/jeapostrophe/pict3d), a 3D engine with a purely functional API
-* [Fluxus](http://www.pawfal.org/fluxus/), a 3D game engine for livecoding worlds into existence
-* [[Racket gaming]] aims to make developing games within Racket more convenient
 
 New:http://zone.dog/braindump/racket_and_opengl/
 
@@ -22,6 +16,12 @@ New:http://zone.dog/braindump/racket_and_opengl/
 
 ## documentation, resources & tools 
 
+* [racket-godot-experiment](https://github.com/samdphillips/racket-godot-experiment) **EXPERIMENTAL** Embedding Racket in Godot.
+* [mode-lambda:](https://docs.racket-lang.org/mode-lambda/index.html) the best 2D graphics of the 90s, today!
+* [3D OpenGL documentation](http://docs.racket-lang.org/sgl/index.html)
+* [Pict3D](https://github.com/jeapostrophe/pict3d), a 3D engine with a purely functional API
+* [Fluxus](http://www.pawfal.org/fluxus/), a 3D game engine for livecoding worlds into existence
+* [[Racket gaming]] aims to make developing games within Racket more convenient
 * [apse](https://github.com/jeapostrophe/apse) - A Pixel Sprite Editor.
 * [get-bonus](https://github.com/get-bonus/get-bonus) - An experimental video game development environment
 * [Worlds and the Universe](https://docs.racket-lang.org/teachpack/2htdpuniverse.html) (require 2htdp/universe)
