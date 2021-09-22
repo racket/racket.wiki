@@ -1,12 +1,15 @@
 # Game development resources 
 
 See also [[Gamejam]]
+* [racket-godot-experiment](https://github.com/samdphillips/racket-godot-experiment) **EXPERIMENTAL** Embedding Racket in Godot.
+* [mode-lambda:](https://docs.racket-lang.org/mode-lambda/index.html) the best 2D graphics of the 90s, today!
+* [3D OpenGL documentation](http://docs.racket-lang.org/sgl/index.html)
+* [Pict3D](https://github.com/jeapostrophe/pict3d), a 3D engine with a purely functional API
+* [Fluxus](http://www.pawfal.org/fluxus/), a 3D game engine for livecoding worlds into existence
+* [[Racket gaming]] aims to make developing games within Racket more convenient
 
-New:
+New:http://zone.dog/braindump/racket_and_opengl/
 
-https://github.com/samdphillips/racket-godot-experiment
-
-http://zone.dog/braindump/racket_and_opengl/
 
 ## example games
 * [Slimesteroids](https://samdphillips.itch.io/slimesteroids) ([Slimesteroids source](https://github.com/samdphillips/lgj_2018_10))
