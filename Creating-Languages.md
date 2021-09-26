@@ -22,7 +22,7 @@ The following page attempts to bring together resources for language developers.
 
 [[Language Design]] _Resources on language design_
 
-[[Example Languages]] _Example languages built on or with the Racket toolchain_
+[Example Languages](https://docs.google.com/spreadsheets/d/1K4IbX0OH8pz1qebG5lIaQynFIFAO2vqBA8EuCClRSSI/edit?usp=sharing) _Example languages built on or with the Racket toolchain_
 
 ### Documentation
 * [Intro to macros](https://docs.racket-lang.org/guide/macros.html)  (or start with [Fear of Macros](http://www.greghendershott.com/fear-of-macros/): A practical guide to Racket macros by Greg Hendershott.
