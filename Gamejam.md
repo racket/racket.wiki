@@ -1,7 +1,6 @@
 # Gamejam
-_See also [[competitions]]_
 
-## 
+## Gamejams
 
 * [Longgame Tech Innovation Jam 6 - Shrink Mechanic](https://itch.io/jam/longgame-tech-innovation-jam-6-shrink): September 26th - 27th 2021
 * [Autumn Lisp Game Jam 2021](https://itch.io/jam/autumn-lisp-game-jam-2021): October 15th - 25th 2021
