@@ -1,5 +1,3 @@
-# Gamejam
-
 ## Gamejams
 
 * [Longgame Tech Innovation Jam 6 - Shrink Mechanic](https://itch.io/jam/longgame-tech-innovation-jam-6-shrink): September 26th - 27th 2021
