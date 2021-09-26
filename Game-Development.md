@@ -20,6 +20,7 @@ See also lispgames gamejam resources: https://github.com/lispgames/lispgames.git
 * [Racket-Onitama](https://dcsw.itch.io/onitama): A great Racket implementation of the popular Onitama boardgame by Dustin Wagner.
 * [Groovee](https://tjm25225.itch.io/groovee) Puzzle Game by tjm25225. Stay in the groove!
 * [Slimesteroids](https://samdphillips.itch.io/slimesteroids) ([Slimesteroids source](https://github.com/samdphillips/lgj_2018_10))
+* [Flappy Birds](https://github.com/soegaard/flappy-bird)
 * [flappy-birds](http://rapture.twistedplane.com:8080/#example/flappy-birds) in [RacketScript](https://github.com/racketscript/racketscript)
 * [space-invaders](https://github.com/soegaard/urlang/tree/master/urlang-examples/space-invaders) in [Urlang](https://github.com/soegaard/urlang)
 * **Space invaders** <https://github.com/jeapostrophe/gamejam-2019> 
