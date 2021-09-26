@@ -30,18 +30,25 @@ See also lispgames gamejam resources: https://github.com/lispgames/lispgames.git
 
 ## documentation, resources & tools 
 
+### Game Engines
+
 * [R-cade](https://r-cade.io/): R-cade is a simple, retro, game engine for the Racket programming language with a few, specific goals in mind.
 * [racket-godot-experiment](https://github.com/samdphillips/racket-godot-experiment) **EXPERIMENTAL** Embedding Racket in Godot.
 * [mode-lambda:](https://docs.racket-lang.org/mode-lambda/index.html) the best 2D graphics of the 90s, today!
-* [get-bonus](https://github.com/get-bonus/get-bonus) - An experimental video game development environment
-* [Worlds and the Universe](https://docs.racket-lang.org/teachpack/2htdpuniverse.html) (require 2htdp/universe)
 * [game-engine](https://github.com/thoughtstem/game-engine) - This is an educational game engine for 2D games.
   * [game-engine-rpg](https://github.com/thoughtstem/game-engine-rpg) - This provides utilities for making RPG games with game-engine.
   * [game-engine-demos-common](https://pkgs.racket-lang.org/package/game-engine-demos-common)
+* [Worlds and the Universe](https://docs.racket-lang.org/teachpack/2htdpuniverse.html) games & functional programming done right `(require 2htdp/universe)` 
+
+### Other
+* [get-bonus](https://github.com/get-bonus/get-bonus) - An experimental video game development environment
+  * [Get Bonus wiki](https://github.com/get-bonus/get-bonus/wiki) 
+* [Lux](https://github.com/jeapostrophe/lux) a simple library for creating real-time graphical apps 
 
 
 * [3D OpenGL documentation](http://docs.racket-lang.org/sgl/index.html)
 * [Racket code generator for Vulkan](https://zyrolasting.itch.io/racket-vulkan) by Sage Gerard. Generates Racket bindings for Vulkan. Use this for next-gen game engines, simulations, and research applications. The source code is available on GitHub along with detailed documentation.
+
 * [Implementing New Games](https://docs.racket-lang.org/games/new-games.html) in [Games: Fun Examples](https://docs.racket-lang.org/games/index.html)
 * [Turn-Based Games](https://docs.racket-lang.org/turn-based-game/index.html) interfaces and tools for defining and playing turn-based games
 
