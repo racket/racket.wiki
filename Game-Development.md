@@ -9,12 +9,12 @@ See also [[Gamejam]]
 * [mode-lambda:](https://docs.racket-lang.org/mode-lambda/index.html) the best 2D graphics of the 90s, today!
 
 http://zone.dog/braindump/racket_and_opengl/
-
+. 
 See also lispgames gamejam resources: https://github.com/lispgames/lispgames.github.io/wiki/Racket
 
 
 ## example games
-
+* [Fission Flare](https://github.com/default-kramer/fission-flare): A Falling Block video game.  100% Racket, most of it Typed. The graphics are all done using pict.
 * [Terminal Phase](https://cwebber.itch.io/terminal-phase) by Christopher Lemmer Webber. Terminal Phase is a space shooter that runs in your terminal!
 * [C64 robotfindskitten](https://pezi-pink.itch.io/c64-robotfindskitten) by Ross McKinlay. An implementation of the classic robotfindskitten “Zen Simulator” and is written in my Racket-based 6502 assembler, asi64 https://docs.racket-lang.org/asi64/index.html
 * [Racket-Onitama](https://dcsw.itch.io/onitama): A great Racket implementation of the popular Onitama boardgame by Dustin Wagner.
