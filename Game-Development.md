@@ -8,7 +8,7 @@ See also [[Gamejam]]
 * [racket-godot-experiment](https://github.com/samdphillips/racket-godot-experiment) **EXPERIMENTAL** Embedding Racket in Godot.
 * [mode-lambda:](https://docs.racket-lang.org/mode-lambda/index.html) the best 2D graphics of the 90s, today!
 
-http://zone.dog/braindump/racket_and_opengl/
+
 . 
 See also lispgames gamejam resources: https://github.com/lispgames/lispgames.github.io/wiki/Racket
 
@@ -58,6 +58,18 @@ See also lispgames gamejam resources: https://github.com/lispgames/lispgames.git
   * [vr-assets](https://github.com/thoughtstem/vr-assets) - Assets suitable for use with vr-engine
 * [RacketTown](https://github.com/hendrikboom3/rackettown): Urban landscape generation library by Hendrik Boom
 * [Fluxus](http://www.pawfal.org/fluxus/), a 3D game engine for livecoding worlds into existence
+
+## Blog posts
+* [Space Invaders](https://alex-hhh.github.io/2020/11/space-invaders.html)
+* [Ishido](https://alex-hhh.github.io/2020/06/ishido.html)
+* [A Game of Tetris](https://alex-hhh.github.io/2020/03/a-game-of-tetris.html)
+  * [A Game of Tetris (gameplay)](https://alex-hhh.github.io/2020/03/a-game-of-tetris.html)
+  * [A Game of Tetris (user interface)](https://alex-hhh.github.io/2020/03/a-game-of-tetris-2.html)
+* [Chess Game Using Racket’s Pasteboard](https://alex-hhh.github.io/2018/10/chess-game-using-racket-s-pasteboard.html) 
+  * [Chess Game Using Racket’s Pasteboard (part 2)](https://alex-hhh.github.io/2018/10/chess-game-using-racket-s-pasteboard-part-2.html)
+  * [Chess Game Using Racket’s Pasteboard (part 3)](https://alex-hhh.github.io/2018/10/chess-game-using-racket-s-pasteboard-part-3.html)
+
+* [Racket, OpenGL, and You](http://zone.dog/braindump/racket_and_opengl/)
 
 
 ## books & papers
