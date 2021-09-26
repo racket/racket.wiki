@@ -54,6 +54,7 @@ See also lispgames gamejam resources: https://github.com/lispgames/lispgames.git
 * [mode-lambda](https://github.com/jeapostrophe/mode-lambda) - Sprite-based 2D graphics engine
 * [pict3d](https://github.com/jeapostrophe/pict3d) - A 3D engine with a purely functional API.
 
+* [Sketching](https://soegaard.github.io/sketching/) A Language for Creative Coding
 * [vr-engine](https://github.com/thoughtstem/vr-engine) - Racket Lang for Virtual Reality (Aframe).
   * [vr-assets](https://github.com/thoughtstem/vr-assets) - Assets suitable for use with vr-engine
 * [RacketTown](https://github.com/hendrikboom3/rackettown): Urban landscape generation library by Hendrik Boom
