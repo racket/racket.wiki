@@ -43,6 +43,7 @@ See also lispgames gamejam resources: https://github.com/lispgames/lispgames.git
 ### Other
 * [get-bonus](https://github.com/get-bonus/get-bonus) - An experimental video game development environment
   * [Get Bonus wiki](https://github.com/get-bonus/get-bonus/wiki) 
+  * [RacketCon video](https://www.youtube.com/watch?v=_x0Ob2HY8C4)
 * [Lux](https://github.com/jeapostrophe/lux) a simple library for creating real-time graphical apps 
 
 
