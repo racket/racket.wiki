@@ -34,7 +34,7 @@ See also lispgames gamejam resources: https://github.com/lispgames/lispgames.git
 
 * [R-cade](https://r-cade.io/): R-cade is a simple, retro, game engine for the Racket programming language with a few, specific goals in mind.
 * [racket-godot-experiment](https://github.com/samdphillips/racket-godot-experiment) **EXPERIMENTAL** Embedding Racket in Godot.
-* [mode-lambda:](https://docs.racket-lang.org/mode-lambda/index.html) the best 2D graphics of the 90s, today!
+* [mode-lambda:](https://docs.racket-lang.org/mode-lambda/index.html) - Sprite-based 2D graphics engine - the best 2D graphics of the 90s, today!
 * [game-engine](https://github.com/thoughtstem/game-engine) - This is an educational game engine for 2D games.
   * [game-engine-rpg](https://github.com/thoughtstem/game-engine-rpg) - This provides utilities for making RPG games with game-engine.
   * [game-engine-demos-common](https://pkgs.racket-lang.org/package/game-engine-demos-common)
@@ -59,8 +59,8 @@ See also lispgames gamejam resources: https://github.com/lispgames/lispgames.git
 * [apse](https://github.com/jeapostrophe/apse) - A Pixel Sprite Editor.
 
 * [GL Board Game: 3-D Game Support](https://docs.racket-lang.org/gl-board-game/index.html)
-* [mode-lambda](https://github.com/jeapostrophe/mode-lambda) - Sprite-based 2D graphics engine
-* [pict3d](https://github.com/jeapostrophe/pict3d) - A 3D engine with a purely functional API.
+
+
 
 * [Sketching](https://soegaard.github.io/sketching/) A Language for Creative Coding
 * [vr-engine](https://github.com/thoughtstem/vr-engine) - Racket Lang for Virtual Reality (Aframe).
