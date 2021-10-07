@@ -31,7 +31,7 @@ To install the following scripts, you have 2 options:
 * [fix-true-false](https://gist.github.com/Metaxal/52ec3ee6fc43b0e8917d19c3daf2c57b)
 * [join-lines](https://gist.github.com/maueroats/4482d93ea4d33332d14e427b491e6f4a)
 * [remove-trailing-spaces](https://gist.github.com/Metaxal/971e7a4d3098ac45930381beb02f8892)
-* [string2utf8](https://gist.github.com/Metaxal/c328dca7849018388f792094f8e0895c) (but check out the `text-block` package also)
+* [string2utf8](https://gist.github.com/Metaxal/c328dca7849018388f792094f8e0895c) (needs the `text-block` package)
 * [move-tab-to-new-window](https://gist.github.com/Metaxal/bfef2b3ee77f3e40aa449d87851dbf81)
 * [transform-s-exp](https://gist.github.com/Metaxal/cb9ba6d6a8214ef5f092fd82e83c32ff) (example to customize)
 * [add yours here] …
