@@ -108,14 +108,24 @@ If the pkg is using the branch-day master snapshot, then the
 "Checksum" field contains that commit's SHA hash. Use that commit when
 creating a new release branch (see below).
 
-## Creating the release branch
-
-First off: if you're happy with the state of your repo on branch day, there
+Please Note: if you're happy with the state of your repo on branch day, there
 is no need to create a release branch. Release branches are used to instruct
 the build scripts that they should use a particular commit instead of whatever
 is currently specified in the release-catalog. So the instructions below
 apply only when you've discovered that you want to cherry-pick a commit
 that occurred after the branch date.
+
+### Using the Repo Manager App to create or update a release branch
+
+The repo manager app helpfully provides you with an overview of your packages,
+and also auto-generates the sequence of git commands that will carry out the
+actions you specify. The following instructions might be useful to you if
+the repo manager isn't working, or if you want to understand how things are
+structured.
+
+
+### Manually Creating the release branch
+
 
 Next, make sure you're up to date:
 
@@ -132,16 +142,6 @@ it:
 Note that this should never be necessary, unless you ignored the reminder earlier
 in the release cycle ("prepare to manage repos...") that instructed you to delete
 all your release branches.
-
-### Using the Repo Manager App to create or update a release branch
-
-The repo manager app helpfully provides you with an overview of your packages,
-and also auto-generates the sequence of git commands that will carry out the
-actions you specify. The following instructions might be useful to you if
-the repo manager isn't working, or if you want to understand how things are
-structured.
-
-### Manuallly creating a release branch
 
 To create the release branch as a copy of the branch-day master
 snapshot:
@@ -160,7 +160,7 @@ I recommend switching back to the master branch at the end of updating
 the release branch to avoid accidentally committing directly to the
 release branch.
 
-## Updating the release branch
+### Manually Updating the release branch
 
 To see the sequence of commits in master since its common ancestor
 with release, annotated with whether they've been cherry-picked to the
