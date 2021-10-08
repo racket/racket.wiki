@@ -72,7 +72,6 @@ This page lists the repository managers for packages included in Racket's main d
  - **racket/racket**
  - **racket/realm**
  - **racket/remote-shell**
- - **racket/sandbox-lib**
  - **racket/serialize-cstruct-lib**
  - **racket/shell-completion**
  - **racket/slatex**
