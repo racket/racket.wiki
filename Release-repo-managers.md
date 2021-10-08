@@ -51,7 +51,6 @@ This page lists the repository managers for packages included in Racket's main d
 
 *clements*:
  - **racket/compatibility**
- - **racket/deinprogramm**
  - **racket/distributed-places**
  - **racket/distro-build**
  - **racket/eli-tester**
@@ -99,6 +98,8 @@ This page lists the repository managers for packages included in Racket's main d
 
 *sperber*:
  - **racket/simple-tree-text-markup**
+ - **racket/deinprogramm**
+
 
 *laurent*:
  - **Metaxal/quickscript**
