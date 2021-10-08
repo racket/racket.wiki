@@ -117,7 +117,7 @@ This page lists the repository managers for packages included in Racket's main d
  - **racket/data** is managed by *ryanc*
  - **racket/datalog** is managed by *jay*
  - **racket/db** is managed by *ryanc*
- - **racket/deinprogramm** is managed by *clements*
+ - **racket/deinprogramm** is managed by *sperber*
  - **racket/distributed-places** is managed by *clements*
  - **racket/distro-build** is managed by *clements*
  - **racket/draw** is managed by *mflatt*
@@ -165,7 +165,6 @@ This page lists the repository managers for packages included in Racket's main d
  - **racket/realm** is managed by *clements*
  - **racket/redex** is managed by *robby*
  - **racket/remote-shell** is managed by *clements*
- - **racket/sandbox-lib** is managed by *clements*
  - **racket/sasl** is managed by *ryanc*
  - **racket/scheme-lib** is managed by *mflatt*
  - **racket/scribble** is managed by *mflatt*
