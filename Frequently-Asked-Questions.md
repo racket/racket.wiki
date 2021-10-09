@@ -28,7 +28,7 @@ https://docs.racket-lang.org/guide/performance.html
 
 The 'BC' means "Before Chez [Scheme]" , this was formerly the standard version of Racket. 
 
-Racket also comes in the 'CS' variant (Chez Scheme). This is now the 'standard' Raceket. (October 2021)
+Racket also comes in the 'CS' variant (Chez Scheme). This is now the 'standard' Racket. (October 2021)
 
 For more information see [Racket Virtual Machine Implementations](https://docs.racket-lang.org/guide/performance.html#%28part._virtual-machines%29) in the Racket Guide.
 
