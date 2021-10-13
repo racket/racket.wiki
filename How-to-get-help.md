@@ -11,6 +11,16 @@ Here's a checklist to make things easier when asking for help, in order:
 3. What exactly are you struggling with?
 4. What approaches have you tried to solve it?
 
+### Tip
+
+Use an editor with Racket or at least scheme support; Racket Mode (emacs) and DrRacket are the obvious choices, as they provide strong support for writing Racket.
+There is also VIM and VSCode, though they don’t offer as many features and affordances.
+
+For more information see:
+
+* [Racket Guide: Other editors](https://docs.racket-lang.org/guide/other-editors.html)
+
+* [IDE’s and text editors](https://github.com/racket/racket/wiki/IDE%27s-and-text-editors)
 
 ## Where to ask for help
 
