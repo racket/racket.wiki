@@ -3,7 +3,7 @@ Although github has a nifty syntax for checking the boxes below, you should prob
 
 # Blockers
 
-[ ] See https://github.com/racket/racket/issues/4024
+- [ ] See https://github.com/racket/racket/issues/4024
 
 # History Updates
 
