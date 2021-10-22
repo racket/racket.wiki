@@ -6,35 +6,9 @@ Although github has a nifty syntax for checking the boxes below, you should prob
 - [ ] See https://github.com/racket/racket/issues/4024
 - [ ] Executables with large images: https://github.com/racket/racket/issues/4027
 
-# History Updates
-
-* [ ] {Matthew Flatt <mflatt@cs.utah.edu>}
-  - [ ] Updates:
-    + [ ] Racket Updates: update HISTORY (updates should show `v8.3` as the most current version)
-
-* [ ] {John Clements <clements@racket-lang.org>}
-  - [ ] Updates:
-    + [ ] Stepper Updates: update HISTORY
-      (updates should show `v8.3` as the most current version; include
-      the text "merge" in the commit message, or tell me if there
-      are no such changes.)
-
-* [ ] {Sam Tobin-Hochstadt <samth@ccs.neu.edu>}
-  - [ ] Typed Racket Updates: update HISTORY
-      (updates should show `v8.3` as the most current version; include
-      the text "merge" in the commit message, or tell me if there 
-      are no such changes.)
-
-* [x] {Matthias Felleisen <matthias@ccs.neu.edu>}
-  - [x] Updates:
-    + [x] Teachpack Updates: update HISTORY
-      (updates should show `v8.3` as the most current version; include
-      the text "merge" in the commit message, or tell me if there are no such
-      changes.)
 
 # Testing
 
-* [ ] {Blockers}
 
 * [ ] {Matthew Flatt <mflatt@cs.utah.edu>}
   - [ ] Racket Tests
@@ -257,10 +231,6 @@ Although github has a nifty syntax for checking the boxes below, you should prob
     ```
 
 * [ ] {John Clements <clements@racket-lang.org>}
-  - [ ] Stepper Tests
-   ```
-   tests/stepper/manual-tests.txt ;; follow the instructions in this file
-   ```
   - [ ] Release tests for (a chosen) linux release:
     + [ ] Test that a `racket` source release compiles on linux
     + [ ] Test that a `racket-minimal` source release compiles on linux
