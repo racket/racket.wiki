@@ -34,6 +34,7 @@ To install the following scripts, you have 2 options:
 * [string2utf8](https://gist.github.com/Metaxal/c328dca7849018388f792094f8e0895c) (needs the `text-block` package)
 * [move-tab-to-new-window](https://gist.github.com/Metaxal/bfef2b3ee77f3e40aa449d87851dbf81)
 * [transform-s-exp](https://gist.github.com/Metaxal/cb9ba6d6a8214ef5f092fd82e83c32ff) (example to customize)
+* [rename-identifier](https://gist.github.com/Metaxal/a9dc34faaff4ec7e3c7872b63cc1b76f)
 * [add yours here] …
 <!--
 Any script on gist, gitlab snippets, pastebin, pasterack, or any link to raw code can be imported by url2script.
