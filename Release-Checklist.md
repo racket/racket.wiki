@@ -273,7 +273,8 @@ For one-time items such as blockers, it probably makes sense to check them off u
     + [ ] Test that a binary installer for linux works in unix-style mode
           (install then start racket) [FIXME: is this enough?]
   - [ ] Release tests for the Mac OS release:
-    + [ ] On MacOS: Build from sources using the minimal distribution:
+    + [ ] On MacOS: Build from sources using the minimal distribution. First thing is
+      to delete existing libraries you have for the test version, they will otherwise collide.
       ```
       rm -r ~/Library/Racket/$RKTNVER/
       cd src
