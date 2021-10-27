@@ -11,10 +11,6 @@ For one-time items such as blockers, it probably makes sense to check them off u
 
 
 * [ ] {Matthew Flatt <mflatt@cs.utah.edu>}
-  - [ ] `mzc --exe` tests
-   ```
-   racket -l tests/compiler/embed/test
-   ```
   - [ ] Create an executable from a BSL program
    ```
    # make big-bang program with literal image in DrRacket, 
