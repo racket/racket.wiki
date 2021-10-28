@@ -15,7 +15,7 @@ Below is a list of packages that contain multiple scripts. You can install them 
 
 To install the following scripts, you have 2 options:
 1. In DrRacket, do **Scripts | Manage | New script…**, type a name for the script and save. This creates a new quickscript with a default template. Replace the template with the code of the script below. Reload the menu.
-2. Use option 1. to first install [url2script](https://gist.githubusercontent.com/Metaxal/77391e388303af5513d09bcd640f116c/raw). Then, to install any of the scripts below, just copy the url of the script, then click in DrRacket on **Scripts | url2scripts | Fetch script…** and paste in the url. ([This video](https://www.youtube.com/watch?v=bFB7-PKzFUo) gives step by step instructions.)
+2. Install the `quickscript-extra` package (see [above](#packages-of-several-scripts)) to obtain `url2script`. Then, to install any of the scripts below, just copy the url of the script (right-click on the link), then click in DrRacket on `Scripts|url2scripts|Fetch script…` and paste in the url.
 
 * [classify-position](https://gist.github.com/Metaxal/6a25ca345e829a65a0bcfa3db3d5a82f) (for debugging purposes)
 * [move-line up/down](https://gist.github.com/Metaxal/77f5f33d558b0739ee6eff27e1d4f62e)
