@@ -36,6 +36,7 @@ To install the following scripts, you have 2 options:
 * [transform-s-exp](https://gist.github.com/Metaxal/cb9ba6d6a8214ef5f092fd82e83c32ff) (example to customize)
 * [rename-identifier](https://gist.github.com/Metaxal/a9dc34faaff4ec7e3c7872b63cc1b76f)
 * [reopen-last-tab](https://gist.github.com/Metaxal/56d288626574debac24b41fb0232bbe1)
+* [debug-tool](https://gist.github.com/Metaxal/5c91eddafb86bb0c06b4d8322ad53045)
 * [add yours here] …
 <!--
 Any script on gist, gitlab snippets, pastebin, pasterack, or any link to raw code can be imported by url2script.
