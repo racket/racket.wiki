@@ -10,14 +10,6 @@ For one-time items such as blockers, it probably makes sense to check them off u
 # Testing
 
 
-     
-  - [ ] Framework Tests:
-   ```
-   # from the top-level directory of the release bundle, run
-   cd "$(dirname "$(./bin/racket -e '(display (collection-file-path "main.rkt" "framework" "tests"))')")"
-   raco test .
-   ```
-
   - [ ] Contracts Tests:
    ```
    racket -l tests/racket/contract/all
