@@ -24,41 +24,10 @@ For one-time items such as blockers, it probably makes sense to check them off u
     + [ ] Test that the binary installers for both work.
 
 * [ ] {Ryan Culpepper <ryanc@racket-lang.org>}
-  - [ ] syntax-parse Tests
-    ```
-    raco test -c tests/stxparse
-    ```
-
-  - [ ] Data Tests
-    ```
-    raco test -c tests/data
-    ```
-
-  - [ ] Macro Debugger Tests
-    ```
-    racket -l tests/macro-debugger/all-tests -- --gui
-    ```
-
-  - [ ] RackUnit GUI Tests
-    ```
-    # not automated; use the Macro Stepper tests to exercise the RackUnit GUI
-    ```
-
   - [ ] DB Tests
     ```
     # basic tests with sqlite3; other tests require local software & configuration
     racket -l tests/db/all-tests
-    ```
-
-  - [ ] Rackunit Tests
-    ```
-    # note: some tests are intended to fail
-    racket -l tests/rackunit/run-tests
-    ```
-
-  - [ ] SRFI Tests
-    ```
-    racket -l tests/srfi/run-tests
     ```
 
 * [ ] {John Clements <clements@racket-lang.org>}
