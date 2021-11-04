@@ -17,13 +17,6 @@ For one-time items such as blockers, it probably makes sense to check them off u
     + [ ] Test that the `racket-minimal` source release compiles fine; follow the instructions in `src/README`.
     + [ ] Test that the binary installers for both work.
 
-* [ ] {Ryan Culpepper <ryanc@racket-lang.org>}
-  - [ ] DB Tests
-    ```
-    # basic tests with sqlite3; other tests require local software & configuration
-    racket -l tests/db/all-tests
-    ```
-
 * [ ] {John Clements <clements@racket-lang.org>}
   - [ ] Release tests for the Mac OS release: (can't test 32-bit or M1 releases)
  
