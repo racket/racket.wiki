@@ -18,6 +18,3 @@ For one-time items such as blockers, it probably makes sense to check them off u
     + [ ] Test that the binary installers for both work.
 
  
-
-* [ ] {Doug Williams <m.douglas.williams@gmail.com>}
-  - [ ] Additional Plot Tests
