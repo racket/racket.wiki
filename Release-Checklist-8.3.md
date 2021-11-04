@@ -3,7 +3,7 @@ For one-time items such as blockers, it probably makes sense to check them off u
 
 # Blockers
 
-- [ ] See https://github.com/racket/racket/issues/4024
+- [X] See https://github.com/racket/racket/issues/4024
 - [x] Executables with large images: https://github.com/racket/racket/issues/4027
 
 
