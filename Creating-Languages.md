@@ -32,7 +32,7 @@ The following page attempts to bring together resources for language developers.
 * [Syntax-Parse](https://docs.racket-lang.org/syntax/stxparse.html): introduction to writing robust macros with syntax-parse and syntax classes
 * [Racket syntax model](https://docs.racket-lang.org/reference/syntax-model.html)
 * [Making new languages](https://docs.racket-lang.org/guide/hash-languages.html)
-
+* [Advanced Racket Macros](https://school.racket-lang.org/2019/plan/tue-mor-lecture.html) by Jay McCarthy
 
 Search: [`#lang` in the documentation](http://docs.racket-lang.org/search/index.html?q=H%3A) 
 
