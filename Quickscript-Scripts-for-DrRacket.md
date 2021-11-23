@@ -39,6 +39,7 @@ To install the following scripts, you have 2 options:
 * [debug-tool](https://gist.github.com/Metaxal/5c91eddafb86bb0c06b4d8322ad53045)
 * [command-palette](https://gist.github.com/Metaxal/d06f50a2534ca229309e71a2d244a912) (needs the `search-list-box` package)
 * [Insert](https://gist.github.com/spdegabrielle/a6c1dc432599591bb7808c01ec04cfdb) insert characters for [Qi](https://docs.racket-lang.org/qi/index.html): A Functional, Flow-Oriented DSL
+* [CommonMark render](https://gist.github.com/Metaxal/4755dff3f47d76f616736d5abf83e810): render your README.md from DrRacket into the browser (requires `commonmark`)
 
 * [add yours here] …
 <!--
