@@ -1,5 +1,3 @@
-# Resources
-
 <!-- Use markdown-mode in Emacs (or similar) to maintain this table. -->
 
 <!-- @zyrolasting: I wrote many of these descriptions for the draft.
