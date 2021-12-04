@@ -14,11 +14,11 @@ LANGJAM
 
 ## January 
 
-(8.4)
-
 Racket meet-up 
 
 ## Feb 
+
+8.4 release
 
 Racket meet-up 
 
@@ -32,11 +32,11 @@ Racketfest
 
 ## April 2022 
 
-(8.5)
-
 Racket meet-up 
 
 ## May 
+
+8.5 release
 
 Racket meet-up 
 
@@ -46,9 +46,9 @@ Racket meet-up
 
 ## July 2022 
 
-(8.6)
-
 ## Aug
+
+8.6 Release
 
 Racket meet-up 
 
@@ -58,11 +58,11 @@ Racket meet-up
 
 ## October 2022 
 
-(8.7)
-
 Racket meet-up
 
 ## November
+
+8.7 Release
 
 Racket meet-up 
 
