@@ -38,7 +38,11 @@ Racket meet-up
 
 ## May 
 
+Racket meet-up 
+
 ## June
+
+Racket meet-up 
 
 ## July 2022 
 
@@ -46,7 +50,11 @@ Racket meet-up
 
 ## Aug
 
+Racket meet-up 
+
 ## Sep
+
+Racket meet-up 
 
 ## October 2022 
 
