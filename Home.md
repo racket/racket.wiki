@@ -11,6 +11,7 @@ The [Racket Distribution](https://download.racket-lang.org) includes the Racket 
 ***
 
 # New!:
+* [[Calendar of events]]
 * [RacketScript Playground](http://play.racketscript.org/)
 * [[Quickscript Scripts for DrRacket]]
 * Racket guide translated to Chinese: https://github.com/OnRoadZy/RackGuideInChinese  
