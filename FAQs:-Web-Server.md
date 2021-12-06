@@ -1,3 +1,29 @@
+## How to deploy on Heroku
+
+See https://lexi-lambda.github.io/blog/2015/08/22/deploying-racket-applications-on-heroku/
+
+## How to deal with cookies
+
+1. You can pass base64 encoded values to the browser as cookie-values as long as you strip out both the embedded and trailing carriage-return-line-feed sequences. 
+
+   The following code is **incorrect** because there are carriage-return-line-feed sequences.
+
+    ```racket
+    (define (start request)
+      (response/xexpr `(html (head (meta ((name "viewport")(content "initial-scale=1.0, user-scalable=no")))
+                                   (meta ((http-equiv "content-type") (content "text/html; charset=UTF-8"))))
+                             (body (div "Cookies!")))
+                      #:headers 
+                      (list (make-header #"Set-Cookie" 
+                                         #"Racketboy=XetM5o+My2BQYizra/y+NC7UJ0MxMjM0\r\nNTY2OQ==\r\n; Secure;"))))
+    ```
+
+    To fix the problem, adjust the cookie value to `#"Racketboy=XetM5o+My2BQYizra/y+NC7UJ0MxMjM0NTY2OQ==; Secure;"`
+
+2. The Secure flag in the cookie only instructs the **browser** not to send the cookie over a non-secure connection. The server will happily pass a Secure-flag cookie over a non-secure connection.
+
+To prevent the a Secure-flag cookie from being sent over a non secure connection, set the `#:ssl` keyword argument to `#t` in `serve/servlet`.
+
 ## How to build a response to an HTTPXmlRequest
 
 Note: the correct **MIME-type** is important to get the browser to understand what you're sending over in the body of the response.
