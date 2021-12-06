@@ -1,17 +1,17 @@
-The most fundamental data structures in Rackets are lists, vectors and structs.
+The most fundamental data structures in Rackets are lists, vectors, structs, and hash tables.
 These can in turn be used to build other, more elaborate data structures.
 
 | data structure                                                      | access     | size     | indices     |
 |---------------------------------------------------------------------+------------+----------+-------------|
 | [[https://docs.racket-lang.org/guide/pairs.html][list]]             | sequential | variable | not used    |
-| [[https://docs.racket-lang.org/guide/define-struct.html][struct]]   | random     | fixed    | name        |
 | [[https://docs.racket-lang.org/guide/vectors.html][vector]]         | random     | fixed    | integer     |
+| [[https://docs.racket-lang.org/guide/define-struct.html][struct]]   | random     | fixed    | name        |
+| [[https://docs.racket-lang.org/guide/hash-tables.html][hash table]] | random     | variable | hashable    |
 | [[https://docs.racket-lang.org/data/gvector.html][growable vector]] | random     | variable | integer     |
-| [[https://docs.racket-lang.org/guide/hash-tables.html][hash]]       | random     | variable | hashable    |
 | [[https://docs.racket-lang.org/data/Splay_Trees.html][splay]]       | random     | variable | total order |
 
 Important takeaways:
-- List referencing ~(list-ref xs n)~ takes time proportional to O(n) 
+- List referencing ~(list-ref xs n)~ takes time proportional to O(n).
 - Vector referencing ~(vector-ref xs n)~ takes constant time
 
 Notes: 
