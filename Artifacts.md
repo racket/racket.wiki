@@ -8,7 +8,6 @@ _Please contribute your own!_
 * [[Animated slideshow]]
 * [Utah-teapot](https://github.com/racket-artifacts/Utah-teapot)
 * [[Example of evaluating #lang ... from C with Racket BC|Example of evaluating #lang from C with Racket BC]]
-* [[Add a tag to scribble]]
 * [[Animated image in the REPL]]
 * [[voice]] 
 * [[Quickly create a large file]]  (e.g. for testing, or to reserve disk space for later use)  
@@ -20,7 +19,6 @@ _Please contribute your own!_
 * [[How to generate a rotating key-value, which changes at some arbitrary interval|How to generate a rotating key value]]  
 * [[How to Build a Context-Free Grammar with Racket's unique Recursive Contract System]]  
 * [[How to transform a Tree (see above) into an x-expression]]  
-* [[at sign in scribble]]
 * [[qresults list table with a right click menu]]
 * [[Object Methods]]
 
