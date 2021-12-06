@@ -1,7 +1,7 @@
 The most fundamental data structures in Rackets are lists, vectors and structs.
 These can in turn be used to build other, more elaborate data structures.
 
-| data structure                                                      | access     | number   | indices     |
+| data structure                                                      | access     | size     | indices     |
 |---------------------------------------------------------------------+------------+----------+-------------|
 | [[https://docs.racket-lang.org/guide/pairs.html][list]]             | sequential | variable | not used    |
 | [[https://docs.racket-lang.org/guide/define-struct.html][struct]]   | random     | fixed    | name        |
