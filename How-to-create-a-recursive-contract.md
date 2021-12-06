@@ -2,9 +2,11 @@ You can use [`flat-rec-contract`](https://docs.racket-lang.org/reference/data-st
 
 As an example, let's say a value is considered a tree if it's either
 - a symbol, representing content of a leaf node
-- a list, representing an internal node, where the first element of the list must be a symbol, representing content of the internal node, and other elements must be trees, representing subtrees of the internal node.
+- a list, representing an internal node, where 
+  - the first element of the list must be a symbol, representing content of the internal node, and 
+  - other elements must be trees, representing subtrees of the internal node.
 
-A flat contract testing if a value is a tree can be defined as follows:
+A flat contract testing if a value is a tree `tree/c` can be defined as follows:
 
 ```racket
 (define tree/c (flat-rec-contract t
