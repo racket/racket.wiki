@@ -10,12 +10,13 @@ See https://lexi-lambda.github.io/blog/2015/08/22/deploying-racket-applications-
 
     ```racket
     (define (start request)
-      (response/xexpr `(html (head (meta ((name "viewport")(content "initial-scale=1.0, user-scalable=no")))
-                                   (meta ((http-equiv "content-type") (content "text/html; charset=UTF-8"))))
-                             (body (div "Cookies!")))
-                      #:headers 
-                      (list (make-header #"Set-Cookie" 
-                                         #"Racketboy=XetM5o+My2BQYizra/y+NC7UJ0MxMjM0\r\nNTY2OQ==\r\n; Secure;"))))
+      (response/xexpr 
+       `(html (head (meta ((name "viewport") (content "initial-scale=1.0, user-scalable=no")))
+                    (meta ((http-equiv "content-type") (content "text/html; charset=UTF-8"))))
+              (body (div "Cookies!")))
+       #:headers 
+       (list (make-header #"Set-Cookie" 
+                          #"Racketboy=XetM5o+My2BQYizra/y+NC7UJ0MxMjM0\r\nNTY2OQ==\r\n; Secure;"))))
     ```
 
     To fix the problem, adjust the cookie value to `#"Racketboy=XetM5o+My2BQYizra/y+NC7UJ0MxMjM0NTY2OQ==; Secure;"`
@@ -30,7 +31,7 @@ Note: the correct **MIME-type** is important to get the browser to understand wh
 
 Client-side convention with respect to setting up client AJAX continuation seems to be to at least check the **message-field** equal to "OK", so be aware of this. 
 
-In addition to this code, You still need to send the reponse back to the client via one of Jay McCarthy's primitives such as **send/suspend/dispatch** (if _stateless_), or **send/back** (if _stateful_).
+In addition to this code, You still need to send the response back to the client via one of Jay McCarthy's primitives such as `send/suspend/dispatch` (if _stateless_), or `send/back` (if _stateful_).
 
 ```racket
 #|
@@ -64,9 +65,9 @@ This doesn't do very much, but you can use as an AJAX test bed. I used this part
 ```racket
 #lang web-server
   
-(require  web-server/servlet-env
-          xml
-          web-server/http/xexpr)
+(require web-server/servlet-env
+         web-server/http/xexpr
+         xml)
 
 (define my-xml-response
   (response/xexpr `(xml "victory!")
@@ -77,8 +78,7 @@ This doesn't do very much, but you can use as an AJAX test bed. I used this part
   (letrec ((response-generator (λ (make-url)
                                  (response/xexpr `(html (head 
                                                          (script ((type "text/javascript")) ,(format StartXMLHttpRequest (make-url receive-ajax-signal)))
-                                                         (script ((type "text/javascript")) ,processChange)
-                                                         )
+                                                         (script ((type "text/javascript")) ,processChange))
                                                         (body (div ((onclick "alert('things are working');"))  "Hello jay")
                                                                      (div ((onclick "StartXMLHttpRequest('some data');"))  "click for AJAX-type Request")
                                                                      (a ((href ,(make-url receive-signal)))"click for browser-window-type Request"))))))
