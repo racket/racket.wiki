@@ -1,4 +1,4 @@
-###### This page lists courses, primarily at the college/university level, taught using Racket, Racket tools, and/or curricula based on How to Design Programs.
+This page lists courses, primarily at the college/university level, taught using Racket, Racket tools, and/or curricula based on How to Design Programs.
 
 ##### Indiana University
 
@@ -17,6 +17,11 @@
 
 * EECS 111, http://eecs.northwestern.edu/eecs-111
 * EECS 321 and 322, http://www.eecs.northwestern.edu/~robby/courses/
+
+##### Brown University
+
+* CSCI 0170, https://cs.brown.edu/courses/info/csci0170/
+* CSCI 1730, https://cs.brown.edu/courses/cs173/
 
 ##### Tufts University
 
