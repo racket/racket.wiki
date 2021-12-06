@@ -1,5 +1,3 @@
-# Racket blogs
-
 * [Racket Blog at blog.racket-lang.org](https://blog.racket-lang.org)
 * [Posts tagged _racket_](https://lexi-lambda.github.io/tags/racket.html) by [ALEXIS KING](https://lexi-lambda.github.io)
 * [posts with label **racket**](https://ericclack.blogspot.com/search/label/racket) in [Eric Clack's blog](https://ericclack.blogspot.com)
