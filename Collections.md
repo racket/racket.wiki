@@ -11,4 +11,3 @@
 * [[GUI Development]] - Cross-platform:Windows, MacOS & Linux
 * [[API support in Racket]]
 * [[Mathematics]]
-* [[Extending DrRacket]]
