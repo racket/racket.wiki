@@ -1,5 +1,3 @@
-* Choosing a data structure
-
 The most fundamental data structures in Rackets are lists, vectors and structs.
 These can in turn be used to build other, more elaborate data structures.
 
