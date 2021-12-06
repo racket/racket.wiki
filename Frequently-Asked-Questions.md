@@ -1,5 +1,4 @@
-# Racket FAQ
-
+* [[FAQs: Scribble]]
 * [Is Racket compiled?](https://github.com/racket/racket/wiki/Frequently-Asked-Questions#is-racket-compiled)
 * [What is 'BC' in Racket(BC)?](#what-is-bc-in-racketbc)
 * [How fast is Racket?](#how-fast-is-racket)
