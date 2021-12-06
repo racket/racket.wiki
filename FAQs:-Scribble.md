@@ -1,4 +1,4 @@
-# [[Scribble]] FAQs
+This page collects frequently asked questions about [[Scribble]].
 
 ## How to type `@` (at sign)
 
