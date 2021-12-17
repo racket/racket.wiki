@@ -2,7 +2,8 @@
 
 > Racket is a [general-purpose programming language](https://docs.racket-lang.org/quick/index.html) that’s also an ecosystem for developing programming languages. See **[[Creating Languages]]** and the **[[language development toolchain]]**. 
 
- _[The Racket Manifesto](http://felleisen.org/matthias/manifesto/) outlines the origin, purpose and future direction of Racket from its creators._
+* _[The Racket Manifesto](http://felleisen.org/matthias/manifesto/) outlines the origin, purpose and future direction of Racket from its creators._
+* _[A Programmable Programming Language](https://cacm.acm.org/magazines/2018/3/225475-a-programmable-programming-language/fulltext)_ 
 
 The [Racket Distribution](https://download.racket-lang.org) includes the Racket language(s), command line tools, and [[DrRacket]] IDE (but Racket is supported by a variety of [[IDE's and text editors]] )
 
