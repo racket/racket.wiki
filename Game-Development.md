@@ -1,5 +1,7 @@
 # Game development resources 
 
+Racket is a modern, compiled lisp and a decendendant of scheme.
+
 See also [[Gamejam]]
 
 ## New
