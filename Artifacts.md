@@ -17,7 +17,6 @@ _Please contribute your own!_
 * [[Call raco scribble]]  
 * [[Solar system simulation]]  
 * [[How to generate a rotating key-value, which changes at some arbitrary interval|How to generate a rotating key value]]  
-* [[How to Build a Context-Free Grammar with Racket's unique Recursive Contract System]]  
 * [[How to transform a Tree (see above) into an x-expression]]  
 * [[qresults list table with a right click menu]]
 * [[Object Methods]]
@@ -27,7 +26,6 @@ _Please contribute your own!_
 * [[OpenSSL on Amazon Linux]]  
 
 ## Hosting
-* [[Deploying Racket applications on Heroku]]
 * [[Racket on Glitch]]
 
 ## Web:  
@@ -35,10 +33,7 @@ _Please contribute your own!_
 * [[multi-threaded port scanner demo]]  
 * [[Fetch the contents of a URL]]  
 * [[Redirecting an HTTP-scheme URL to an HTTPS-scheme URL using two servlets]]  
-* [[Creating an Interface Definition Language (IDL) between an HTTP-request and Racket code, Part I|Creating an Interface Definition Language]]  
-* [[Cookies and the Web Server]]  
-* [[AJAX and the Web Server]]  
-* [[AJAX: How to build a response to an HTTPXmlRequest]]  
+* [[Creating an Interface Definition Language (IDL) between an HTTP-request and Racket code, Part I|Creating an Interface Definition Language]]   
 * [[Specifying a HMAC-SHA1 stuffer for the stateless web-server]]  
 * [[generate a n-byte key for use in MAC authentication]]  
 * [[How to generate a Message Authentication Code (MAC) and authenticate a signed message|generate a MAC and authenticate a signed message]]  
