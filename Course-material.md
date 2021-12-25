@@ -8,6 +8,25 @@ https://berkeley-cs61as.github.io/textbook.html
 
 ***
 
+Gregor Kiczales (University of British Columbia) Systematic Program Design Youtube tut series (2013, 116 vids), that follow HtDP book pretty close:
+Videos:
+https://www.youtube.com/channel/UC7dEjIUwSxSNcW4PqNRQW8w/featured
+Course notes:
+https://courses.edx.org/courses/course-v1:UBCx+HtC1x+2T2017/77860a93562d40bda45e452ea064998b/#HtDF
+or
+https://s3.amazonaws.com/edx-course-spdx-kiczales/HTC/Pages/design-recipes.html
+HtDP 2nd ed online book:
+https://htdp.org/2020-8-1/Book/index.html
+HtDP 2nd ed, exercise solutions:
+https://github.com/emaphis/HtDP2e-solutions
+https://github.com/adaliu-gh/htdp
+https://github.com/eareese/htdp-exercises
+https://github.com/kelamg/HtDP2e-workthrough
+
+
+For beginners to programming and Racket. When I get lost reading the book I just go to these vids for clarification.
+
+
 ***
 
 Colleen Lewis who teaches CS60 has some great noob videos on YT
