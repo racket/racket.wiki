@@ -118,3 +118,11 @@ More
 
 See also
 * [Scheme Videos (Lectures and Talks)](https://blog.racket-lang.org/2010/01/scheme-videos-lectures-and-talks.html) by John Clements. (posted on the Racket Blog 02 Jan 2010)
+
+——
+
+
+https://youtu.be/r1M912MazUY
+
+https://youtu.be/Pk3c9XarfHU
+
