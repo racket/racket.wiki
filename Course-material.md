@@ -45,9 +45,11 @@ https://www.youtube.com/playlist?list=PLHqz-wcqDQIEThNEXViEb1iFh9vbOtUD_
 
 ***
 
+Essentials of Compilation
+An Incremental Approach in Racket
+https://www.dropbox.com/s/ktdw8j0adcc44r0/book.pdf?dl=1
 
-
-——
+***
 
 
 https://cs.uwaterloo.ca/~plragde/flaneries/LACI/
