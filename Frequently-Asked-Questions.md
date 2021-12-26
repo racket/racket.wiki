@@ -13,6 +13,7 @@
 * [Why do Racketeers say "The toplevel is hopeless?"](#the-toplevel-is-hopeless)
 * [Units discussion](https://groups.google.com/g/racket-users/c/4MF2gdq4qWs/m/kEnXqoHoBQAJ)
 
+* Timezone Lookup (an adventure in program optimization)
 
 ***
 
@@ -103,3 +104,13 @@ of program behaviour in the repl vs inside a module.
 A series of posts and discussions on the topic can be found here:
 
 https://gist.github.com/samth/3083053
+
+***
+
+
+## Timezone Lookup (an adventure in program optimization)
+
+> Alex Harsányi  12:03 AM
+> A while ago I wrote a blog post about optimizing a program that ran in 8 seconds on average to one that ran in 33 milliseconds on average -- there is a summary of the techniques used at the beginning of the post, which you may find useful:
+https://alex-hhh.github.io/2019/08/timezone-lookup.html
+(Copied from Slack)
