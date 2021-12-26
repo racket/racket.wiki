@@ -126,3 +126,12 @@ https://youtu.be/r1M912MazUY
 
 https://youtu.be/Pk3c9XarfHU
 
+
+***
+
+Gregor Kiczales (University of British Columbia) Systematic Program Design Youtube tut series (2013, 116 vids), that follow HtDP book pretty close:
+https://www.youtube.com/channel/UC7dEjIUwSxSNcW4PqNRQW8w/featured
+https://htdp.org/2020-8-1/Book/index.html
+
+For beginners to programming and Racket. When I get lost reading the book I just go to these vids for clarification.
+
