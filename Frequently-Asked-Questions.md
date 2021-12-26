@@ -13,7 +13,7 @@
 * [Why do Racketeers say "The toplevel is hopeless?"](#the-toplevel-is-hopeless)
 * [Units discussion](https://groups.google.com/g/racket-users/c/4MF2gdq4qWs/m/kEnXqoHoBQAJ)
 
-* Timezone Lookup (an adventure in program optimization)
+* [Timezone Lookup (an adventure in program optimization)](https://github.com/racket/racket/wiki/Frequently-Asked-Questions#timezone-lookup-an-adventure-in-program-optimization)
 
 ***
 
