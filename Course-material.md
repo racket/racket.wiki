@@ -45,6 +45,11 @@ https://www.youtube.com/playlist?list=PLHqz-wcqDQIEThNEXViEb1iFh9vbOtUD_
 
 ***
 
+CS 3520/6520: Programming Languages
+Fall 2020   MW 1:25-2:45   Matthew Flatt  https://my.eng.utah.edu/~cs3520/f20/schedule.html
+
+***
+
 Essentials of Compilation
 An Incremental Approach in Racket
 https://www.dropbox.com/s/ktdw8j0adcc44r0/book.pdf?dl=1
