@@ -1,6 +1,6 @@
 * [[FAQs: Scribble]]
 * [[FAQs: Web Server]]
-* [Is Racket compiled?](https://github.com/racket/racket/wiki/Frequently-Asked-Questions#is-racket-compiled)
+* [Does Racket have a compiler?](https://github.com/racket/racket/wiki/Frequently-Asked-Questions#does-racket-have-a-compiler)
 * [What is 'BC' in Racket(BC)?](#what-is-bc-in-racketbc)
 * [How fast is Racket?](#how-fast-is-racket)
 * [Can you **Hot-Load** or hot-swap code without having to restart long running processes?](#can-you-hot-load-or-hot-swap-code-without-having-to-restart-long-running-processes)
@@ -17,13 +17,15 @@
 
 ***
 
-## Is Racket compiled?
+## Does Racket have a compiler?
 
-Yes, Racket is compiled, but it also includes an interpreter.  You might be interested in [[Fast Racket]].
+Racket has a compiler. Racket currently has two backends; a bytecode compiler for Racket BC, and a nanopass compiler that compiles to machine code for Racket CS. 
 
-Racket currently has two backends; a bytecode compiler and a nanopass compiler that compiles to machine code.
+Running `racket <your-file.rkt>` by default compiles your code and then executes the compiled code. By running a command like `raco make <your-file.rkt>`, your program is compiled in advance, so that subsequent `racket <your-file.rkt>` can execute the compiled code right away.
 
 https://docs.racket-lang.org/guide/performance.html
+
+See also [[Fast Racket]]
 
 ## What is 'BC' in Racket(BC)?
 
