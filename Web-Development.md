@@ -1,5 +1,7 @@
 # Web Development in Racket
 
+NEW: [Use­ful Rack­et pack­ages for web de­v­el](https://serverracket.com/articles/useful-packages/)
+
 * [Papers, Talks and Tutorials](#papers-talks-and-tutorials)
 * [Examples](#examples)
 * [Back-end Development](#back-end-development)
