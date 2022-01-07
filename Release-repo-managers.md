@@ -79,6 +79,7 @@ This page lists the repository managers for packages included in Racket's main d
  - **racket/unix-socket**
  - **racket/xrepl**
  - **RenaissanceBug/racket-cookies**
+ - **racket/expeditor**
 
 *stamourv*:
  - **racket/contract-profile**
@@ -99,7 +100,6 @@ This page lists the repository managers for packages included in Racket's main d
 *sperber*:
  - **racket/simple-tree-text-markup**
  - **racket/deinprogramm**
-
 
 *laurent*:
  - **Metaxal/quickscript**
@@ -126,6 +126,7 @@ This page lists the repository managers for packages included in Racket's main d
  - **racket/eli-tester** is managed by *clements*
  - **racket/eopl** is managed by *clements*
  - **racket/errortrace** is managed by *mflatt*
+ - **racket/expeditor** is managed by *clements*
  - **racket/frtime** is managed by *clements*
  - **racket/future-visualizer** is managed by *clements*
  - **racket/games** is managed by *robby*
