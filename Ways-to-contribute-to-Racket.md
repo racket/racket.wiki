@@ -1,5 +1,6 @@
 There are many ways to contribute, and you can contribute at any level, no matter how experienced or inexperienced with Racket or software development. In a large project like Racket there are lots of options:
 
+* [Tutorial: Contributing to Racket](https://blog.racket-lang.org/2017/09/tutorial-contributing-to-racket.html)
 * [[Report a bug]] (including documentation issues)
 * [[Propose a fix or enhancement]]
 * Review and test fixes and enhancements
