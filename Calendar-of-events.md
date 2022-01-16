@@ -1,7 +1,3 @@
-*draft*
-
-
-
 # 2022
 
 ## January 
