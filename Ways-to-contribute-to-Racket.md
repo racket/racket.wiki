@@ -1,7 +1,7 @@
-There are many ways to contribute, and you can contribute at any level, no matter how experienced or inexperienced with Racket or software development. In a large project like Racket there are lots of options:
+There are many ways to contribute, and you can contribute at any level experience with Racket or software development. 
 
 1. [Raise an issue](https://github.com/racket/racket/issues/new/choose) (don't worry if you can't identify the right repo - we can move issues)
-2. Contribute to the docs - make a pull request
+2. Contribute to the docs - make a pull request (guidance below)
 3. Make examples - make or contribute to a cookbook. e.g. <https://github.com/Racket-Cookbooks/Plot-cookbook>
 4. Make tutorials - e.g. <https://github.com/soegaard/web-tutorial>
 5. Contribute to the [Racket Wiki](https://github.com/racket/racket/wiki)
