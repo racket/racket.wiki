@@ -1,5 +1,10 @@
 There are many ways to contribute, and you can contribute at any level experience with Racket or software development. 
 
+[![Racket](https://img.shields.io/badge/-Racket-darkred?logo=racket)](https://racket-lang.org)
+[![Discourse users](https://img.shields.io/discourse/users?label=Discuss%20on%20Racket%20Discourse&logo=racket&server=https%3A%2F%2Fracket.discourse.group)](https://racket.discourse.group/)
+[![Racket Discord](https://img.shields.io/discord/571040468092321801?label=Chat%20on%20Racket%20Discord&logo=racket)](https://discord.gg/6Zq8sH5)
+
+
 1. [Raise an issue](https://github.com/racket/racket/issues/new/choose) (don't worry if you can't identify the right repo - we can move issues)
 2. Contribute to the docs - make a pull request (guidance below)
 3. Make examples - make or contribute to a cookbook. e.g. <https://github.com/Racket-Cookbooks/Plot-cookbook>
