@@ -6,6 +6,8 @@ For one-time items such as blockers, it probably makes sense to check them off u
 
 * [ ] start a fresh drracket and open two files in bsl. The second one's coloring will be all red instead of the proper colors.
 
+* [ ] New method in color-textoid% ?
+
 # History Updates
 
 * [ ] {Matthew Flatt <mflatt@cs.utah.edu>}
