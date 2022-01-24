@@ -14,12 +14,6 @@ For one-time items such as blockers, it probably makes sense to check them off u
   - [ ] Updates:
     + [ ] Racket Updates: update HISTORY (updates should show `v8.4` as the most current version)
 
-* [ ] {John Clements <clements@racket-lang.org>}
-  - [ ] Updates:
-    + [ ] Stepper Updates: update HISTORY
-      (updates should show `v8.4` as the most current version; include
-      the text "merge" in the commit message, or tell me if there
-      are no such changes.)
 
 * [ ] {Sam Tobin-Hochstadt <samth@ccs.neu.edu>}
   - [ ] Typed Racket Updates: update HISTORY
@@ -172,7 +166,6 @@ For one-time items such as blockers, it probably makes sense to check them off u
 * [ ] {John Clements <clements@racket-lang.org>}
   - [ ] Stepper Tests
    ```
-   tests/stepper/run-manual-tests.rkt ;; run in DrRacket, ensure that expected failures occur.
    tests/stepper/manual-tests.txt ;; follow the instructions in this file
    ```
   - [ ] Release tests for (a chosen) linux release:
