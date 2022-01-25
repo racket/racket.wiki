@@ -24,27 +24,10 @@ For one-time items such as blockers, it probably makes sense to check them off u
 * [ ] {Blockers}
 
 * [ ] {Matthew Flatt <mflatt@cs.utah.edu>}
-  - [ ] Games Tests
-   ```
-   plt-games
-   ```
-  - [ ] R6RS Tests
-   ```
-   racket -l tests/r6rs/run.sps   # 1 failure expected; 3 failures expected for BC
-   ```
   - [ ] Create an executable from a BSL program
    ```
    # make big-bang program with literal image in DrRacket, 
    # then create executable
-   ```
-  - [ ] Try creating a BSL sandbox in DrRacket
-   ```
-   (require racket/sandbox)
-   (define e (make-evaluator 'lang/htdp-beginner))
-   ```
-  - [ ] Run COM tests
-   ```
-   racket -l tests/racket/com
    ```
   - [ ] Run the unix installer tests (in "distro-build-test" package)
    ```
