@@ -2,11 +2,15 @@ For one-time items such as blockers, it probably makes sense to check them off u
 
 # Blockers
 
-* [ ] Github tracking issue : https://github.com/racket/racket/issues/4125
+* [x] Github tracking issue : https://github.com/racket/racket/issues/4125
 
-* [ ] start a fresh drracket and open two files in bsl. The second one's coloring will be all red instead of the proper colors.
+* [x] start a fresh drracket and open two files in bsl. The second one's coloring will be all red instead of the proper colors.
 
 * [x] New method in color-textoid% ?
+
+* [ ] possible problem https://github.com/racket/racket/issues/4141
+
+* [ ] possible wayland blocker
 
 # History Updates
 
