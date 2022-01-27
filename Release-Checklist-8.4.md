@@ -8,9 +8,9 @@ For one-time items such as blockers, it probably makes sense to check them off u
 
 * [x] New method in color-textoid% ?
 
-* [ ] possible problem https://github.com/racket/racket/issues/4141
+* [x] possible problem https://github.com/racket/racket/issues/4141
 
-* [ ] possible wayland blocker
+* [x] possible wayland blocker
 
 # History Updates
 
