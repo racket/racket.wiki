@@ -10,7 +10,7 @@ Below is a list of packages that contain multiple scripts. You can install them 
 
 * [quickscript-extra](https://pkgs.racket-lang.org/package/quickscript-extra): package with many scripts
 * [Quickscript Competition 2020](https://pkgs.racket-lang.org/package/quickscript-competition-2020): package with many scripts
-* [Dexter's quickscripts](https://pkgs.racket-lang.org/package/dexter_quickscripts): a personal collection
+* [Dexter's quickscripts](https://pkgs.racket-lang.org/package/dexter-quickscripts): a personal collection
 
 ## Standalone scripts
 
