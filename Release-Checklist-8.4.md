@@ -58,10 +58,6 @@ For one-time items such as blockers, it probably makes sense to check them off u
     ```
     raco test -c eopl/tests
     ```
-* [ ] {John Clements <foo bar baz>}
-
-
-    + [ ] Test that every binary installer for MacOS works (install, start DrRacket)
 
 * [ ] {Stephen Chang <stchang@ccs.neu.edu>}
   - [ ] Lazy Racket Tests
