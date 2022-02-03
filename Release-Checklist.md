@@ -106,9 +106,6 @@ For one-time items such as blockers, it probably makes sense to check them off u
    racket -l distro-build/tests/unix-installer <version>
    ```
 
-  - [ ] Mac OS release tests
-    + [ ] Test that the binary installer for MacOS Aarch64 works (install, start DrRacket)
-
 * [ ] {Robby Findler <robby@cs.northwestern.edu>}
   - [ ] DrRacket Tests: 
    ```
@@ -165,6 +162,9 @@ For one-time items such as blockers, it probably makes sense to check them off u
   - [ ] Release tests for the Windows release:
     + [ ] Test that the `racket-minimal` source release compiles fine; follow the instructions in `src/README`.
     + [ ] Test that the binary installers for both work.
+
+  - [ ] Mac OS release tests
+    + [ ] Test that the binary installer for 32-bit macOS works (install, start DrRacket)
 
 * [ ] {Sam Tobin-Hochstadt <samth@ccs.neu.edu>}
   - [ ] Match Tests:
@@ -298,7 +298,7 @@ For one-time items such as blockers, it probably makes sense to check them off u
           bundle, then it doesn't include the right versions of packages that
           have to be platform-specific, such as the one that supplies
           "libintl.9.dylib".)
-    + [ ] Test that every binary installer for MacOS works (install, start DrRacket)
+    + [ ] Test that every binary installer other than the 32-bit one for MacOS works (install, start DrRacket)
   - [ ] FrTime Tests (in frtime/demos) *set language level to frtime before running*
     + [ ] Test that expressions with time-varying values (e.g., `seconds`,
         `(build-list (modulo seconds 10) identity)`) render and update as
