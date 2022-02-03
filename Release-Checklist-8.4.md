@@ -59,19 +59,5 @@ For one-time items such as blockers, it probably makes sense to check them off u
     raco test -c eopl/tests
     ```
 
-* [ ] {Stephen Chang <stchang@ccs.neu.edu>}
-  - [ ] Lazy Racket Tests
-    
-    ```
-    raco test -l lazy/tests/main.rkt
-    ```
-  - [ ] Lazy stepper tests
-
-    ```
-    raco pkg install --skip-installed --auto htdp-test
-    raco test -l tests/stepper/automatic-tests.rkt
-    ```
-
-
 * [ ] {Doug Williams <m.douglas.williams@gmail.com>}
   - [ ] Additional Plot Tests
