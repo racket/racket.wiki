@@ -17,7 +17,3 @@ For one-time items such as blockers, it probably makes sense to check them off u
 
 # Testing
 
-* [ ] {Blockers}
-
-* [ ] {Doug Williams <m.douglas.williams@gmail.com>}
-  - [ ] Additional Plot Tests
