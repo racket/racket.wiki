@@ -42,6 +42,7 @@ To install the following scripts, you have 2 options:
 * [Insert](https://gist.github.com/spdegabrielle/a6c1dc432599591bb7808c01ec04cfdb): Insert characters for [Qi](https://docs.racket-lang.org/qi/index.html): A Functional, Flow-Oriented DSL
 * [CommonMark render](https://gist.github.com/Metaxal/4755dff3f47d76f616736d5abf83e810): Render your README.md from DrRacket into the browser (requires `commonmark`)
 * [select-send-sexpr](https://gist.github.com/Metaxal/9f313c17269f9cbcc95f614385309fb8): Select the current s-expression or send it to the interactions window
+* [Open recent](https://gist.github.com/Metaxal/0bbd874891442aad78fbd0c08a329cd9): Open one or several recently opened files (requires `search-list-box`)
 
 * [add yours here] …
 <!--
