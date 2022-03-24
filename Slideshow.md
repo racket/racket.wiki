@@ -10,8 +10,8 @@ Progressive pict slideshow template: https://github.com/racket-templates/ppict-s
 
 https://github.com/shriram/scribble-embedding
 
-[[Animated slideshow]]
 
+[[Animated slideshow]]
 [packages tagged slideshow](https://pkgd.racket-lang.org/pkgn/search?tags=slideshow)
 
 [slideshow-repl](https://github.com/mflatt/slideshow-repl)
@@ -24,3 +24,5 @@ use `#lang video` to include live video in slides;
 https://github.com/videolang/website/blob/master/pub/icfp2017/slidesrc/slides.rkt
 
 https://github.com/lexi-lambda/talks/blob/master/2020-06-effects/main.rkt
+
+[Asumu Takikawa's slideshow tutorial](https://www.asumu.xyz/blog/2018/03/31/making-the-most-of-lang-slideshow/)
