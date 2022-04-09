@@ -13,8 +13,9 @@ Here's a checklist to make things easier when asking for help, in order:
 
 ### Tip
 
-Use an editor with Racket or at least scheme support; Racket Mode (emacs) and DrRacket are the obvious choices, as they provide strong support for writing Racket.
-There is also VIM and VSCode, though they don’t offer as many features and affordances.
+Use an editor with Racket or at least scheme support; Racket Mode (emacs), DrRacket, VIM and VSCode(with Magic Racket).
+
+If you are learning to program DrRacket is a good starting point and you can easily switch to another editor later.
 
 For more information see:
 
@@ -24,10 +25,17 @@ For more information see:
 
 ## Where to ask for help
 
-The Racket users email list is a great place to ask for help:
+The Racket Discord is a great place to ask for help and search previous questions and answers:
 * [Racket Discord ‘Questions & Answers’](https://racket.discourse.group/c/questions/6) 
   
+(Racket is over 25 years old - you are probably not the first person to see your problem)
+
 Other great places to ask for help are; 
-* Channel `#beginners` on [Racket Slack](http://racket-slack.herokuapp.com/) (invite link)
+
 * Channel `#help` on [Racket Discord](https://discordapp.com/invite/6Zq8sH5) 
+
+* Channel `#beginners` on [Racket Slack](http://racket-slack.herokuapp.com/) (invite link)
+
 * [#racket IRC on libera.chat](https://kiwiirc.com/nextclient/irc.libera.chat/#racket)   
+
+* r/racket on Reddit - but isn’t as active as other Racket fora
