@@ -7,7 +7,7 @@
 
 Here's a checklist to make things easier when asking for help, in order:
 1. What is the task?
-2. How far have you come?
+2. How far have you come?  (Provide the smallest working example of your problem if you can)
 3. What exactly are you struggling with?
 4. What approaches have you tried to solve it?
 
@@ -25,8 +25,7 @@ For more information see:
 ## Where to ask for help
 
 The Racket users email list is a great place to ask for help:
-* [racket-users](https://groups.google.com/forum/#!forum/racket-users/) (google groups web interface)
-* subscribe via email [Racket email lists](https://lists.racket-lang.org)
+* [Racket Discord ‘Questions & Answers’](https://racket.discourse.group/c/questions/6) 
   
 Other great places to ask for help are; 
 * Channel `#beginners` on [Racket Slack](http://racket-slack.herokuapp.com/) (invite link)
