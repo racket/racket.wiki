@@ -2,6 +2,8 @@ For one-time items such as blockers, it probably makes sense to check them off u
 
 # Blockers
 
+[ ] Tracking issue for package regressions: https://github.com/racket/racket/issues/4202
+
 # History Updates
 
 * [ ] {Matthew Flatt <mflatt@cs.utah.edu>}
