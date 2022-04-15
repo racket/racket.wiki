@@ -49,20 +49,27 @@ JDoodle is text-only. The designation of "interactive mode" means the text you t
 https://www.jdoodle.com/execute-racket-online/
 
 
-## [Glitch online IDE https://glitch.com/~rantstack](https://glitch.com/~rantstack)
+## Glitch online IDE
 
-Glitch: if you are comfortable with something like Docker. You include an installation of Racket into your setup step and then your program runs the web connection to be visible.
+Glitch is an online IDE. While Racket isn't an officially supported language it can run Racket on the backend.
+
+e.g. https://glitch.com/~rantstack
+
+You include an installation of Racket into your setup step and then your program runs the web connection to be visible.
 
 Glitch.com -> RantStack source code image so you can see what is involved in setting up your own server in Racket.
 see example <https://glitch.com/~rantstack> (includes a console)
 
 
-## Nextjournal notebook: 
+## Nextjournal
 
-  * _Remix_ this  <https://nextjournal.com/nextjournal/racket-template> to get started with Racket
-  * https://nextjournal.com/mk/racket this one too?
-  * NextJournal is worth serious consideration. It delivers a real Racket environment. 
+* Racket 8.4 cs template: https://nextjournal.com/spdegabrielle/racket-84-template?token=SWEUZkDLstVUWWgDVZzVBo
+* Racket 8.4 environment: https://nextjournal.com/spdegabrielle/racket-environment-8.4-cs?token=Abw64KkjqGYpmsUiMevhUg
 
+
+
+* Racket 7.5 template  <https://nextjournal.com/nextjournal/racket-template> to get started with Racket
+* Racket 7.5 environment https://nextjournal.com/nextjournal/racket-environment
 
 ## [WeScheme](https://www.wescheme.org/) 
 
