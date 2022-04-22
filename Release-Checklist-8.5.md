@@ -36,9 +36,6 @@ For one-time items such as blockers, it probably makes sense to check them off u
 
 * [ ] {Robby Findler <robby@cs.northwestern.edu>}
 
-
-  - [ ] Games Tests: play a bunch of games (not automated)
-
   - [ ] Mac OS release tests
     + [ ] Test that the binary installer for 32-bit macOS works (install, start DrRacket)
 
