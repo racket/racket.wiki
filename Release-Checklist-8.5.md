@@ -27,13 +27,6 @@ For one-time items such as blockers, it probably makes sense to check them off u
 
 * [ ] {Blockers}
 
-* [ ] {Matthew Flatt <mflatt@cs.utah.edu>}
-  - [ ] Create an executable from a BSL program
-   ```
-   # make big-bang program with literal image in DrRacket, 
-   # then create executable
-   ```
-
 * [ ] {Ryan Culpepper <ryanc@racket-lang.org>}
   - [ ] syntax-parse Tests
     ```
