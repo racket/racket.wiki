@@ -2,6 +2,8 @@ You can also develop/run Racket in a variety of online environments:
 
 In addition to [PasteRack http://pasterack.org](http://pasterack.org) the Racket Pastebin, there are many other ways to run Racket in the cloud.
 
+## [a draft notebook](https://github.com/pschmied/studio-lab-examples/tree/main/custom-environments/racket-lang) that installs Racket, the IRacket Jupyter kernel, and some dependencies in a mostly sandboxed Conda environment.
+
 ## [R16](https://sr.ht/~williewillus/r16/)
 [R16](https://sr.ht/~williewillus/r16/) aka [`!rkt` on the Racket Discord chat server `#bots` channel](https://discord.gg/2TQbR2Sgs8).
 
