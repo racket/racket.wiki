@@ -12,17 +12,5 @@ For one-time items such as blockers, it probably makes sense to check them off u
   - [ ] Release tests for the Mac OS release:
     + [ ] Test that every binary installer other than the 32-bit one for MacOS works (install, start DrRacket)
 
-* [ ] {Stephen Chang <stchang@ccs.neu.edu>}
-  - [ ] Lazy Racket Tests
-    
-    ```
-    raco test -l lazy/tests/main.rkt
-    ```
-  - [ ] Lazy stepper tests
-
-    ```
-    raco pkg install --skip-installed --auto htdp-test
-    raco test -l tests/stepper/automatic-tests.rkt
-    ```
 
 
