@@ -9,21 +9,8 @@ For one-time items such as blockers, it probably makes sense to check them off u
 # Testing
 
 * [ ] {John Clements <clements@racket-lang.org>}
-  - [ ] Release tests for (a chosen) linux release:
-    + [ ] Test that every binary installer for linux works in normal mode (install
-          then start racket) [FIXME: is this enough?]
-    + [ ] Test that a binary installer for linux works in unix-style mode
-          (install then start racket) [FIXME: is this enough?]
   - [ ] Release tests for the Mac OS release:
     + [ ] Test that every binary installer other than the 32-bit one for MacOS works (install, start DrRacket)
-  - [ ] FrTime Tests (in frtime/demos) *set language level to frtime before running*
-    + [ ] Test that expressions with time-varying values (e.g., `seconds`,
-        `(build-list (modulo seconds 10) identity)`) render and update as
-        expected in the FrTime language level. Check that they continue
-        updating even after a garbage collection.
-    + [ ] Test that a sampling of graphical demos (e.g., `analog-clock.rkt`,
-        `tetris.rkt`) work as expected, responding to relevant key and mouse
-        events and interactions with control widgets.
   - [ ] Inspect icons
     ```
     raco docs icons # then look at them (look for icons, ensure no red error text on the page)
