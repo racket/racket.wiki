@@ -11,10 +11,6 @@ For one-time items such as blockers, it probably makes sense to check them off u
 * [ ] {John Clements <clements@racket-lang.org>}
   - [ ] Release tests for the Mac OS release:
     + [ ] Test that every binary installer other than the 32-bit one for MacOS works (install, start DrRacket)
-  - [ ] Inspect icons
-    ```
-    raco docs icons # then look at them (look for icons, ensure no red error text on the page)
-    ```
 
 * [ ] {Stephen Chang <stchang@ccs.neu.edu>}
   - [ ] Lazy Racket Tests
