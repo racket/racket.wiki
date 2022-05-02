@@ -5,6 +5,7 @@ There is also an GitHub organisation for larger examples https://github.com/rack
 _Please contribute your own!_
 
 ## Uncategorized
+* [[Profiling]]
 * [[Quick Bash script for downloading all Package Catalog Protocol metadata]]
 * [[Animated slideshow]]
 * [Utah-teapot](https://github.com/racket-artifacts/Utah-teapot)
