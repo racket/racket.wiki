@@ -16,8 +16,3 @@ Use Racket (& DrRacket) ...
  1.  ... for [parallel computing](http://docs.racket-lang.org/opencl/index.html)
 
 PS You can also use Racket for building [web applications](http://docs.racket-lang.org/continue/index.html), AI, [3D](http://docs.racket-lang.org/sgl/index.html), [games](https://www.realmofracket.com), livecoding, [distributed/concurrent  messaging with ZeroMQ](https://docs.racket-lang.org/zmq/index.html) and [making op-art](https://github.com/rodrigosetti/stamps).
-
-***
-## NHS Number checker
-https://gist.github.com/spdegabrielle/6e4d554276b4d17b8ad5a78a547eafca 
-Use DrRacket. Click menu 'Racket' -> 'Create Executable'.
