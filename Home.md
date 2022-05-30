@@ -16,6 +16,7 @@ The [Racket Distribution](https://download.racket-lang.org) includes the Racket 
 ***
 
 # New!:
+* [Racket PPA](https://launchpad.net/~plt/+archive/ubuntu/racket)
 
 * [Use­ful Rack­et pack­ages for web de­v­elopment](https://serverracket.com/useful-packages/)
 * [[Calendar of events]]
