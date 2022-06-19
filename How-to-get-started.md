@@ -6,7 +6,7 @@ The [getting-started](https://docs.racket-lang.org/getting-started/index.html) g
    * The Linux installer is the recommended way to install on Linux and should work on most distributions, including relatively old distributions.
    * Many Linux package managers do not have the latest release: https://repology.org/project/racket/badges
    * [Racket Ubuntu PPA](https://launchpad.net/~plt/+archive/ubuntu/racket) is available on [current Ubuntu versions](https://wiki.ubuntu.com/Releases)
-* [[Chromebook Install]] (also PPA based) 
+* [[Installing Racket on a Chromebook]]
 * [Build from source](https://docs.racket-lang.org/racket-build-guide/build.html) 
 * [Android](https://github.com/racket/racket/wiki/Android)
 * You can also use [[Racket in the Cloud]], but these are either not free, or lack functionality you get with installing Racket and using DrRacket or Racket Mode(on Emacs).
