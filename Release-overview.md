@@ -59,7 +59,7 @@ Sometimes, an existing piece of code isn't quite in place when the release start
 
 # What should individuals do just before a release?
 
-A week before the testing begins, the release branch is created ("branch day"). This is done early for several reasons. The main reason is a strong signal that the release is starting soon — and that you should start preparing for it: review your code and make sure it's in good shape; see that there's no half-made work that is comitted, and if so either finish it as soon as possible, or ask for it to be retracted; run your tests a few times and ask people if they see any problems.
+A week before the testing begins, the release branch is created ("branch day"). This is done early for several reasons. The main reason is a strong signal that the release is starting soon — and that you should start preparing for it: review your code and make sure it's in good shape; see that there's no half-made work that is committed, and if so either finish it as soon as possible, or ask for it to be retracted; run your tests a few times and ask people if they see any problems.
 
 Second, it provides some “buffer time” before testing (and the actual release process) starts for such wrap-up work, in other words, it ensures that the release is a logically coherent piece of work rather than a snapshot of some random moment. As the testing period gets closer, the expectation is for merge requests to dwindle down as the release is getting more stable.
 
