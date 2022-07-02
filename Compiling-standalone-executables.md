@@ -42,4 +42,3 @@ The complete DrRacket-based explanation below creates a distribution, intended t
 8. For **base**, choose `GRacket`. (don't worry about the files for icons for now)
 9. Click the `Create` button to compile your app.
 
-You can also create executables from the command line with [`raco exe`](https://docs.racket-lang.org/raco/exe.html), or configure another editor to invoke `raco exe`.
