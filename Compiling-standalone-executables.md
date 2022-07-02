@@ -1,4 +1,12 @@
-DrRacket can compile programs to standalone executables.
+Standalone executables can be created from the command line using `raco` or by using "Create Executable" in DrRacket.
+
+## What exactly is "standalone"? 
+
+Using [`raco exe`](https://docs.racket-lang.org/raco/exe.html) produces an executable that may reference dynamically linked libraries from the system it was built in, including DLLs in the Racket distribution used to build the executable.
+
+Using [`raco distribute`](https://docs.racket-lang.org/raco/exe-dist.html) includes all dynmically linked libraries necessary for the program to run. 
+
+The complete DrRacket-based explanation below creates a distribution, intended to run on any computer.
 
 ## Want to try it?
 
