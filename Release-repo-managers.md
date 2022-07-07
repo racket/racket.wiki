@@ -103,9 +103,11 @@ This page lists the repository managers for packages included in Racket's main d
 
 *laurent*:
  - **Metaxal/quickscript**
+ - **Metaxal/quickscript-test**
 ## Listing by repository
 
  - **Metaxal/quickscript** is managed by *laurent*
+ - **Metaxal/quickscript-test** is managed by *laurent*
  - **RenaissanceBug/racket-cookies** is managed by *clements*
  - **jeapostrophe/racket-cheat** is managed by *jay*
  - **racket/2d** is managed by *robby*
