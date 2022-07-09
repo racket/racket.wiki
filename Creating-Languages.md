@@ -24,14 +24,17 @@ The following page attempts to bring together resources for language developers.
 
 [Example Languages](https://docs.google.com/spreadsheets/d/1K4IbX0OH8pz1qebG5lIaQynFIFAO2vqBA8EuCClRSSI/edit?usp=sharing) _Example languages built on or with the Racket toolchain_
 
-### Documentation
+### Resources
+* [Racket School 2019:  The “How to Design Languages” Track](https://school.racket-lang.org/2019/plan/index.html)
+* [Making new languages](https://docs.racket-lang.org/guide/hash-languages.html)
+
+
 * [Intro to macros](https://docs.racket-lang.org/guide/macros.html)  (or start with [Fear of Macros](http://www.greghendershott.com/fear-of-macros/): A practical guide to Racket macros by Greg Hendershott.
 )  
 * [Macros and Languages in Racket](http://rmculpepper.github.io/malr/index.html)
 * [Macros in depth](https://docs.racket-lang.org/reference/Macros.html)  
 * [Syntax-Parse](https://docs.racket-lang.org/syntax/stxparse.html): introduction to writing robust macros with syntax-parse and syntax classes
 * [Racket syntax model](https://docs.racket-lang.org/reference/syntax-model.html)
-* [Making new languages](https://docs.racket-lang.org/guide/hash-languages.html)
 * [Advanced Racket Macros](https://school.racket-lang.org/2019/plan/tue-mor-lecture.html) by Jay McCarthy
 
 Search: [`#lang` in the documentation](http://docs.racket-lang.org/search/index.html?q=H%3A) 
