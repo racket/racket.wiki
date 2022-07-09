@@ -1,14 +1,12 @@
 _Resources on language design_
 
-Note: I’ve tried to focus this on *Design* as a distinct activity. I’ve tried not to include _implementation_ resources. 
- —-  @spdegabrielle
+Note: I’ve tried to focus this on *design* as a distinct activity - @spdegabrielle
 
 ***
 
 * [Growing a Language](https://www.youtube.com/watch?v=_ahvzDzKdB0) by Guy Steele (video)
 _The remarks on language design begins at the 40 minute mark. (If you haven't seen it before, don't skip the beginning of the talk)_
 * [Brian Kernighan on Language Design](https://www.youtube.com/watch?v=Sg4U4r_AgJU) (video)
-* [The Laffer Curve of Types](https://felleisen.org/matthias/Thoughts/The_Laffer_Curve_of_Types.html) by Matthias Felleisen 
 
 ***
 
