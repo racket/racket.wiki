@@ -63,12 +63,7 @@ The ACM Special Interest Group on Programming Languages (SIGPLAN) explores progr
 * Structure and Interpretation of Computer Programs - teaches computer science by teaching students how to implement interpreters. (see also the Racket [`#lang sicp` designed to go with the book](https://docs.racket-lang.org/sicp-manual/))
 * Concepts, Techniques, and Models of Computer Programming (2004) by Peter Van Roy
 
-
 ***
-
 
 **Smalltalk**, an influential language design: <https://archive.org/details/byte-magazine-1981-08>
 
-Also interesting, but not on language design:
-Anders Hejlsberg on the gap between how compilers are taught and how modern compilers work.
-<https://channel9.msdn.com/Blogs/Seth-Juarez/Anders-Hejlsberg-on-Modern-Compiler-Construction>
