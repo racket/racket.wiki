@@ -44,5 +44,3 @@ Search: [`#lang` in the documentation](http://docs.racket-lang.org/search/index.
 
 [Lexer and Parser Generators in Scheme](https://www.cs.kent.ac.uk/people/staff/sao/documents/sw04.pdf) by Scott Owens, Matthew Flatt, Olin Shivers & Benjamin McMullan.
 
-
-Blog post: [The programming language of your dreams (part 1)](http://rilouw.eu/article/the-programming-language-of-your-dreams-part-1)
