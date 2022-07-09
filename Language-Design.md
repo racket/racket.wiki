@@ -10,14 +10,15 @@ _The remarks on language design begins at the 40 minute mark. (If you haven't se
 
 ***
 
-## [HOPL proceedings](https://hopl4.sigplan.org/track/hopl-4-papers#History-of-HOPL)
-<http://research.ihost.com/hopl/HOPL.html>
+## History of Programming Languages
 
-The first History of Programming Languages Conference -- available for free here: https://dl.acm.org/doi/book/10.1145/800025
+* [The first History of Programming Languages Conference](https://dl.acm.org/doi/book/10.1145/800025)
+* [HOPL-II: The second ACM SIGPLAN conference on History of programming languages](https://dl.acm.org/doi/proceedings/10.1145/154766)
+* [HOPL III: Proceedings of the third ACM SIGPLAN conference on History of programming languages](https://dl.acm.org/doi/proceedings/10.1145/1238844)
+* [HOPL IV: History of Programming Languages](https://www.pldi21.org/track_hopl.html)
+* [HOPL IV: History of HOPL](https://hopl4.sigplan.org/track/hopl-4-papers#History-of-HOPL)
 
-
-https://www.pldi21.org/track_hopl.html
-
+## Other histories
 * [History of Lisp](http://jmc.stanford.edu/articles/lisp.html) <https://doi.org/10.1145/800025.1198360>
 * [A history of Erlang](http://www.cse.chalmers.se/edu/year/2009/course/TDA381_Concurrent_Programming/ARCHIVE/VT2009/general/languages/armstrong-erlang_history.pdf) by Joe Armstrong
 * [Early History of Smalltalk](http://worrydream.com/EarlyHistoryOfSmalltalk/) by Alan Kay
