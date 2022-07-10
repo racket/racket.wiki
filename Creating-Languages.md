@@ -1,7 +1,17 @@
-The following page attempts to bring together resources for language developers.
+## Learning 
+* [The Racket Guide: (17) Creating Languages](https://docs.racket-lang.org/guide/languages.html)
+* _[Beautiful Racket](https://beautifulracket.com): Make your own programming languages with Racket_ by Matthew But­t­er­ick (book)
+* [Creating Languages in Racket](https://cacm.acm.org/magazines/2012/1/144809-creating-languages-in-racket/fulltext) By Matthew Flatt (includes code) ([github](https://github.com/spdegabrielle/flatt-languages))
+* [Macros and Languages in Racket](http://rmculpepper.github.io/malr/index.html)
+* [Programming Languages: Application and Interpretation](http://cs.brown.edu/courses/cs173/2012/book/) by [Shriram Krishnamurthi](https://cs.brown.edu/~sk/)
+* [Implement a programming language in 7 lines of Scheme](http://matt.might.net/articles/implementing-a-programming-language/) by Matt Might
 
-[Sham: A DSL for runtime code generation in Racket](https://github.com/rjnw/sham) - use this to target WASM or LLVM
+## Tools
 
+- Rosette helps develop synthesis and verification tools for new languages - https://docs.racket-lang.org/rosette-guide/index.html https://emina.github.io/rosette/ 
+- Turnstile help Racket programmers create typed languages- https://docs.racket-lang.org/turnstile/ 
+- Sham: A DSL for Fast DSLs - https://arxiv.org/abs/2005.09028 / https://github.com/rjnw/sham
+- [Writing Languages in Qi](https://docs.racket-lang.org/qi/Qi_Macros.html#%28part._.Writing_.Languages_in_.Qi%29)
 
 ## Videos
 * [All Programming Language Suck? Just Build Your Own! – Language-Oriented Programming with Racket](https://media.ccc.de/v/rc3-257534-all_programming_language_suck_just_build_your_own_language_oriented_programming_with_racket#t=845)
@@ -12,13 +22,6 @@ The following page attempts to bring together resources for language developers.
 * Building Languages in Racket  [video](https://youtu.be/y1rOWZkALto) [code](http://www.cs.utah.edu/plt/scratchy/)  (tutorial at Racket-Con 2012)
 * [First lecture of Brown cs173 programming languages course](https://youtu.be/3N__tvmZrzc?t=2412) rest: <http://cs.brown.edu/courses/cs173/2012/Videos/>
 
-## Learning 
-* [The Racket Guide: (17) Creating Languages](https://docs.racket-lang.org/guide/languages.html)
-* _[Beautiful Racket](https://beautifulracket.com): Make your own programming languages with Racket_ by Matthew But­t­er­ick (book)
-* [Creating Languages in Racket](https://cacm.acm.org/magazines/2012/1/144809-creating-languages-in-racket/fulltext) By Matthew Flatt (includes code) ([github](https://github.com/spdegabrielle/flatt-languages))
-* [Macros and Languages in Racket](http://rmculpepper.github.io/malr/index.html)
-* [Programming Languages: Application and Interpretation](http://cs.brown.edu/courses/cs173/2012/book/) by [Shriram Krishnamurthi](https://cs.brown.edu/~sk/)
-* [Implement a programming language in 7 lines of Scheme](http://matt.might.net/articles/implementing-a-programming-language/) by Matt Might
 
 [[Language Design]] _Resources on language design_
 
