@@ -1,6 +1,6 @@
 # Web Development in Racket
 
-* Serv­er: Rack­et](https://serverracket.com/book/) ‘Practical advice for real-world web development with Racket’
+* [Serv­er: Rack­et](https://serverracket.com/book/) ‘Practical advice for real-world web development with Racket’
   * Server : [Use­ful Rack­et pack­ages for web de­v­el](https://serverracket.com/useful-packages/)
 
 
