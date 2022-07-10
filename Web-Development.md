@@ -1,6 +1,14 @@
 # Web Development in Racket
 
-NEW: [Use­ful Rack­et pack­ages for web de­v­el](https://serverracket.com/articles/useful-packages/)
+* Serv­er: Rack­et](https://serverracket.com/book/) ‘Practical advice for real-world web development with Racket’
+  * Server : [Use­ful Rack­et pack­ages for web de­v­el](https://serverracket.com/useful-packages/)
+
+
+* https://defn.io/ Racket web dev blog posts and tools by Bogdan Popa
+
+
+***
+
 
 * [Papers, Talks and Tutorials](#papers-talks-and-tutorials)
 * [Examples](#examples)
