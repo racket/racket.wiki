@@ -1,30 +1,9 @@
 For one-time items such as blockers, it probably makes sense to check them off using github's markdown (that is, use the edit button to put an "x" between the square brackets. For all standard "testing" and "history" items that are copied from the template, though, please just go ahead and delete them entirely when they're done; since this list is long, it's otherwise difficult to locate the un-checked items.
 
-# History Updates
-
-* [ ] {John Clements <clements@racket-lang.org>}
-  - [ ] Updates:
-    + [ ] Stepper Updates: update HISTORY
-      (updates should show `v8.6` as the most current version; include
-      the text "merge" in the commit message, or tell me if there
-      are no such changes.)
-
-* [ ] {Sam Tobin-Hochstadt <samth@ccs.neu.edu>}
-  - [ ] Typed Racket Updates: update HISTORY
-      (updates should show `v8.6` as the most current version; include
-      the text "merge" in the commit message, or tell me if there 
-      are no such changes.)
-
-* [x] {Matthias Felleisen <matthias@ccs.neu.edu>}
-  - [x] Updates: NONE FOR v8.6
-    + [x] Teachpack Updates: update HISTORY
-      (updates should show `v8.6` as the most current version; include
-      the text "merge" in the commit message, or tell me if there are no such
-      changes.)
 
 # Testing
 
-* [ ] {Blockers}
+* [ ] Package regressions: https://github.com/racket/racket/issues/4366
 
 * [ ] {Matthew Flatt <mflatt@cs.utah.edu>}
   - [ ] `mzc --exe` tests
