@@ -6,19 +6,10 @@ For one-time items such as blockers, it probably makes sense to check them off u
 * [ ] Package regressions: https://github.com/racket/racket/issues/4366
 
 * [ ] {Matthew Flatt <mflatt@cs.utah.edu>}
-  - [ ] `mzc --exe` tests
-   ```
-   racket -l tests/compiler/embed/test
-   ```
   - [ ] Create an executable from a BSL program
    ```
    # make big-bang program with literal image in DrRacket, 
    # then create executable
-   ```
-  - [ ] Try creating a BSL sandbox in DrRacket
-   ```
-   (require racket/sandbox)
-   (define e (make-evaluator 'lang/htdp-beginner))
    ```
 
 * [ ] {Robby Findler <robby@cs.northwestern.edu>}
