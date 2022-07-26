@@ -244,8 +244,12 @@ For one-time items such as blockers, it probably makes sense to check them off u
 
   - [ ] DB Tests
     ```
-    # basic tests with sqlite3; other tests require local software & configuration
-    racket -l tests/db/all-tests
+    # basic tests using sqlite3
+    raco test -c tests/db
+    # server-dependent tests: pg, my, etc
+    ./share/pkgs/db-test/tests/db/bin/docker-util.sh pg     # start server
+    racket -l tests/db/all-tests -- -t pg                   # run tests
+    ./share/pkgs/db-test/tests/db/bin/docker-util.sh stop   # stop server
     ```
 
   - [ ] Rackunit Tests
