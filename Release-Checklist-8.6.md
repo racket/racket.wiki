@@ -5,10 +5,5 @@ For one-time items such as blockers, it probably makes sense to check them off u
 
 * [ ] Package regressions: https://github.com/racket/racket/issues/4366
 
-* [ ] {Robby Findler <robby@cs.northwestern.edu>}
-
-  - [ ] Release tests for the Windows release:
-    + [ ] Test that the `racket-minimal` source release compiles fine; follow the instructions in `src/README`.
-
 * [ ] {Doug Williams <m.douglas.williams@gmail.com>}
   - [ ] Additional Plot Tests
