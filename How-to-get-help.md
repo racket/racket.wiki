@@ -25,8 +25,8 @@ For more information see:
 
 ## Where to ask for help
 
-The Racket Discord is a great place to ask for help and search previous questions and answers:
-* [Racket Discord ‘Questions & Answers’](https://racket.discourse.group/c/questions/6) 
+The Racket Discourse is a great place to ask for help and search previous questions and answers:
+* [Racket Discourse ‘Questions & Answers’](https://racket.discourse.group/c/questions/6) 
   
 (Racket is over 25 years old - you are probably not the first person to see your problem)
 
