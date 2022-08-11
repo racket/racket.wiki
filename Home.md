@@ -19,7 +19,6 @@ The [Racket Distribution](https://download.racket-lang.org) includes the Racket 
 * [Racket PPA](https://launchpad.net/~plt/+archive/ubuntu/racket)
 
 * [Use­ful Rack­et pack­ages for web de­v­elopment](https://serverracket.com/useful-packages/)
-* [[Calendar of events]]
 * [RacketScript Playground](http://play.racketscript.org/)
 * [[Quickscript Scripts for DrRacket]]
 * Racket guide translated to Chinese: https://github.com/OnRoadZy/RackGuideInChinese  
