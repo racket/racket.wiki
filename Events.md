@@ -1,7 +1,7 @@
 ## Events  
 
 * [RacketFest 2021](https://racketfest.com)
-* [[Racket meetups]]
+* [[Meetups]]
 * RacketCon 2021 (https://con.racket-lang.org I can't wait!)
 
 **Past Events:** 
