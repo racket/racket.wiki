@@ -29,10 +29,5 @@ When: First Saturday EVERY Month UTC: 18:00
 
 * [AfterWork Racket](https://www.meetup.com/After-Work-Racket/) organized by Jesse Alama
 
-
-
-## Want to [[Start a Meet-up]]?
-
-
 ## [Other Racket users](https://drive.google.com/open?id=1i3zN11e_6te5ytduAiv1cidrIi4&usp=sharing):
 a map to some cities where some Racket users are located.
