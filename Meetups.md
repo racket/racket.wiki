@@ -31,8 +31,7 @@ When: First Saturday EVERY Month UTC: 18:00
 
 
 
-## Meetups?
-* [[Racket Meetups]] and tips on how to [[Start a Meet-up]]
+## Want to [[Start a Meet-up]]?
 
 
 ## [Other Racket users](https://drive.google.com/open?id=1i3zN11e_6te5ytduAiv1cidrIi4&usp=sharing):
