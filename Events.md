@@ -1,10 +1,11 @@
 ## Events  
 
-* [RacketFest 2021](https://racketfest.com)
+* [RacketCon](https://con.racket-lang.org)
 * [[Meetups]]
-* RacketCon 2021 (https://con.racket-lang.org I can't wait!)
 
 **Past Events:** 
+
+* [RacketFest](https://racketfest.com)
 * [(chaperone (tenth RacketCon))](https://con.racket-lang.org) 2020
 * [Racketfest](https://racketfest.com/)🔗 Berlin, 27 February 2020
 * 2020 Advent if Code Racket Leaderboard  (need link)
