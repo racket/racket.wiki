@@ -48,8 +48,3 @@ It’s important to have a policy for recruiters and job postings. Decide on you
 _"I can’t find enough people to have a meeting."_
 
 If you can’t find enough people to start a Racket group, perhaps you can broaden the scope to find others that might like to talk about Racket some of the time. Are there people interested in a functional programming group? A programming languages group? A sexp-based languages group? A programmer’s club?  Remember to accommodate a range of abilities from beginners just starting out, all the way up to advanced racketeers.
-
-## TODO:
-
-* add content here (prior art: http://clojure.org/community/start_group)
-* Link back to index of existing [[Racket Meetups]]
