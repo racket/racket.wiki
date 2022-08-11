@@ -2,9 +2,11 @@
 
 * [RacketCon](https://con.racket-lang.org)
 * [[Meetups]]
+* Summer lang party 2022
 
 **Past Events:** 
 
+* Creative Racket 2022
 * [RacketFest](https://racketfest.com)
 * [(chaperone (tenth RacketCon))](https://con.racket-lang.org) 2020
 * [Racketfest](https://racketfest.com/)🔗 Berlin, 27 February 2020
