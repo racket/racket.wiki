@@ -8,4 +8,5 @@
 </a>
 Racket is available from a variety of sources but they are not always kept up-to-date.
 
+https://repology.org/project/racket/versions
 
