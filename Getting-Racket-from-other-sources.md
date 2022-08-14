@@ -4,7 +4,7 @@
 
 
 <a href="https://repology.org/project/racket/versions">
-    <img src="https://repology.org/badge/vertical-allrepos/racket.svg?minversion=8.6" alt="Packaging status" align="right">
+    <img src="https://repology.org/badge/vertical-allrepos/racket.svg?minversion=8.6&exclude_sources=modules,site" alt="Packaging status" align="right">
 </a>
 Racket is available from a variety of sources but they are not always kept up-to-date.
 
