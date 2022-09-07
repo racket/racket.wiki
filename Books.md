@@ -1,9 +1,7 @@
 Books using racket
 
 * [How to Design Programs](https://www.htdp.org/)
-Learn to design programs systematically.
 * [Picturing Programs](http://picturingprograms.com/)
-Learn to design programs systematically, with pictures.
 * [Realm of Racket](https://www.realmofracket.com/)
 * [Animated Problem Solving](https://rd.springer.com/book/10.1007/978-3-030-85091-3)
 * [Beautiful Racket](https://beautifulracket.com/)
