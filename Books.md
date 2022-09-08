@@ -15,5 +15,5 @@ Application and Interpretation](https://cs.brown.edu/~sk/Publications/Books/Prog
 * [Racket Programming the Fun Way](https://nostarch.com/racket-programming-fun-way)
 * [Don’t Teach Coding: Until You Read This Book](https://www.wiley.com/en-us/Don%27t+Teach+Coding%3A+Until+You+Read+This+Book-p-9781119602637)
 * [Introducing blockchain with lisp](https://link.springer.com/book/10.1007/978-1-4842-6969-5)
-
+* [The Little Learner: A Straight Line to Deep Learning](https://racket.discourse.group/t/announcing-the-little-learner-a-straight-line-to-deep-learning/1288?u=spdegabrielle) (release feb 23)
 
