@@ -32,6 +32,14 @@ https://github.com/racketscript/racketscript
 
 http://play.racketscript.org
 
+## [Compiler Explorer](https://godbolt.org)
+
+Compiler Explorer is a multi-language playground aimed at advanced users and language toolchain developers who want to inspect how bits of source code along with various optimisation flags affect the assembly produced by the toolchain. It can also be useful to learn more about how language implementations work by seeing what they do with different inputs.
+
+[Racket example](https://godbolt.org/z/q7f93fMW7)
+
+https://godbolt.org
+
 ## [PasteRack](http://pasterack.org/) 
 
 PasteRack is an evaluating pastebin for Racket. e.g. http://pasterack.org/pastes/47258
@@ -81,7 +89,7 @@ https://www.wescheme.org/
 
 ## Try it online!
 
-[Racket example on Try It Online](https://tio.run/##XUzNCsIwDL73KSJekpMTnyhr4yirHYsV5tPXrA4pBpLw/Sr7WUqt58R5Am3IOVRZX1HlIC6TZFEui5JpQe4xC2wwdAgZRnKA7TylnEy/UWfwxv9qAM3WjaUx8WMM9gnwHSUFuBL9ub78Rq3X0761fgA)
+[Racket example](https://tio.run/##XUzNCsIwDL73KSJekpMTnyhr4yirHYsV5tPXrA4pBpLw/Sr7WUqt58R5Am3IOVRZX1HlIC6TZFEui5JpQe4xC2wwdAgZRnKA7TylnEy/UWfwxv9qAM3WjaUx8WMM9gnwHSUFuBL9ub78Rq3X0761fgA)
 
 https://tio.run/
 
