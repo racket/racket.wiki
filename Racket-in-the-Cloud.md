@@ -8,7 +8,7 @@ In addition to [PasteRack http://pasterack.org](http://pasterack.org) the Racket
 For more details see [the Racket Discourse thread](https://racket.discourse.group/t/running-racket-in-the-cloud/878/4).
 
 ## [R16](https://sr.ht/~williewillus/r16/)
-[R16](https://sr.ht/~williewillus/r16/) aka [`!rkt` on the Racket Discord chat server `#bots` channel](https://discord.gg/2TQbR2Sgs8).
+[R16](https://sr.ht/~williewillus/r16/) aka `!rkt` on the [Racket Discord chat server `#bots` channel](https://discord.gg/2TQbR2Sgs8).
 
 > R16 is a bot for interactive, community-driven code evaluation. It saves snippets of code, which can then be recalled and executed on user-provided input. 
 
@@ -18,7 +18,7 @@ Like PasteRack it can do images. Try `!!fishsay Welcome!` or `!!color-wheel (/ (
 
 And a web ui https://r16.eutro.dev/ (in testing)
 
-To get started: `!rkt help `[in the Racket Discord `#bots` channel](https://discord.gg/2TQbR2Sgs8).  https://discord.gg/2TQbR2Sgs8
+To get started: `!rkt help` in the [Racket Discord `#bots` channel](https://discord.gg/2TQbR2Sgs8). https://discord.gg/2TQbR2Sgs8
 
 ## [RacketScript Playground](http://racketscript.org)
 
