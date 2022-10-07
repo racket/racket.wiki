@@ -5,7 +5,7 @@ In addition to [PasteRack http://pasterack.org](http://pasterack.org) the Racket
 ## IRacket Jupyter notebook on free AWS instances
 [a draft notebook](https://github.com/pschmied/studio-lab-examples/tree/main/custom-environments/racket-lang) that installs Racket, the IRacket Jupyter kernel, and some dependencies in a mostly sandboxed Conda environment.
 
-For more details see < https://racket.discourse.group/t/running-racket-in-the-cloud/878/4?u=spdegabrielle>
+For more details see [the Racket Discourse thread](https://racket.discourse.group/t/running-racket-in-the-cloud/878/4).
 
 ## [R16](https://sr.ht/~williewillus/r16/)
 [R16](https://sr.ht/~williewillus/r16/) aka [`!rkt` on the Racket Discord chat server `#bots` channel](https://discord.gg/2TQbR2Sgs8).
@@ -19,7 +19,6 @@ Like PasteRack it can do images. Try `!!fishsay Welcome!` or `!!color-wheel (/ (
 And a web ui https://r16.eutro.dev/ (in testing)
 
 To get started: `!rkt help `[in the Racket Discord `#bots` channel](https://discord.gg/2TQbR2Sgs8).  https://discord.gg/2TQbR2Sgs8
-
 
 ## [RacketScript Playground](http://racketscript.org)
 
@@ -53,7 +52,6 @@ JDoodle is text-only. The designation of "interactive mode" means the text you t
 
 https://www.jdoodle.com/execute-racket-online/
 
-
 ## Glitch online IDE
 
 Glitch is an online IDE. While Racket isn't an officially supported language it can run Racket on the backend.
@@ -65,13 +63,10 @@ You include an installation of Racket into your setup step and then your program
 Glitch.com -> RantStack source code image so you can see what is involved in setting up your own server in Racket.
 see example <https://glitch.com/~rantstack> (includes a console)
 
-
 ## Nextjournal
 
 * Racket 8.4 cs template: https://nextjournal.com/spdegabrielle/racket-84-template?token=SWEUZkDLstVUWWgDVZzVBo
 * Racket 8.4 environment: https://nextjournal.com/spdegabrielle/racket-environment-8.4-cs?token=Abw64KkjqGYpmsUiMevhUg
-
-
 
 * Racket 7.5 template  <https://nextjournal.com/nextjournal/racket-template> to get started with Racket
 * Racket 7.5 environment https://nextjournal.com/nextjournal/racket-environment
@@ -84,12 +79,11 @@ WeScheme good for an introductory class; there are almost no visible differences
 
 https://www.wescheme.org/
 
-## [Try it online!]
+## Try it online!
 
-(https://tio.run/##XUzNCsIwDL73KSJekpMTnyhr4yirHYsV5tPXrA4pBpLw/Sr7WUqt58R5Am3IOVRZX1HlIC6TZFEui5JpQe4xC2wwdAgZRnKA7TylnEy/UWfwxv9qAM3WjaUx8WMM9gnwHSUFuBL9ub78Rq3X0761fgA "Racket – Try It Online")
+[Racket example on Try It Online](https://tio.run/##XUzNCsIwDL73KSJekpMTnyhr4yirHYsV5tPXrA4pBpLw/Sr7WUqt58R5Am3IOVRZX1HlIC6TZFEui5JpQe4xC2wwdAgZRnKA7TylnEy/UWfwxv9qAM3WjaUx8WMM9gnwHSUFuBL9ub78Rq3X0761fgA)
 
 https://tio.run/
-
 
 ## Try Racket
 
