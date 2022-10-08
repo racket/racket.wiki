@@ -44,6 +44,7 @@ To install the following scripts, you have 2 options:
 * [select-send-sexpr](https://gist.github.com/Metaxal/9f313c17269f9cbcc95f614385309fb8): Select the current s-expression or send it to the interactions window
 * [Open recent](https://gist.github.com/Metaxal/0bbd874891442aad78fbd0c08a329cd9): Open one or several recently opened files (requires `search-list-box`)
 * [fmt](https://gist.github.com/Metaxal/f45ea1a893a1bdedaadbeafd11144e3d): Reformat (and not just reindent). Requires [fmt](https://github.com/sorawee/fmt) (`raco pkg install fmt`)
+* [Rectangle selection](https://gist.github.com/Metaxal/5860b23973b99aac247ed998136a0fd4): Select text in DrRacket as a rectangle. Useful to copy/delete some columns of a table for example.
 
 * [add yours here] …
 <!--
