@@ -30,3 +30,4 @@ the following caveats:
 
 Miscellaneous:
 * There's a compiler rule that inlines *local* functions if they are used only once. This doesn't apply to module-scope functions however.
+* If you want to know how long your code takes to run, rather than how long racket takes to start  you should use [`time` (docs link)](https://docs.racket-lang.org/reference/time.html#%28form._%28%28lib._racket%2Fprivate%2Fmore-scheme..rkt%29._time%29%29)
