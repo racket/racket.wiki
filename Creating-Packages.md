@@ -53,7 +53,7 @@ Here's an example for a [`.build.yml` file](https://git.sr.ht/~sschwarzer/sudoku
 These are the `.build.yml` tasks:
 
 - `install-racket` installs Racket as the preparation for all other tasks.
-- `build` creates a stand-alone binary for the native platform, which here is Ubuntu TLS (see the beginning of the `.build.yml` file.
+- `build` creates a stand-alone binary for the native platform, which here is Ubuntu LTS (see the beginning of the `.build.yml` file).
 - `test` runs the available automated tests.
 - `run` tries to run the previously built program with different command line arguments and checks some results.
 - `build-all` uses the [raco-exe-multitarget package](https://pkgs.racket-lang.org/package/raco-exe-multitarget) (which itself relies on the [`raco-cross-lib` package](https://pkgs.racket-lang.org/package/raco-cross-lib)) to build standalone-binaries for different operating systems and saves these binaries as build artifacts.
