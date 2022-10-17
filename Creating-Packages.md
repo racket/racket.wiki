@@ -48,7 +48,7 @@ There are four info.rkt files:
 
 ## Continuous integration (CI) example for [Sourcehut](https://sourcehut.org/)
 
-Here's an example for a [`.build.yml` file](https://git.sr.ht/~sschwarzer/sudoku-solver/tree/main/item/.build.yml). It defines four targets. A good part of the action happens in a [Makefile](https://git.sr.ht/~sschwarzer/sudoku-solver/tree/main/item/Makefile).
+Here's an example for a [`.build.yml` file](https://git.sr.ht/~sschwarzer/sudoku-solver/tree/main/item/.build.yml). It defines four tasks. A good part of the action happens in a [Makefile](https://git.sr.ht/~sschwarzer/sudoku-solver/tree/main/item/Makefile).
 
 These are the `.build.yml` tasks:
 
