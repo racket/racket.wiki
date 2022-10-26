@@ -121,13 +121,6 @@ For one-time items such as blockers, it probably makes sense to check them off u
    # (the output of these tests is hard to read)
    raco test -l tests/planet/run-all
    ```
-   
-   - [ ] Redex Tests:
-   ```
-   racket -l redex/tests/run-tests
-   # the results of color-tests require interpretation (and clicking)
-   racket -l redex/tests/color-test
-   ```
 
   - [ ] Pict Tests. Uncomment the tests disabled [here](https://github.com/racket/pict/commit/eec716eabe1018226cb674f672388f1f709c6423) then
 
