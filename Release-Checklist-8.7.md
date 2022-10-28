@@ -27,14 +27,7 @@ For one-time items such as blockers, it probably makes sense to check them off u
 * [ ] {Blockers}
 
 * [ ] {Robby Findler <robby@cs.northwestern.edu>}
-  - [ ] DrRacket Tests: 
-   ```
-   # from the top-level directory of the release bundle, run
-   cd "$(dirname "$(./bin/racket -e '(display (collection-file-path "io.rkt" "tests" "drracket"))')")"
-   chmod +x ./run.sh
-   # adjust the RACKET environment variable to point to the right binary, eg:
-   env RACKET=~/Desktop/Racket\ v6.3.90.900/bin/racket ./run.sh
-   ```
+
      
   - [ ] Framework Tests:
    ```
