@@ -30,18 +30,6 @@ For one-time items such as blockers, it probably makes sense to check them off u
 
   - [ ] Games Tests: play a bunch of games (not automated)
 
-  - [ ] PLaneT Tests: 
-   ```
-   # (the output of these tests is hard to read)
-   raco test -l tests/planet/run-all
-   ```
-
-  - [ ] Pict Tests. Uncomment the tests disabled [here](https://github.com/racket/pict/commit/eec716eabe1018226cb674f672388f1f709c6423) then
-
-    ```
-    raco test -p pict pict-lib pict-doc pict-test
-    ```
-
   - [ ] Mac OS release tests
     + [ ] Test that the binary installer for 32-bit macOS works (install, start DrRacket)
 
