@@ -28,14 +28,6 @@ For one-time items such as blockers, it probably makes sense to check them off u
 
 * [ ] {Robby Findler <robby@cs.northwestern.edu>}
 
-     
-  - [ ] Framework Tests:
-   ```
-   # from the top-level directory of the release bundle, run
-   cd "$(dirname "$(./bin/racket -e '(display (collection-file-path "main.rkt" "framework" "tests"))')")"
-   raco test .
-   ```
-
   - [ ] Games Tests: play a bunch of games (not automated)
 
   - [ ] PLaneT Tests: 
