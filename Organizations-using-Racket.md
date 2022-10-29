@@ -49,8 +49,6 @@ book-publishing system in Racket <http://pollenpub.com>
 
 ## YouPatch
 
-![YouPatch](https://www.youpatch.com/static/v201610111122/youpatch/img/marilyn-cutting-design.png)
-
  * [YouPatch](https://www.youpatch.com) is a pixelating service that turns a picture into a quilt pattern
 
 ***
@@ -62,11 +60,11 @@ book-publishing system in Racket <http://pollenpub.com>
 ***
 
 ## Naughty Dog  
+
  * [Naughty Dog](https://www.youtube.com/watch?v=oSmqbnhHp1c) - Racket in games!
 
 ***  
 ## Digital Ricœur  
-![Digital Ricœur](https://digitalricoeur.org/style/photo.png)
 
  * [Digital Ricœur](https://digitalricoeur.org/) - digital archive and tools built with Racket Web Server.
 
@@ -80,9 +78,6 @@ _Analyze data from swim, bike and run activities_
 
 [Introducing ActivityLog2](https://alex-hhh.github.io/2017/09/introducing-activitylog2.html)
 
-![ActivityLog2](https://camo.githubusercontent.com/8f5bde4d438bc63a85cd79c4c0153371a5bc7f2f/68747470733a2f2f64726976652e676f6f676c652e636f6d2f75633f6578706f72743d646f776e6c6f61642669643d3042356834584f646b696d3732566d784f4f57685965564e35544773)
- 
-
  * [ActivityLog2](https://github.com/alex-hhh/ActivityLog2) - app to analyze data from swim, bike and run activities
 
 ***
@@ -93,15 +88,12 @@ _Analyze data from swim, bike and run activities_
 
 ***
 
-## Linki Tools  
-![Linki Tools Logo](https://linki.tools/images/logo.svg)
+## Linki Tools
 
 [Linki Tools](http://linki.tools) uses Racket for development of devtools utilities related to Compiler Engineering.
 
 ***
 
 ## Extramaze
-
-![Extramaze LLC](https://deals.extramaze.com/favicon-32x32.png/39c6013e24f5eebb8dff42887fc4cb136afa8c56)
 
 Extramaze LLC uses Racket to implement the [Extramaze Deals](https://deals.extramaze.com/) search engine crawler and web site, which lets you create search alerts for when specific music and audio gear goes on sale.
