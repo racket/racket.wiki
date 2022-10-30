@@ -15,13 +15,6 @@ For one-time items such as blockers, it probably makes sense to check them off u
       the text "merge" in the commit message, or tell me if there 
       are no such changes.)
 
-* [ ] {Matthias Felleisen <matthias@ccs.neu.edu>}
-  - [ ] Updates:
-    + [ ] Teachpack Updates: update HISTORY
-      (updates should show `v8.7` as the most current version; include
-      the text "merge" in the commit message, or tell me if there are no such
-      changes.)
-
 # Testing
 
 * [ ] {Blockers}
