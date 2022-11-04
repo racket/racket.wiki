@@ -2,13 +2,6 @@ For one-time items such as blockers, it probably makes sense to check them off u
 
 # History Updates
 
-* [ ] {John Clements <clements@racket-lang.org>}
-  - [ ] Updates:
-    + [ ] Stepper Updates: update HISTORY
-      (updates should show `v8.7` as the most current version; include
-      the text "merge" in the commit message, or tell me if there
-      are no such changes.)
-
 * [ ] {Sam Tobin-Hochstadt <samth@ccs.neu.edu>}
   - [ ] Typed Racket Updates: update HISTORY
       (updates should show `v8.7` as the most current version; include
@@ -102,7 +95,7 @@ For one-time items such as blockers, it probably makes sense to check them off u
    tests/stepper/manual-tests.txt ;; follow the instructions in this file
    ```
   - [ ] Release tests for (a chosen) linux release:
-    + [ ] Test that a `racket` source release compiles on linux
+    + [X] Test that a `racket` source release compiles on linux
     + [ ] Test that a `racket-minimal` source release compiles on linux
     + [ ] Test that every binary installer for linux works in normal mode (install
           then start racket) [FIXME: is this enough?]
