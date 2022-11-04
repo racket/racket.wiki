@@ -17,7 +17,7 @@ For one-time items such as blockers, it probably makes sense to check them off u
 
 # Testing
 
-* [ ] {Blockers}
+* [X] {Blockers} see github issue at [https://github.com/racket/racket/issues/4464](https://github.com/racket/racket/issues/4464)
 
 * [ ] {Sam Tobin-Hochstadt <samth@ccs.neu.edu>}
   - [ ] Match Tests:
