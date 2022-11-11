@@ -20,6 +20,10 @@ stable branch), as it does now. The release branch creation time stays
 the same. I manage the main release branch (cherry-picking commits)
 just as before.
 
+A Racket build depends on many packages, listed in a package catalog.
+Most of these packages are associated with repositories. Some are 
+associated directly with a source bundle. 
+
 Each pkg repo **may** have a (short-lived) release branch, but pkg
 release branches are created only when needed. For a given pkg, the
 code that gets included in the release is determined by the following
@@ -64,6 +68,11 @@ updates the release catalog by polling for new or
 updated pkg repo release branches. Consequently, an update to a pkg
 repo release branch is automatically incorporated into future release
 builds without additional intervention or review.
+
+Updating a named-source package is trickier, and is currently handled
+by manually updating the checksum and the source path both in the
+per-package files and in the `pkgs-all` file in the release-catalog
+repository
 
 At the end of the release process, I create a "v$VERSION" tag in all
 pkg repos pointing to the commit listed in the release catalog and then
