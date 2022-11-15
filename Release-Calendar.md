@@ -6,7 +6,7 @@ Past Racket releases are [here](http://download.racket-lang.org/all-versions.htm
 
 Future Racket releases will be on the following schedule (these are times when the release process begins):
 
-* October 2022 (8.7)
 * January 2023 (8.8)
 * April 2023 (8.9)
 * July 2023 (8.10)
+* October 2023 (8.11)
