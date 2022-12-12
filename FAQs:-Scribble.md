@@ -1,5 +1,11 @@
 This page collects frequently asked questions about [[Scribble]].
 
+## How to type a hyphen or dash? 
+
+use `--` or `---` to get an n-dash or m-dash respectively
+
+See https://docs.racket-lang.org/scribble/decode.html
+
 ## How to type `@` (at sign)
 
 Use `@"@"`. 
