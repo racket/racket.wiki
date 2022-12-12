@@ -1,11 +1,11 @@
-Rhombus **is not**:
+[Rhombus](https://github.com/racket/rhombus-prototype/blob/master/README.md) **is not**:
 - a replacement for Racket.
 - not finished.  Development and design are on-going.  Some parts of the
   prototype are more firmly decided than others.
 - not just syntax.  It is an opportunity to decide on what should and should not
   be core.
 
-Rhombus **is**:
+[Rhombus](https://github.com/racket/rhombus-prototype/blob/master/README.md) **is**:
 - just another `#lang`.  It is built on top of the existing Racket VM and
   written in Racket.  It interoperates with existing Racket code and uses the
   Racket expander.
