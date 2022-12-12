@@ -1,3 +1,4 @@
+* [[FAQs: Rhombus]]
 * [[FAQs: Scribble]]
 * [[FAQs: Web Server]]
 * [Does Racket have a compiler?](https://github.com/racket/racket/wiki/Frequently-Asked-Questions#does-racket-have-a-compiler)
