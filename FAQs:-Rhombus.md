@@ -10,6 +10,6 @@
   written in Racket.  It interoperates with existing Racket code and uses the
   Racket expander.
 - macro extendable.  Hygiene and all of the good stuff work.
-- being developed in the open.  We meet biweekly over Zoom and discussions also
-  occur in GitHub Discussions.
+- being developed in the open.  We [meet biweekly over Zoom](https://github.com/racket/rhombus-prototype/discussions/180) and discussions also
+  occur in GitHub [Discussions](https://github.com/racket/rhombus-prototype/discussions).
 
