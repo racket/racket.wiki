@@ -1,6 +1,6 @@
 # Minimal Racket Distribution
 
-Suggested description of Racket Distribution when distributed via another repository.
+Suggested description of Minimal Racket Distribution when distributed via another repository.
 
 >  Minimal Racket is a tool for the maintainers and developers of Racket to setup build environments for working on packages in the main Racket distribution. If you 
 > * Install Minimal Racket from your favorite source
