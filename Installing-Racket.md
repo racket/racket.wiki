@@ -37,20 +37,20 @@ Ubuntu 23.04: lunar/universe
 apt install racket
 ```
 
-### Void Linux
+### ~Void Linux~
 
 ```
-sudo xbps-install ???
+?????
 ```
 
-## ~Windows~
+## Windows
 
 ~Racket can be installed using … ~
 
 **~Scoop:~**
 
 ```
-scoop install ???
+???
 ```
 
 **~Chocolatey:~**
