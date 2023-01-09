@@ -7,7 +7,7 @@ If you prefer to use your package manager we will endeavour to provide installat
 
 ### Gentoo Linux
 
-Stable version on Racket can be installed by simply emerging `racket`
+Stable version of Racket can be installed by simply emerging `racket`
 (you can also specify the category (`dev-scheme`), in case 
 any other package, in a different category, is named `racket`).
 
