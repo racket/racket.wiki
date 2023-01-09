@@ -37,7 +37,7 @@ Ubuntu 23.04: lunar/universe
 apt install racket
 ```
 
-### ~Void Linux~
+### Void Linux
 
 ```
 ?????
