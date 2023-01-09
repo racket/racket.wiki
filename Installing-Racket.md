@@ -4,14 +4,6 @@ If you prefer to use your package manager we will endeavour to provide installat
 
 ****
 
-### Fedora Linux
-
-~You can install the COPR package for Racket via~
-
-```
-sudo dnf copr enable varlad/???
-sudo dnf install ???
-```
 
 ### Gentoo Linux
 
