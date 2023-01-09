@@ -17,8 +17,8 @@ The [Racket Distribution](https://download.racket-lang.org) includes the Racket 
 
 # New!:
 * Distribution description for maintainers hosting Racket distributions in package respositories:
-* * [[Racket Distribution]]
-* * [[Minimal Racket Distribution]]
+  * [[Racket Distribution]]
+  * [[Minimal Racket Distribution]]
 * [Racket PPA](https://launchpad.net/~plt/+archive/ubuntu/racket)
 
 * [Use­ful Rack­et pack­ages for web de­v­elopment](https://serverracket.com/useful-packages/)
