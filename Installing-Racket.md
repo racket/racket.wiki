@@ -25,32 +25,38 @@ Here is a quick 1st approach one-liner:
 emerge --ask --autounmask --autounmask-write =dev-scheme/racket-8.7
 ```
 
+### OpenSUSE
+openSUSE Tumbleweed: src-oss
+```
+zypper install racket
+```
+
+### Ubuntu
+Ubuntu 23.04: lunar/universe
+```
+apt install racket
+```
+
 ### Void Linux
 
 ```
 sudo xbps-install ???
 ```
 
-## Windows
+## ~Windows~
 
-Racket can be installed using … 
+~Racket can be installed using … ~
 
-**Scoop:**
+**~Scoop:~**
 
 ```
 scoop install ???
 ```
 
-**Chocolatey:**
+**~Chocolatey:~**
 
 ```
 choco install ???
-```
-
-**MSYS2:**
-
-```
-??  install ???
 ```
 
 ## macOS 
