@@ -15,4 +15,4 @@ Suggested description of Minimal Racket Distribution when distributed via anothe
 >  raco pkg install --batch --auto <main distribution package>
 >  ```
 > Changes can be made to the cloned package, tested and submitted as a PR. (see [example steps for Plot package](https://racket.discourse.group/t/description-of-racket-distribution-for-download-and-package-repo-pages/1608/18?u=spdegabrielle))
-> if you are not a maintainer of a package in the Racket distribution you should install/use the full Racket distribution.
+> **If you are not a maintainer of a package in the Racket distribution you should install/use the full Racket distribution.**
