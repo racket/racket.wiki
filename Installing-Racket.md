@@ -59,18 +59,19 @@ apt install racket
 choco install ???
 ```
 
-## macOS 
+## MacOS 
 
 Racket can be installed using …
 
-**HOMEBREW**
+**Homebrew**
 
+The full Racket distribution is available as a cask:
 ```
-??? install ???
+brew install --cask racket
 ```
 
-**something else**
-
+To install a version built from source: 
 ```
-??? install ???
+brew install minimal-racket
 ```
+but as its name suggests this is a minimal build without, eg, DrRacket.
