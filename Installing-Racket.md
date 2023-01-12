@@ -61,9 +61,16 @@ choco install ???
 
 ## MacOS 
 
-Racket can be installed using …
+**Recommended**
+
+The recommended way of installing Racket is to use an installer
+from https://download.racket-lang.org/ . This installer is always 
+up-to-date and well-tested.
 
 **Homebrew**
+
+Racket can also be installed using Homebrew. 
+If you do choose Homebrew, we recommend using the full distribution.
 
 The full Racket distribution is available as a cask:
 ```
@@ -74,4 +81,5 @@ To install a version built from source:
 ```
 brew install minimal-racket
 ```
-but as its name suggests this is a minimal build without, eg, DrRacket.
+but as its name suggests this is a minimal build without documentation and DrRacket.
+The minimal distribution is mainly for servers.
