@@ -1,4 +1,4 @@
-Inf you are new to Racket check the [Getting started guide](https://docs.racket-lang.org/getting-started/index.html) first!
+If you are new to Racket, check the [Getting started guide](https://docs.racket-lang.org/getting-started/index.html) first!
 
 ## Learning to Program/Learning Racket
 
