@@ -46,7 +46,8 @@ eselect repository enable racket-overlay
 don't forget to sync it the overlay and follow the README.
 
 ### OpenSUSE
-openSUSE Tumbleweed: src-oss
+The Racket package is listed in `openSUSE-Tumbleweed-Oss`, one of the official repositories. So you just need to run:
+
 ```
 zypper install racket
 ```
