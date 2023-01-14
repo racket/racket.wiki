@@ -23,7 +23,12 @@ Here is a quick 1st approach one-liner:
 
 ```bash
 emerge --ask --autounmask --autounmask-write =dev-scheme/racket-8.7
-```
+```  
+to be also considered is the [racket overlay](https://gitlab.com/gentoo-racket/gentoo-racket-overlay), which can be enabled via eselect-repository:
+```bash
+eselect repository enable racket-overlay
+``` 
+don't forget to sync it the overlay and follow the README.
 
 ### OpenSUSE
 openSUSE Tumbleweed: src-oss
