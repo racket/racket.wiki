@@ -1,6 +1,10 @@
+## Other FAQ’s
 * [[FAQs: Rhombus]]
 * [[FAQs: Scribble]]
 * [[FAQs: Web Server]]
+
+# Racket Frequently Asked Questions
+
 * [Does Racket have a compiler?](https://github.com/racket/racket/wiki/Frequently-Asked-Questions#does-racket-have-a-compiler)
 * [What is 'BC' in Racket(BC)?](#what-is-bc-in-racketbc)
 * [How fast is Racket?](#how-fast-is-racket)
