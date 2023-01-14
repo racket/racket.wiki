@@ -16,6 +16,7 @@ The [Racket Distribution](https://download.racket-lang.org) includes the Racket 
 ***
 
 # New!:
+* [[Installing Racket]]
 * Distribution description for maintainers hosting Racket distributions in package respositories:
   * [[Racket Distribution]]
   * [[Minimal Racket Distribution]]
