@@ -5,6 +5,15 @@ If you prefer to use your package manager we will endeavour to provide installat
 ****
 
 
+### Archlinux
+
+Full installation:
+`pacman -Syu Racket`
+
+Minimal installation (without drracket and docs) :
+`pacman -Syu racket-minimal`
+
+
 ### Gentoo Linux
 
 Stable version of Racket can be installed by simply emerging `racket`
