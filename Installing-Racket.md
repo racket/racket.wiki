@@ -36,8 +36,9 @@ openSUSE Tumbleweed: src-oss
 zypper install racket
 ```
 
-### Ubuntu
+### Ubuntu & Debian
 Ubuntu 23.04: lunar/universe
+Debian 11: bullseye
 ```
 apt install racket
 ```
@@ -88,3 +89,37 @@ brew install minimal-racket
 ```
 but as its name suggests this is a minimal build without documentation and DrRacket.
 The minimal distribution is mainly for servers.
+
+## Nix
+For NixOS users - it's recommended to add `pkgs.racket` to your `environment.systemPackages` list in `/etc/nixos/configuration.nix`.
+```nix
+environment.systemPackages = [
+  pkgs.racket
+];
+```
+Don't forget to run `nixos-rebuild switch` for changes to take effect.
+
+For users of other distros who wish to install via Nix:
+```
+nix-env -iA nixpkgs.racket
+```
+
+If you wish to only experiment with a temporary installation, run:
+```
+nix-shell -p racket
+```
+
+## Snap
+```
+snap install racket
+```
+
+## Flatpak
+```
+flatpak install flathub org.racket_lang.Racket
+flatpak run org.racket_lang.Racket
+```
+## Arch Linux & Manjaro
+```
+pacman -S racket
+```
