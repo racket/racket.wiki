@@ -67,15 +67,15 @@ apt install racket
 
 ## Windows
 
-~Racket can be installed using … ~
+Racket can be installed using … 
 
-**~Scoop:~**
+### ~Scoop:~
 
 ```
 ???
 ```
 
-**~Chocolatey:~**
+### Chocolatey:
 
 To install Racket, run the following command from the command line or from PowerShell:
 ```
