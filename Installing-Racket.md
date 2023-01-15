@@ -77,9 +77,16 @@ apt install racket
 
 **~Chocolatey:~**
 
+To install Racket, run the following command from the command line or from PowerShell:
 ```
-choco install ???
+choco install racket
 ```
+
+To upgrade Racket, run the following command from the command line or from PowerShell:
+```
+choco upgrade racket
+```
+From https://community.chocolatey.org/packages/racket
 
 ## MacOS 
 
