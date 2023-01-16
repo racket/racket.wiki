@@ -37,7 +37,6 @@ _Please contribute your own!_
 
 ## [[Artifacts: Web]]
 
-* [[multi-threaded port scanner demo]]  
 * [[Fetch the contents of a URL]]  
 * [[Redirecting an HTTP-scheme URL to an HTTPS-scheme URL using two servlets]]  
 * [[Creating an Interface Definition Language (IDL) between an HTTP-request and Racket code, Part I|Creating an Interface Definition Language]]   
