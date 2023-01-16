@@ -11,7 +11,9 @@ Idea courtesy of Neil Van Dyke. Control flow suggested by Neil Van Dyke, Robby F
                                       "1024"))))
 ```
 
-#### More OpenSSL: generating an HMAC-SHA1 digest 
+***
+
+## More OpenSSL: generating an HMAC-SHA1 digest 
 ```racket
 ;;returns the string "(stdin)= 5df23ffdf57d5d925f150c885d64bee2eaf55a43\n"
 
@@ -24,4 +26,8 @@ Idea courtesy of Neil Van Dyke. Control flow suggested by Neil Van Dyke, Robby F
                                       #"mysecretkey"))))
 ```
 
+***
+
+
+##
 
