@@ -36,9 +36,11 @@ Make your computer talk
 (system "say 'hello mac world'")
 ```
 
-## [Control Spotify](https://gist.github.com/samdphillips/24baf6a5889369cfc13f6feaa9316afc) (MacOS Open Scripting Architecture Scripting Bridge)
+## MacOS Open Scripting Architecture Scripting Bridge
 
-## [Archive emails from outlook](https://gist.github.com/samdphillips/e154f0f00de0a77c5c60ae1d6034d776) (MacOS Open Scripting Architecture Scripting Bridge)
+### [Control Spotify](https://gist.github.com/samdphillips/24baf6a5889369cfc13f6feaa9316afc)
+
+### [Archive emails from outlook](https://gist.github.com/samdphillips/e154f0f00de0a77c5c60ae1d6034d776)
 
 ## Generating a GUID using the Win32 API
 
