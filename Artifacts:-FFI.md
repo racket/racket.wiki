@@ -4,6 +4,12 @@ This page captures useful code snippets that are too small to be a package.
 
 ## [Sending Output with Raspberry PI GPIO](https://gist.github.com/samdphillips/4dd15ef89e5e4fff54cffd5be8af9d80)
 
+## [[voice]]
+
+## [Control Spotify](https://gist.github.com/samdphillips/24baf6a5889369cfc13f6feaa9316afc) (MacOS Open Scripting Architecture Scripting Bridge)
+
+## [Archive emails from outlook](https://gist.github.com/samdphillips/e154f0f00de0a77c5c60ae1d6034d776) (MacOS Open Scripting Architecture Scripting Bridge)
+
 ## Generating a GUID using the Win32 API
 
 Demonstrates use of the Foreign Function Interface (FFI) to create a Globally Unique ID
