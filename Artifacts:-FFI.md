@@ -4,7 +4,37 @@ This page captures useful code snippets that are too small to be a package.
 
 ## [Sending Output with Raspberry PI GPIO](https://gist.github.com/samdphillips/4dd15ef89e5e4fff54cffd5be8af9d80)
 
-## [[voice]]
+## Speech generation
+
+Make your computer talk
+
+### Windows 
+
+```scheme
+#lang racket/base
+
+(require ffi/com)
+
+(define voice
+  (com-create-instance "SAPI.SPVoice"))
+
+(com-invoke voice "Speak" "hello world")
+```
+
+### Linux
+
+```scheme
+#lang racket/base
+(require racket/system)
+(system "espeak 'Hello world!'")
+```
+
+### MacOS
+
+```scheme
+#lang racket 
+(system "say 'hello mac world'")
+```
 
 ## [Control Spotify](https://gist.github.com/samdphillips/24baf6a5889369cfc13f6feaa9316afc) (MacOS Open Scripting Architecture Scripting Bridge)
 
