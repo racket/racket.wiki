@@ -263,7 +263,7 @@ Usage and the missing helper functions will be discussed in Part II.
 
 ***
 
-## How to generate a Message Authentication Code (MAC) and authenticate a signed message.
+## Generate a Message Authentication Code (MAC) and authenticate a signed message.
 
 This would be useful for creating the "Unforgeable Authenticator Cookie", discussed in section 4.1 of the MIT 
 Cookie Eater's recommendations (see: "Do's And Don'ts of Client Authentication on the Web", Fu et al)
