@@ -1,3 +1,4 @@
+This page captures useful code snippets that are too small to be a package.
 
 ## [FFI Examples](https://github.com/dyoo/ffi-tutorial/tree/master/ffi/tutorial/examples)
 
