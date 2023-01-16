@@ -28,27 +28,17 @@ _Please contribute your own!_
 * [Archive emails from outlook](https://gist.github.com/samdphillips/e154f0f00de0a77c5c60ae1d6034d776) (MacOS Open Scripting Architecture Scripting Bridge)
    
 
-## OpenSSL   
+## [[Artifacts: OpenSSL]]
 * [[Directly calling the OpenSSL executable from Racket|Directly calling OpenSSL]]  
 * [[OpenSSL on Amazon Linux]]  
 
 ## Hosting
 * [[Racket on Glitch]]
+* [[Racket on Digital Ocean]]
+* [Racket on Heroku](https://github.com/lexi-lambda/heroku-buildpack-racket)
 
 ## [[Artifacts: Web]]
 
-* [[Fetch the contents of a URL]]  
-* [[Redirecting an HTTP-scheme URL to an HTTPS-scheme URL using two servlets]]  
-* [[Creating an Interface Definition Language (IDL) between an HTTP-request and Racket code, Part I|Creating an Interface Definition Language]]   
-* [[Specifying a HMAC-SHA1 stuffer for the stateless web-server]]  
-* [[generate a n-byte key for use in MAC authentication]]  
-* [[How to generate a Message Authentication Code (MAC) and authenticate a signed message|generate a MAC and authenticate a signed message]]  
-* [[Parsing libpcap files]]  
-
 ## [[Artifacts: FFI]]
-* [[Generating a GUID using the Win32 API|Artifacts: FFI#Generating a GUID using the Win32 API]]  
-* [[Sending a file to the Windows Print Spool using the Win32 API|Artifacts: FFI#Sending a file to the Windows Print Spool using the Win32 API]]   
-* [FFI Examples](https://github.com/dyoo/ffi-tutorial/tree/master/ffi/tutorial/examples)
-* [Sending Output with Raspberry PI GPIO](https://gist.github.com/samdphillips/4dd15ef89e5e4fff54cffd5be8af9d80)
 
 ## [[Artifacts: Files]]
