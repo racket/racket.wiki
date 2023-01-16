@@ -22,18 +22,7 @@ _Please contribute your own!_
 * [[qresults list table with a right click menu]]
 * [[Object Methods]]
 
-## FFI
-* [[voice]] 
-* [Control Spotify](https://gist.github.com/samdphillips/24baf6a5889369cfc13f6feaa9316afc) (MacOS Open Scripting Architecture Scripting Bridge)
-* [Archive emails from outlook](https://gist.github.com/samdphillips/e154f0f00de0a77c5c60ae1d6034d776) (MacOS Open Scripting Architecture Scripting Bridge)
-   
-
 ## [[Artifacts: OpenSSL]]
-
-## Hosting
-* [[Racket on Glitch]]
-* [[Racket on Digital Ocean]]
-* [Racket on Heroku](https://github.com/lexi-lambda/heroku-buildpack-racket)
 
 ## [[Artifacts: Web]]
 
