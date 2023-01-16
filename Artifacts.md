@@ -4,6 +4,17 @@ There is also an GitHub organisation for larger examples https://github.com/rack
 
 _Please contribute your own!_
 
+
+## [[Artifacts: OpenSSL]]
+
+## [[Artifacts: Web]]
+
+## [[Artifacts: FFI]]
+
+## [[Artifacts: Files]]
+
+## [[Artifacts: Slideshow]]
+
 ## Uncategorized
 
 
@@ -28,11 +39,3 @@ _Please contribute your own!_
 * [Utah-teapot](https://github.com/racket-artifacts/Utah-teapot)
 * [[Solar system simulation]]  
 
-
-## [[Artifacts: OpenSSL]]
-
-## [[Artifacts: Web]]
-
-## [[Artifacts: FFI]]
-
-## [[Artifacts: Files]]
