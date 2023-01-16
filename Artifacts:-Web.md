@@ -1,5 +1,17 @@
 This page captures useful code snippets that are too small to be a package.
 
+There is also an GitHub organisation for larger examples https://github.com/racket-artifacts
+
+Please contribute your own!
+
+## Hosting Racket on ...
+
+* [[Racket on Glitch]]
+* [[Racket on Digital Ocean]]
+* [Racket on Heroku](https://github.com/lexi-lambda/heroku-buildpack-racket)
+
+***
+
 ## Multi-threaded port scanner demo
 
 
