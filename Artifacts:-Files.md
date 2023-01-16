@@ -1,6 +1,19 @@
 This page captures useful code snippets that are too small to be a package.
 
-## Add one here
+There is also an GitHub organisation for larger examples https://github.com/racket-artifacts
+
+Please contribute your own!
+
+
+
+## Create a large file
+
+Quickly create a large file (e.g. for testing, or to reserve disk space for later use)
+
+```
+(file-position (open-output-file (make-temporary-file)) (* 1024 1024)) ;; 1MB zero-filled file
+```
+
 
 ## Merge text files line by line
 
