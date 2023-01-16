@@ -47,7 +47,7 @@ _Please contribute your own!_
 * [[Parsing libpcap files]]  
 
 ## [[Artifacts: FFI]]
-* [[Artifacts: FFI#Generating a GUID using the Win32 API|Generating a GUID using the Win32 API]]  
+* [[Generating a GUID using the Win32 API|Artifacts: FFI#Generating a GUID using the Win32 API]]  
 * [[Generating a GUID using the Win32 API]]  
 * [[Sending a file to the Windows Print Spool using the Win32 API]]  
 * [FFI Examples](https://github.com/dyoo/ffi-tutorial/tree/master/ffi/tutorial/examples)
