@@ -1,7 +1,9 @@
-* [FFI Examples](https://github.com/dyoo/ffi-tutorial/tree/master/ffi/tutorial/examples)
-* [Sending Output with Raspberry PI GPIO](https://gist.github.com/samdphillips/4dd15ef89e5e4fff54cffd5be8af9d80)
 
-### Generating a GUID using the Win32 API
+## [FFI Examples](https://github.com/dyoo/ffi-tutorial/tree/master/ffi/tutorial/examples)
+
+## [Sending Output with Raspberry PI GPIO](https://gist.github.com/samdphillips/4dd15ef89e5e4fff54cffd5be8af9d80)
+
+## Generating a GUID using the Win32 API
 
 Demonstrates use of the Foreign Function Interface (FFI) to create a Globally Unique ID
 
@@ -49,7 +51,7 @@ and set a UNIQUE constraint to make sure same order isn't entered twice.
 
 ***
 
-### Sending a file to the Windows Print Spool using the Win32 API
+## Sending a file to the Windows Print Spool using the Win32 API
 
 
 Uses the on-error-resume-next macro from above in the postlude. Also uses an anaphoric lambda (aλ) macro which I haven't posted yet. Can just substitute a letrec form if the a-lambda is confusing.
