@@ -1,6 +1,8 @@
+## Voice
+
 Make your computer talk
 
-## Windows 
+### Windows 
 
 ```scheme
 #lang racket/base
@@ -13,7 +15,7 @@ Make your computer talk
 (com-invoke voice "Speak" "hello world")
 ```
 
-## Linux
+### Linux
 
 ```scheme
 #lang racket/base
@@ -21,7 +23,7 @@ Make your computer talk
 (system "espeak 'Hello world!'")
 ```
 
-## MacOS
+### MacOS
 
 ```scheme
 #lang racket 
