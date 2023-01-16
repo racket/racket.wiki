@@ -6,9 +6,9 @@ Please contribute your own!
 
 ## Hosting Racket on ...
 
-* [[Racket on Glitch]]
-* [[Racket on Digital Ocean]]
-* [Racket on Heroku](https://github.com/lexi-lambda/heroku-buildpack-racket)
+### [[Racket on Glitch]]
+### [[Racket on Digital Ocean]]
+### [Racket on Heroku](https://github.com/lexi-lambda/heroku-buildpack-racket)
 
 ***
 
