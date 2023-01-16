@@ -1,3 +1,7 @@
+This page captures useful code snippets that are too small to be a package.
+
+## Add one here
+
 ## Merge text files line by line
 
 ```
