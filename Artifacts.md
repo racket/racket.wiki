@@ -29,8 +29,6 @@ _Please contribute your own!_
    
 
 ## [[Artifacts: OpenSSL]]
-* [[Directly calling the OpenSSL executable from Racket|Directly calling OpenSSL]]  
-* [[OpenSSL on Amazon Linux]]  
 
 ## Hosting
 * [[Racket on Glitch]]
