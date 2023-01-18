@@ -10,12 +10,6 @@ None yet, waiting for pkg-build to finish (2023-01-18)
   - [ ] Updates:
     + [ ] Racket Updates: update HISTORY (updates should show `v8.8` as the most current version)
 
-* [ ] {John Clements <clements@racket-lang.org>}
-  - [ ] Updates:
-    + [ ] Stepper Updates: update HISTORY
-      (updates should show `v8.8` as the most current version; include
-      the text "merge" in the commit message, or tell me if there
-      are no such changes.)
 
 * [ ] {Sam Tobin-Hochstadt <samth@ccs.neu.edu>}
   - [ ] Typed Racket Updates: update HISTORY
@@ -23,16 +17,9 @@ None yet, waiting for pkg-build to finish (2023-01-18)
       the text "merge" in the commit message, or tell me if there 
       are no such changes.)
 
-* [ ] {Matthias Felleisen <matthias@ccs.neu.edu>}
-  - [ ] Updates:
-    + [ ] Teachpack Updates: update HISTORY
-      (updates should show `v8.8` as the most current version; include
-      the text "merge" in the commit message, or tell me if there are no such
-      changes.)
 
 # Testing
 
-* [ ] {Blockers}
 
 * [ ] {Matthew Flatt <mflatt@cs.utah.edu>}
   - [ ] Racket Tests
