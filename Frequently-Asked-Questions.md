@@ -17,6 +17,7 @@
 * [What is the difference between pict, draw, metapict and 2htdp image?](https://github.com/racket/racket/wiki/Frequently-Asked-Questions#what-is-the-difference-between-pict-metapict-draw-and-2htdpimage)
 * [Why do Racketeers say "The toplevel is hopeless?"](#the-toplevel-is-hopeless)
 * [Units discussion](https://groups.google.com/g/racket-users/c/4MF2gdq4qWs/m/kEnXqoHoBQAJ)
+* [How do I display images outside of DrRacket?](#how-do-i-display-images-outside-of-drracket)
 
 * [Timezone Lookup (an adventure in program optimization)](https://github.com/racket/racket/wiki/Frequently-Asked-Questions#timezone-lookup-an-adventure-in-program-optimization)
 
@@ -111,6 +112,23 @@ of program behaviour in the repl vs inside a module.
 A series of posts and discussions on the topic can be found here:
 
 https://gist.github.com/samth/3083053
+
+
+## How do I display images outside of DrRacket?
+
+If you use DrRacket images are displayed inline, but many other editors and terminal emulators lack this capability. 
+
+In general you can use the `show-pict` function to open a window and display the image. 
+
+```
+#lang racket
+(require pict)
+...
+(show-pict your-pict)
+```
+See [show-pict](https://docs.racket-lang.org/pict/Rendering.html#%28def._%28%28lib._pict%2Fmain..rkt%29._show-pict%29%29
+
+Note: If you are using a different image library convert your image with [`pict-convert`](https://docs.racket-lang.org/pict/Conversion_to_Picts.html).
 
 ***
 
