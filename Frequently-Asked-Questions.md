@@ -126,7 +126,7 @@ In general you can use the `show-pict` function to open a window and display the
 ...
 (show-pict your-pict)
 ```
-See [show-pict](https://docs.racket-lang.org/pict/Rendering.html#%28def._%28%28lib._pict%2Fmain..rkt%29._show-pict%29%29
+See [show-pict](https://docs.racket-lang.org/pict/Rendering.html#%28def._%28%28lib._pict%2Fmain..rkt%29._show-pict%29%29)
 
 Note: If you are using a different image library convert your image with [`pict-convert`](https://docs.racket-lang.org/pict/Conversion_to_Picts.html).
 
