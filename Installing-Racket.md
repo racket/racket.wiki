@@ -99,6 +99,7 @@ up-to-date and well-tested.
 **Homebrew**
 
 Racket can also be installed using Homebrew. 
+
 If you do choose Homebrew, we recommend using the full distribution.
 
 The full Racket distribution is available as a cask:
@@ -146,3 +147,12 @@ flatpak run org.racket_lang.Racket
 ```
 pacman -S racket
 ```
+
+### OpenBSD
+
+`pkg_add racket-minimal`
+
+### NetBSD
+
+`pkgin racket` (but it's very out of date; 6.12)
+
