@@ -1,4 +1,4 @@
-We provide installers for the latest Racket Distribution(8.7) at <https://download.racket-lang.org>
+``We provide installers for the latest Racket Distribution(8.7) at <https://download.racket-lang.org>
 
 If you prefer to use your package manager, we will endeavour to provide installation instructions below
 
@@ -116,8 +116,7 @@ The minimal distribution is mainly for servers.
 
 ## Nix
 For NixOS users - it's recommended to add `pkgs.racket` to your `environment.systemPackages` list in `/etc/nixos/configuration.nix`.
-```nix
-environment.systemPackages = [
+```nix environment.systemPackages = [
   pkgs.racket
 ];
 ```
@@ -148,11 +147,13 @@ flatpak run org.racket_lang.Racket
 pacman -S racket
 ```
 
-### OpenBSD
+## OpenBSD
 
 `pkg_add racket-minimal`
 
-### NetBSD
+## NetBSD
 
-`pkgin racket` (but it's very out of date; 6.12)
+Not recommended. 
+
+~`pkgin racket` (very out of date; 6.12)~
 
