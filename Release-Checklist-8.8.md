@@ -11,12 +11,6 @@ None yet, waiting for pkg-build to finish (2023-01-18)
     + [ ] Racket Updates: update HISTORY (updates should show `v8.8` as the most current version)
 
 
-* [ ] {Sam Tobin-Hochstadt <samth@ccs.neu.edu>}
-  - [ ] Typed Racket Updates: update HISTORY
-      (updates should show `v8.8` as the most current version; include
-      the text "merge" in the commit message, or tell me if there 
-      are no such changes.)
-
 
 # Testing
 
