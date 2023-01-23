@@ -89,31 +89,11 @@ None yet, waiting for pkg-build to finish (2023-01-18)
    ```
 
 * [ ] {Robby Findler <robby@cs.northwestern.edu>}
-  - [ ] DrRacket Tests: 
-   ```
-   # from the top-level directory of the release bundle, run
-   cd "$(dirname "$(./bin/racket -e '(display (collection-file-path "io.rkt" "tests" "drracket"))')")"
-   chmod +x ./run.sh
-   # adjust the RACKET environment variable to point to the right binary, eg:
-   env RACKET=~/Desktop/Racket\ v6.3.90.900/bin/racket ./run.sh
-   ```
-     
-  - [ ] Framework Tests:
-   ```
-   # from the top-level directory of the release bundle, run
-   cd "$(dirname "$(./bin/racket -e '(display (collection-file-path "main.rkt" "framework" "tests"))')")"
-   raco test .
-   ```
 
-
-  - [ ] Games Tests: play a bunch of games (not automated)
-``
   - [ ] Release tests for the Windows release:
     + [ ] Test that the `racket-minimal` source release compiles fine; follow the instructions in `src/README`.
     + [ ] Test that the binary installers for both work.
 
-  - [ ] Mac OS release tests
-    + [ ] Test that the binary installer for 32-bit macOS works (install, start DrRacket)
 
 * [ ] {Sam Tobin-Hochstadt <samth@ccs.neu.edu>}
   - [ ] Match Tests:
