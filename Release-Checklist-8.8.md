@@ -82,12 +82,6 @@ None yet, waiting for pkg-build to finish (2023-01-18)
    racket -l distro-build/tests/unix-installer <version>
    ```
 
-* [ ] {Robby Findler <robby@cs.northwestern.edu>}
-
-  - [ ] Release tests for the Windows release:
-    + [ ] Test that the `racket-minimal` source release compiles fine; follow the instructions in `src/README`.
-    + [ ] Test that the binary installers for both work.
-
 
 * [ ] {Sam Tobin-Hochstadt <samth@ccs.neu.edu>}
   - [ ] Match Tests:
