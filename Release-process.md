@@ -8,17 +8,17 @@ This is a description of the current (post-split) release process. The [Release 
 
  - Anyone can retrieve old release sources (e.g., "recreate release 5.2").
 
+ - The released package is reasonably well-tested.
+ 
 The first two are important. We could live without the third, but it
-would be nice to have, and if we don't support it now it becomes
-harder later on.
+would be nice to have. 
 
 
 # Process Overview
 
 The main repo has a short-lived release branch (and a long-lived
 stable branch), as it does now. The release branch creation time stays
-the same. I manage the main release branch (cherry-picking commits)
-just as before.
+the same. I manage the main release branch (cherry-picking commits).
 
 A Racket build depends on many packages, listed in a package catalog.
 Most of these packages are associated with repositories. Some are 
@@ -57,13 +57,26 @@ direct update is necessary.
 Release management should watch all commits (especially late-stage
 commits) to pkg repo release branches.
 
+Once testing has begun, altering the content of the release by picking
+commits and/or creating a release branch could potentially introduce
+bugs or build failures. Accordingly, standard practice is for pkg repo
+managers to consult with release management. If two members of release
+managment in addition to the pkg repo manager believe that the code
+fixes an important problem and is unlikely to introduce bugs or build
+failures, the pkg manager should pick the commit(s) to the release. In
+some cases, it may be appropriate to re-run some or all of the tests
+associated with the release, at the discretion of release management.
+
+Naturally, release management can change these customs at its
+discretion.
+
 I create a release catalog like the standard catalog, trimmed to
 main-distribution, but pointing to either the branch-day master commit
 or the release branch for each pkg repo. I commit the release catalog
 to [the racket/release-catalog
 repo](https://github.com/racket/release-catalog).
 
-Building a pre-release build (done automatically every night)
+Building a pre-release build (done automatically three times per day)
 updates the release catalog by polling for new or
 updated pkg repo release branches. Consequently, an update to a pkg
 repo release branch is automatically incorporated into future release
@@ -72,11 +85,11 @@ builds without additional intervention or review.
 Updating a named-source package is trickier, and is currently handled
 by manually updating the checksum and the source path both in the
 per-package files and in the `pkgs-all` file in the release-catalog
-repository
+repository.
 
 At the end of the release process, I create a "v$VERSION" tag in all
 pkg repos pointing to the commit listed in the release catalog and then
-delete all pkg repo release branches.
+delete all pkg repo release branches. This is done by a script.
 
 
 # Instructions for developers
@@ -95,8 +108,9 @@ changes, which makes the request easier to review.
 
 The current list of pkg repo managers is at [[Release repo managers]].
 
-
 # Instructions for pkg repo managers
+
+Picking releases to your package 
 
 ## Determining a pkg repo's current release state
 
