@@ -67,9 +67,6 @@ failures, the pkg manager should pick the commit(s) to the release. In
 some cases, it may be appropriate to re-run some or all of the tests
 associated with the release, at the discretion of release management.
 
-Naturally, release management can change these customs at its
-discretion.
-
 I create a release catalog like the standard catalog, trimmed to
 main-distribution, but pointing to either the branch-day master commit
 or the release branch for each pkg repo. I commit the release catalog
