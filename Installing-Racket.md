@@ -62,7 +62,7 @@ apt install racket
 ### Void Linux
 
 ```
-?????
+xbps-install racket
 ```
 
 ## Windows
