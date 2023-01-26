@@ -1,4 +1,4 @@
-``We provide installers for the latest Racket Distribution(8.7) at <https://download.racket-lang.org>
+We provide installers for the latest Racket Distribution(8.7) at <https://download.racket-lang.org>
 
 If you prefer to use your package manager, we will endeavour to provide installation instructions below
 
@@ -93,7 +93,7 @@ From https://community.chocolatey.org/packages/racket
 **Recommended**
 
 The recommended way of installing Racket is to use an installer
-from https://download.racket-lang.org/ . This installer is always 
+from https://download.racket-lang.org/. This installer is always 
 up-to-date and well-tested.
 
 **Homebrew**
