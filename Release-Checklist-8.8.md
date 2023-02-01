@@ -93,8 +93,6 @@ None yet, waiting for pkg-build to finish (2023-01-18)
    tests/stepper/manual-tests.txt ;; follow the instructions in this file
    ```
   - [ ] Release tests for (a chosen) linux release:
-    + [ ] Test that a `racket` source release compiles on linux
-    + [ ] Test that a `racket-minimal` source release compiles on linux
     + [ ] Test that every binary installer for linux works in normal mode (install
           then start racket) [FIXME: is this enough?]
     + [ ] Test that a binary installer for linux works in unix-style mode
@@ -183,14 +181,3 @@ None yet, waiting for pkg-build to finish (2023-01-18)
     raco test -l tests/stepper/automatic-tests.rkt
     ```
 
-* [X] {Mike Sperber <sperber@deinprogramm.de>}
-  - [X] DMdA Tests
-    [Test properties](https://gist.github.com/mikesperber/51851dc0540307721c24),
-    [World teachpack](https://gist.github.com/mikesperber/84273cd5d097edf1cf0f)
-  - [X] Stepper Tests
-    [Check format of lists, records](https://gist.github.com/mikesperber/47b614c59930c2fbc7f1)
-  - [X] Signature Tests
-    [Test signatures](https://gist.github.com/mikesperber/1ba48601a944ecb38309)
-
-* [ ] {Doug Williams <m.douglas.williams@gmail.com>}
-  - [ ] Additional Plot Tests
