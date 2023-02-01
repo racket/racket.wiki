@@ -11,11 +11,7 @@ None yet, waiting for pkg-build to finish (2023-01-18)
 
 
 * [ ] {Sam Tobin-Hochstadt <samth@ccs.neu.edu>}
-  - [ ] Match Tests:
-  ```
-  raco pkg install --skip-installed --auto racket-test
-  raco test -l tests/match/main
-  ```
+  
   
   - [ ] Typed Racket Tests:
   ```
@@ -23,21 +19,7 @@ None yet, waiting for pkg-build to finish (2023-01-18)
   racket -l typed-racket-test -- --all
   ```
 
-  - [ ] Unit Contract Tests
-    ```
-    raco test -l tests/units/test-unit-contracts
-    ```
 
-  - [ ] Contract Region Tests
-    ```
-    racket -l tests/racket/contract/define-contract
-    racket -l tests/racket/contract/with-contract
-    ```
-
-  - [ ] Class Contract Tests
-    ```
-    racket -l tests/racket/contract/class
-    ```
 
   - [ ] EoPL Tests
     ```
