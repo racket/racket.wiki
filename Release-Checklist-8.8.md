@@ -21,11 +21,6 @@ None yet, waiting for pkg-build to finish (2023-01-18)
 
 
 
-  - [ ] EoPL Tests
-    ```
-    raco test -c eopl/tests
-    ```
-
 * [ ] {Ryan Culpepper <ryanc@racket-lang.org>}
   - [ ] syntax-parse Tests
     ```
