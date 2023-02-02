@@ -10,14 +10,6 @@ None yet, waiting for pkg-build to finish (2023-01-18)
 # Testing
 
 
-* [ ] {Sam Tobin-Hochstadt <samth@ccs.neu.edu>}
-  
-  
-  - [ ] Typed Racket Tests:
-  ```
-  raco pkg install --skip-installed --auto typed-racket-test
-  racket -l typed-racket-test -- --all
-  ```
 
 
 
