@@ -52,20 +52,6 @@ https://github.com/racket/racket/issues/4566
     racket -l tests/srfi/run-tests
     ```
 
-* [ ] {John Clements <clements@racket-lang.org>}
-    + [ ] Test that every binary installer other than the 32-bit one for MacOS works (install, start DrRacket)
-  - [ ] FrTime Tests (in frtime/demos) *set language level to frtime before running*
-    + [ ] Test that expressions with time-varying values (e.g., `seconds`,
-        `(build-list (modulo seconds 10) identity)`) render and update as
-        expected in the FrTime language level. Check that they continue
-        updating even after a garbage collection.
-    + [ ] Test that a sampling of graphical demos (e.g., `analog-clock.rkt`,
-        `tetris.rkt`) work as expected, responding to relevant key and mouse
-        events and interactions with control widgets.
-  - [ ] Inspect icons
-    ```
-    raco docs icons # then look at them (look for icons, ensure no red error text on the page)
-    ```
 
 * [ ] {Jay McCarthy <jay.mccarthy@gmail.com>}
   - [ ] Web Server Tests
