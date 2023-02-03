@@ -2,10 +2,7 @@ For one-time items such as blockers, it probably makes sense to check them off u
 
 # Blockers
 
-None yet, waiting for pkg-build to finish (2023-01-18)
-
-# History Updates
-
+https://github.com/racket/racket/issues/4566
 
 # Testing
 
