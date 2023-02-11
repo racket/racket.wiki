@@ -2,6 +2,6 @@ For one-time items such as blockers, it probably makes sense to check them off u
 
 # Blockers
 
- [x] https://github.com/racket/racket/issues/4566
+ - [x] https://github.com/racket/racket/issues/4566
 
 # Testing
