@@ -1,12 +1,13 @@
+
+moved to https://github.com/Racket-Cookbooks/Slideshow-cookbook#slideshow-cookbook
+
 Some `#lang slideshow` resources / examples
 
-## [mflatt/talks](https://github.com/mflatt/talks/)
+* https://github.com/mflatt/talks/
+* https://github.com/samth/polyconf-2015
+* [Robby Findler's ICFP 2014 Keynote](https://github.com/rfindler/icfp-2014-contracts-talk/)
 
-## https://github.com/samth/polyconf-2015
-
-## [Robby Findler's ICFP 2014 Keynote](https://github.com/rfindler/icfp-2014-contracts-talk/)
-
-## [Progressive pict slideshow template](https://github.com/racket-templates/ppict-slideshow-template)
+* [Progressive pict slideshow template](https://github.com/racket-templates/ppict-slideshow-template)
 
 ## https://github.com/shriram/scribble-embedding
 
