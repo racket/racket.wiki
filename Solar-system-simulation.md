@@ -1,3 +1,20 @@
+You can run this in Racketscript by changing the preamble to 
+```
+
+#lang racketscript/base
+
+(require racketscript/htdp/universe
+         racketscript/htdp/image
+         racketscript/interop
+         racketscript/browser)
+```
+Use http://www.racketscript.org/#example/blank
+
+
+
+
+
+
 
 ```racket
 #lang racket/base
