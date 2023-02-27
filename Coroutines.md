@@ -2,7 +2,7 @@
 
 ```scheme
 #lang racket
-;; coroutines
+;; coroutines implementation from https://hillside.net/plop/plop2001/accepted_submissions/PLoP2001/dferguson0/PLoP2001_dferguson0_1.pdf
 (define (coroutine-maker proc)
   (let ([saved-continuation '()])
     (let ([update-continuation! (λ (v)
