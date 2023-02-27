@@ -1,21 +1,20 @@
-!rkt eval 
-```
+!rkt eval
+
+```scheme
 #lang racket
 ;; coroutines
 (define (coroutine-maker proc)
   (let ([saved-continuation '()])
-    (let ([update-continuation!
-           (λ (v)
-             (write-line "updating")
-             (set! saved-continuation v))])
-      (let ([resumer    (resume-maker update-continuation!)]
-            [first-time #t])
+    (let ([update-continuation! (λ (v)
+                                  (displayln "updating")
+                                  (set! saved-continuation v))])
+      (let ([resumer (resume-maker update-continuation!)] [first-time #t])
         (λ (value)
           (cond
-            [first-time (set! first-time #f)
-                        (proc resumer value)]
-            [else       (saved-continuation value)]))))))
-
+            [first-time
+             (set! first-time #f)
+             (proc resumer value)]
+            [else (saved-continuation value)]))))))
 
 (define (resume-maker update-proc!)
   (λ (next-coroutine value)
@@ -24,28 +23,24 @@
                       (next-coroutine value))])
       (call-with-current-continuation receiver))))
 
-(define write-line displayln)
-
 (define ping
-  (let ((ping-procedure
-         (lambda (resume value)
-           (write-line "Pinging 1")
-           (resume pong value)
-           (write-line "Pinging 2")
-           (resume pong value)
-           (write-line "Pinging 3")
-           (resume pong value))))
+  (let ([ping-procedure (lambda (resume value)
+                          (displayln "Pinging 1")
+                          (resume pong value)
+                          (displayln "Pinging 2")
+                          (resume pong value)
+                          (displayln "Pinging 3")
+                          (resume pong value))])
     (coroutine-maker ping-procedure)))
 
 (define pong
-  (let ((pong-procedure
-         (lambda (resume value)
-           (write-line "Ponging 1")
-           (resume ping value)
-           (write-line "Ponging 2")
-           (resume ping value)
-           (write-line "Ponging 3")
-           (resume ping value))))
+  (let ([pong-procedure (lambda (resume value)
+                          (displayln "Ponging 1")
+                          (resume ping value)
+                          (displayln "Ponging 2")
+                          (resume ping value)
+                          (displayln "Ponging 3")
+                          (resume ping value))])
     (coroutine-maker pong-procedure)))
 
 (ping 1)
