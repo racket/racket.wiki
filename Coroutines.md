@@ -1,11 +1,11 @@
 !rkt eval
 ```scheme
-#lang racket
+#lang racket/base
 ;; coroutines implementation from https://hillside.net/plop/plop2001/accepted_submissions/PLoP2001/dferguson0/PLoP2001_dferguson0_1.pdf
+; 
 (define (coroutine-maker proc)
   (define saved-continuation '())
   (define (update-continuation! v)
-    (displayln "updating")
     (set! saved-continuation v))
   (define resumer (resume-maker update-continuation!))
   (define first-time #t)
@@ -25,25 +25,29 @@
 
 ;; tests
 
-(define ping
-  (coroutine-maker
-   (lambda (resume value)
-     (displayln "Pinging 1")
-     (resume pong value)
-     (displayln "Pinging 2")
-     (resume pong value)
-     (displayln "Pinging 3")
-     (resume pong value))))
 
-(define pong
-  (coroutine-maker
-   (lambda (resume value)
-     (displayln "Ponging 1")
-     (resume ping value)
-     (displayln "Ponging 2")
-     (resume ping value)
-     (displayln "Ponging 3")
-     (resume ping value))))
+(define (ping-procedure resume value)
+  (displayln "Pinging 1")
+  (resume pong value)
+  (displayln "Pinging 2")
+  (resume pong value)
+  (displayln "Pinging 3")
+  (resume pong value))
+
+(define ping (coroutine-maker ping-procedure))
+
+
+(define (pong-procedure resume value)
+  (displayln "Pinging 1")
+  (resume ping value)
+  (displayln "Pinging 2")
+  (resume ping value)
+  (displayln "Pinging 3")
+  (resume ping value))
+
+(define pong (coroutine-maker pong-procedure))
+
 
 (ping 1)
+
 ```
