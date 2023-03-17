@@ -4,19 +4,17 @@ There is also an GitHub organisation for larger examples https://github.com/rack
 
 _Please contribute your own!_
 
+* [[Artifacts: OpenSSL]]
 
-## [[Artifacts: OpenSSL]]
+* [[Artifacts: Web]]
 
-## [[Artifacts: Web]]
+* [[Artifacts: FFI]]
 
-## [[Artifacts: FFI]]
+* [[Artifacts: Files]]
 
-## [[Artifacts: Files]]
-
-## [[Artifacts: Slideshow]]
+* [[Artifacts: Slideshow]]
 
 ## Uncategorized
-
 
 * [[Profiling]]
 * [[More convenient printing of multiple values]]  
