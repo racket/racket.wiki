@@ -17,6 +17,7 @@ _The remarks on language design begins at the 40 minute mark. (If you haven't se
 * [HOPL III: Proceedings of the third ACM SIGPLAN conference on History of programming languages](https://dl.acm.org/doi/proceedings/10.1145/1238844)
 * [HOPL IV: History of Programming Languages](https://www.pldi21.org/track_hopl.html)
 * [HOPL IV: History of HOPL](https://hopl4.sigplan.org/track/hopl-4-papers#History-of-HOPL)
+  * Video: https://www.pldi21.org/track_hopl.html
 
 ## Other histories
 * [History of Lisp](http://jmc.stanford.edu/articles/lisp.html) <https://doi.org/10.1145/800025.1198360>
