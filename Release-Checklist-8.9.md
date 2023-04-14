@@ -2,8 +2,6 @@ For one-time items such as blockers, it probably makes sense to check them off u
 
 # History Updates
 
-* [ ] {Robby Findler <robby@cs.northwestern.edu>}
-
 * [ ] {John Clements <clements@racket-lang.org>}
   - [ ] Updates:
     + [ ] Stepper Updates: update HISTORY
