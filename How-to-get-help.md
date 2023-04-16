@@ -36,6 +36,3 @@ Other great places to ask for help are;
 
 * Channel `#beginners` on [Racket Slack](http://racket-slack.herokuapp.com/) (invite link)
 
-* [#racket IRC on libera.chat](https://kiwiirc.com/nextclient/irc.libera.chat/#racket)   
-
-* r/racket on Reddit - but isn’t as active as other Racket fora
