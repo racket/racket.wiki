@@ -154,10 +154,6 @@ For one-time items such as blockers, it probably makes sense to check them off u
           then start racket) [FIXME: is this enough?]
     + [ ] Test that a binary installer for linux works in unix-style mode
           (install then start racket) [FIXME: is this enough?]
-  - [ ] Inspect icons
-    ```
-    raco docs icons # then look at them (look for icons, ensure no red error text on the page)
-    ```
 
 * [ ] {Jay McCarthy <jay.mccarthy@gmail.com>}
   - [ ] Web Server Tests
