@@ -32,7 +32,6 @@ For one-time items such as blockers, it probably makes sense to check them off u
 
    - [ ] Redex Tests:
    ```
-   racket -l redex/tests/run-tests
    # the results of color-tests require interpretation (and clicking)
    racket -l redex/tests/color-test
    ```
