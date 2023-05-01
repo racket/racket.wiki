@@ -58,14 +58,6 @@ For one-time items such as blockers, it probably makes sense to check them off u
   - [ ] Mac OS release tests
     + [ ] Test that the binary installer for 32-bit macOS works (install, start DrRacket)
 
-* [ ] {Sam Tobin-Hochstadt <samth@ccs.neu.edu>}
-  
-  
-  - [ ] Typed Racket Tests:
-  ```
-  raco pkg install --skip-installed --auto typed-racket-test
-  racket -l typed-racket-test -- --all
-  ```
 
 * [ ] {Ryan Culpepper <ryanc@racket-lang.org>}
   - [ ] syntax-parse Tests
