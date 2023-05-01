@@ -30,14 +30,6 @@ For one-time items such as blockers, it probably makes sense to check them off u
 
 * [ ] {Robby Findler <robby@cs.northwestern.edu>}
 
-  - [ ] Games Tests: play a bunch of games (not automated)
-
-  - [ ] PLaneT Tests: 
-   ```
-   # (the output of these tests is hard to read)
-   raco test -l tests/planet/run-all
-   ```
-   
    - [ ] Redex Tests:
    ```
    racket -l redex/tests/run-tests
