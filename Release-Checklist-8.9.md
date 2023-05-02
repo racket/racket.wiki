@@ -30,12 +30,6 @@ For one-time items such as blockers, it probably makes sense to check them off u
 
 * [ ] {Robby Findler <robby@cs.northwestern.edu>}
 
-   - [ ] Redex Tests:
-   ```
-   # the results of color-tests require interpretation (and clicking)
-   racket -l redex/tests/color-test
-   ```
-
   - [ ] Release tests for the Windows release:
     + [ ] Test that the binary installers for both work.
 
