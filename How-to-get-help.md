@@ -7,11 +7,11 @@
 
 Here's a checklist to make things easier when asking for help, in order:
 1. What is the task?
-2. How far have you come?  (Provide the smallest working example of your problem if you can)
+2. How far have you come?  (Provide a small example of your problem if you can)
 3. What exactly are you struggling with?
 4. What approaches have you tried to solve it?
 
-### Tip
+### Tip 1 - use an editor with Racket support
 
 Use an editor with Racket or at least scheme support; Racket Mode (emacs), DrRacket, VIM and VSCode(with Magic Racket).
 
@@ -22,6 +22,23 @@ For more information see:
 * [Racket Guide: Other editors](https://docs.racket-lang.org/guide/other-editors.html)
 
 * [IDE’s and text editors](https://github.com/racket/racket/wiki/IDE%27s-and-text-editors)
+
+## Tip 2 - Please format your code so it is easy to read
+
+Enclosing your code in backticks when posting of Racket Discourse, Discord, Reddit and other places makes it easier to read.
+
+e.g.
+
+````
+```
+#lang racket
+(define (myfun x)
+  (+ x 2))
+```
+````
+
+
+https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting/creating-and-highlighting-code-blocks#fenced-code-blocks
 
 ## Where to ask for help
 
