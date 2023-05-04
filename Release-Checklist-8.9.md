@@ -4,14 +4,6 @@ For one-time items such as blockers, it probably makes sense to check them off u
 
  - [x] https://github.com/racket/racket/issues/4631
 
-# History Updates
-
-
-* [ ] {Sam Tobin-Hochstadt <samth@ccs.neu.edu>}
-  - [ ] Typed Racket Updates: update HISTORY
-      (updates should show `v8.9` as the most current version; include
-      the text "merge" in the commit message, or tell me if there 
-      are no such changes.)
 
 # Testing
 
