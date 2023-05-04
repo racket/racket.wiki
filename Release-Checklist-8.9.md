@@ -58,8 +58,6 @@ For one-time items such as blockers, it probably makes sense to check them off u
 
 * [ ] {John Clements <clements@racket-lang.org>}
   - [ ] Release tests for (a chosen) linux release:
-    + [ ] Test that every binary installer for linux works in normal mode (install
-          then start racket) [FIXME: is this enough?]
     + [ ] Test that a binary installer for linux works in unix-style mode
           (install then start racket) [FIXME: is this enough?]
 
