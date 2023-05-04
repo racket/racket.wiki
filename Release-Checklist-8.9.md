@@ -7,7 +7,6 @@ For one-time items such as blockers, it probably makes sense to check them off u
 
 # Testing
 
-* [ ] {Blockers}
 
 * [ ] {Robby Findler <robby@cs.northwestern.edu>}
 
