@@ -7,13 +7,6 @@ For one-time items such as blockers, it probably makes sense to check them off u
 
 # Testing
 
-
-* [ ] {Robby Findler <robby@cs.northwestern.edu>}
-
-  - [ ] Release tests for the Windows release:
-    + [ ] Test that the binary installers for both work.
-
-
 * [ ] {Ryan Culpepper <ryanc@racket-lang.org>}
   - [ ] syntax-parse Tests
     ```
