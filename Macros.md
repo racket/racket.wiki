@@ -10,8 +10,10 @@ Follow with [Introduction to `syntax/parse`](https://docs.racket-lang.org/syntax
 
 This is supported by a collection of examples [Syntax Parse examples](https://docs.racket-lang.org/syntax-parse-example/index.html).
 
-[Mythical Macros](https://soegaard.github.io/mythical-macros/)
+# Tutorials
 
+* [Mythical Macros](https://soegaard.github.io/mythical-macros/)
+* [Macros and Languages in Racket](https://rmculpepper.github.io/malr/index.html)
 
 
 
