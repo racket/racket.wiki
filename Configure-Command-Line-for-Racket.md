@@ -1,10 +1,10 @@
-**Configure Command Line for Racket by setting your PATH environment variable** so you can use `racket`, [`raco`](https://docs.racket-lang.org/raco/index.html) and other Racket command line functions.
+**Configure Command Line for Racket by setting your `PATH` environment variable** so you can use `racket`, [`raco`](https://docs.racket-lang.org/raco/index.html) and other Racket command line functions.
+
+You can set `PATH` a number of ways depending on your platform.
 
 **On macOS:**
 
-You can set the path a number of ways:
-
-* Open DrRacket, click on **Help** then **Configure Command Line for Racket…**: This will configure your `$path` environment variable properly.
+* Open **DrRacket**, click on **Help** then **Configure Command Line for Racket…**: This will configure your `$path` environment variable properly.
 
 * Configure `/etc/paths.d/racket` from the command line:
 
