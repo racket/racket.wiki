@@ -3,6 +3,7 @@ Start with
 
 * [Modern Macros video](https://racket.discourse.group/t/padl23-modern-macros/1805) 
 * [Racket Guide:Macros](https://docs.racket-lang.org/guide/macros.html) or [Fear of Macros](https://greghendershott.com/fear-of-macros/) 
+* [Beautiful Racket:Macros](https://beautifulracket.com/explainer/macros.html)
 
 > Racket includes additional support for macro development: A [macro debugger](https://docs.racket-lang.org/macro-debugger/index.html) to make it easier for experienced programmers to debug their macros and for novices to study their behavior, and of macros. And the [syntax/parse library](https://docs.racket-lang.org/syntax/index.html) for writing macros and specifying syntax that automatically validates macro uses and reports syntax errors.
 
