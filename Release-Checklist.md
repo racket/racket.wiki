@@ -125,7 +125,7 @@ For one-time items such as blockers, it probably makes sense to check them off u
 
   - [ ] Contracts Tests:
    ```
-   racket -l tests/racket/contract/all
+   env PLT_RUN_UNRELIABLE_TESTS=timing racket -l tests/racket/contract/all
    racket -l tests/racket/contract-stress-argmin
    racket -l tests/racket/contract-stress-take-right
    ```
