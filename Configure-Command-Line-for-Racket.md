@@ -27,7 +27,7 @@ Note: If you have installed Racket via [homebrew](https://brew.sh/), you shouldn
 
 **On Linux:**
 
-* Ubuntu/Debian: If you chose a Unix-style distribution, or youhave installed Racket via `apt` or the Software Center, you shouldn't have anything to do.
+* Ubuntu/Debian: If you chose a Unix-style distribution, or you have installed Racket via `apt` or the Software Center, you shouldn't have anything to do.
 
 * Otherwise, on Ubuntu, follow [these instructions](https://askubuntu.com/questions/3744/how-do-i-modify-my-path-so-that-the-changes-are-available-in-every-terminal-sess/3757#3757).
 
