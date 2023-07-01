@@ -23,7 +23,3 @@ Welcome to Racket v8.2.0.7 [cs].
 ;   in module: top-level
 ; [,bt for context]
 ```
-------
-
-dstorrs says:
-Why is this surprising?  The fact that you defined ```g``` later on is irrelevant; when ```f``` was defined there was no ```g``` in existence.  What else would you expect other than a 'not found' error?
