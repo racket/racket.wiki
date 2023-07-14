@@ -2,7 +2,7 @@ For one-time items such as blockers, it probably makes sense to check them off u
 
 # Regressions
 
-* [ ] https://plt.cs.northwestern.edu/release-pkg-build/server/built/test-fail/racquel.txt
+* [ ] https://github.com/racket/racket/issues/4698
 
 # History Updates
 
