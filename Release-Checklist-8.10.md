@@ -3,6 +3,7 @@ For one-time items such as blockers, it probably makes sense to check them off u
 # Regressions / Blockers
 
 * [ ] https://github.com/racket/racket/issues/4698
+* [ ] unsigned windows uninstaller, per Robby's email?
 
 # History Updates
 
