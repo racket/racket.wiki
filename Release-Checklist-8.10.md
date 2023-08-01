@@ -136,10 +136,6 @@ For one-time items such as blockers, it probably makes sense to check them off u
           bundle, then it doesn't include the right versions of packages that
           have to be platform-specific, such as the one that supplies
           "libintl.9.dylib".)
-  - [ ] Inspect icons
-    ```
-    raco docs icons # then look at them (look for icons, ensure no red error text on the page)
-    ```
 
 * [ ] {Jay McCarthy <jay.mccarthy@gmail.com>}
   - [ ] Web Server Tests
