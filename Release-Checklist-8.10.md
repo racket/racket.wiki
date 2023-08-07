@@ -99,8 +99,6 @@ For one-time items such as blockers, it probably makes sense to check them off u
     racket -l tests/srfi/run-tests
     ```
 
-* [ ] {John Clements <clements@racket-lang.org>}
-
 * [ ] {Jay McCarthy <jay.mccarthy@gmail.com>}
   - [ ] Web Server Tests
     ```
