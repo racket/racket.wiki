@@ -50,26 +50,6 @@ For one-time items such as blockers, it probably makes sense to check them off u
     ```
 
 * [ ] {Ryan Culpepper <ryanc@racket-lang.org>}
-  - [ ] syntax-parse Tests
-    ```
-    raco test -c tests/stxparse
-    ```
-
-  - [ ] Data Tests
-    ```
-    raco test -c tests/data
-    ```
-
-  - [ ] Macro Debugger Tests
-    ```
-    racket -l tests/macro-debugger/all-tests -- --gui
-    ```
-
-  - [ ] RackUnit GUI Tests
-    ```
-    # not automated; use the Macro Stepper tests to exercise the RackUnit GUI
-    ```
-
   - [ ] DB Tests
     ```
     # basic tests using sqlite3
@@ -79,16 +59,3 @@ For one-time items such as blockers, it probably makes sense to check them off u
     racket -l tests/db/all-tests -- -t pg                   # run tests
     ./share/pkgs/db-test/tests/db/bin/docker-util.sh stop   # stop server
     ```
-
-  - [ ] Rackunit Tests
-    ```
-    # note: some tests are intended to fail
-    racket -l tests/rackunit/run-tests
-    ```
-
-  - [ ] SRFI Tests
-    ```
-    racket -l tests/srfi/run-tests
-    ```
-
-
