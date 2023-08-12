@@ -12,14 +12,3 @@ For one-time items such as blockers, it probably makes sense to check them off u
 
   - [ ] Mac OS release tests
     + [ ] Test that the binary installer for 32-bit macOS works (install, start DrRacket)
-
-* [ ] {Ryan Culpepper <ryanc@racket-lang.org>}
-  - [ ] DB Tests
-    ```
-    # basic tests using sqlite3
-    raco test -c tests/db
-    # server-dependent tests: pg, my, etc
-    ./share/pkgs/db-test/tests/db/bin/docker-util.sh pg     # start server
-    racket -l tests/db/all-tests -- -t pg                   # run tests
-    ./share/pkgs/db-test/tests/db/bin/docker-util.sh stop   # stop server
-    ```
