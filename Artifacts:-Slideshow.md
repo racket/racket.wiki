@@ -1,6 +1,9 @@
 
 moved to https://github.com/Racket-Cookbooks/Slideshow-cookbook#slideshow-cookbook
 
+
+Simple slideshows:  https://github.com/apg/slideshow-simple
+
 Some `#lang slideshow` resources / examples
 
 * https://github.com/mflatt/talks/
