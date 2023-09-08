@@ -12,6 +12,7 @@
 - Turnstile help Racket programmers create typed languages- https://docs.racket-lang.org/turnstile/ 
 - Sham: A DSL for Fast DSLs - https://arxiv.org/abs/2005.09028 / https://github.com/rjnw/sham
 - [Writing Languages in Qi](https://docs.racket-lang.org/qi/Qi_Macros.html#%28part._.Writing_.Languages_in_.Qi%29)
+- https://github.com/michaelballantyne/syntax-spec (beta)
 
 ## Videos
 * [All Programming Language Suck? Just Build Your Own! – Language-Oriented Programming with Racket](https://media.ccc.de/v/rc3-257534-all_programming_language_suck_just_build_your_own_language_oriented_programming_with_racket#t=845)
