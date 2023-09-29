@@ -68,3 +68,10 @@ The ACM Special Interest Group on Programming Languages (SIGPLAN) explores progr
 
 **Smalltalk**, an influential language design: <https://archive.org/details/byte-magazine-1981-08>
 
+
+***
+
+http://www.cs.nott.ac.uk/~pszgmh/123.pdf
+
+
+
