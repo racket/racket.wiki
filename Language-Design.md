@@ -73,5 +73,15 @@ The ACM Special Interest Group on Programming Languages (SIGPLAN) explores progr
 
 http://www.cs.nott.ac.uk/~pszgmh/123.pdf
 
+Crash Course on Notation in Programming Language Theory 
+
+http://siek.blogspot.com/2012/07/crash-course-on-notation-in-programming.html
+
+
+A practitioner’s guide to reading programming languages papers 
+by Adrian Colyer
+https://blog.acolyer.org/2018/01/26/a-practitioners-guide-to-reading-programming-languages-papers/
+
+
 
 
