@@ -22,15 +22,10 @@ The [Racket Distribution](https://download.racket-lang.org) includes the Racket 
 * Distribution description for maintainers hosting Racket distributions in package respositories:
   * [[Racket Distribution]]
   * [[Minimal Racket Distribution]]
-* [Racket PPA](https://launchpad.net/~plt/+archive/ubuntu/racket)
-
 * [Use­ful Rack­et pack­ages for web de­v­elopment](https://serverracket.com/useful-packages/)
 * [RacketScript Playground](http://play.racketscript.org/)
 * [[Quickscript Scripts for DrRacket]]
 * Racket guide translated to Chinese: https://github.com/OnRoadZy/RackGuideInChinese  
-
-
-**Racket News:** **<https://racket-news.com>** for the latest updates!
 
 **Past Events:** [racket-2019-gamejam](https://itch.io/jam/racket-2019-gamejam) | [standard-fish summer picture competition 2019](https://github.com/standard-fish/summer-competititon-2019/blob/master/RESULTS.md) | [2019 Advent if Code Racket Leaderboard](https://adventofcode.com/2019/leaderboard/private/view/22197) | [QuickScript competition 2020](https://github.com/Quickscript-Competiton/July2020entries)
 
