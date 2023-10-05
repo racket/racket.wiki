@@ -9,7 +9,7 @@
 * _[The Racket Manifesto](http://felleisen.org/matthias/manifesto/) outlines the origin, purpose and future direction of Racket from its creators._
 * _[A Programmable Programming Language](https://cacm.acm.org/magazines/2018/3/225475-a-programmable-programming-language/fulltext)_ 
 
-The [Racket Distribution](https://download.racket-lang.org) includes the Racket language(s), command line tools, and [[DrRacket]] IDE (but Racket is supported by a variety of [[IDE's and text editors]] )
+The [Racket Distribution](https://download.racket-lang.org) includes the Racket language(s), command line tools, and [[DrRacket]] IDE (but Racket is supported by a variety of [[IDEs and text editors]] )
 
 **DrRacket** can be used **out-of-the-box** to create, debug and **compile** applications. (menu: `Racket`-> `Create Executable...`). See [[Compiling standalone executables]] for more details. 
 
