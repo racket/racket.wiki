@@ -25,7 +25,7 @@ For more information see:
 
 ## Tip 2 - Please format your code so it is easy to read
 
-Enclosing your code in backticks when posting of Racket Discourse, Discord, Reddit and other places makes it easier to read.
+Enclosing your code in backticks when posting on Racket Discourse or Discord makes it easier to read.
 
 e.g.
 
@@ -51,5 +51,5 @@ Other great places to ask for help are;
 
 * Channel `#help` on [Racket Discord](https://discordapp.com/invite/6Zq8sH5) 
 
-* Channel `#beginners` on [Racket Slack](http://racket-slack.herokuapp.com/) (invite link)
+* Channel `#beginners` on [Racket Slack Invite](https://join.slack.com/t/racket/shared_invite/zt-1ionnhfs3-bhgf~jJctQVwTb_QnU_yzQ) (server: https://racket.slack.com/)
 
