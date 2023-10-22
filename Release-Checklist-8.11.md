@@ -105,19 +105,6 @@ For one-time items such as blockers, it probably makes sense to check them off u
      
   - [ ] Games Tests: play a bunch of games (not automated)
 
-  - [ ] PLaneT Tests: 
-   ```
-   # (the output of these tests is hard to read)
-   raco test -l tests/planet/run-all
-   ```
-   
-   - [ ] Redex Tests:
-   ```
-   racket -l redex/tests/run-tests
-   # the results of color-tests require interpretation (and clicking)
-   racket -l redex/tests/color-test
-   ```
-
   - [ ] Pict Tests. Uncomment the tests disabled [here](https://github.com/racket/pict/commit/eec716eabe1018226cb674f672388f1f709c6423) then
 
     ```
@@ -126,7 +113,6 @@ For one-time items such as blockers, it probably makes sense to check them off u
 
   - [ ] Release tests for the Windows release:
     + [ ] Test that the `racket-minimal` source release compiles fine; follow the instructions in `src/README`.
-    + [ ] Test that the binary installers for both work.
 
   - [ ] Mac OS release tests
     + [ ] Test that the binary installer for 32-bit macOS works (install, start DrRacket)
