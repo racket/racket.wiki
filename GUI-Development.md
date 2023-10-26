@@ -1,9 +1,6 @@
 # Cross platform GUI development
 
 
-New http://zone.dog/braindump/racket_and_opengl/
-
-
 ## Libraries
 * [The Racket Graphical Interface Toolkit](https://docs.racket-lang.org/gui/index.html) - Racket GUI library (core distribution)
 * [gui-easy: Declarative GUIs](https://docs.racket-lang.org/gui-easy/index.html)
@@ -23,6 +20,8 @@ _(code too small to be a package)_
 ## Blogs/Tutorials/etc.
 
 * [`racket/gui` saves the day](https://defn.io/2019/06/17/racket-gui-saves/)
+* [Racket, OpenGL, and You](http://zone.dog/braindump/racket_and_opengl/)
+
 
 ## Examples
 * [racket/gui examples](https://github.com/mfelleisen/7GUI)
