@@ -25,6 +25,6 @@ _(code too small to be a package)_
 * [`racket/gui` saves the day](https://defn.io/2019/06/17/racket-gui-saves/)
 
 ## Examples
-* https://github.com/mfelleisen/7GUI
-* 
+* racket/gui: https://github.com/mfelleisen/7GUI
+* gui-easy: https://github.com/Bogdanp/racket-gui-easy/tree/master/examples
 * [learn-to-type](https://pkgs.racket-lang.org/package/learn-to-type) - A very simple GUI program to learn to type by copying a text.
