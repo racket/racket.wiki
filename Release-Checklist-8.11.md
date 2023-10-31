@@ -2,7 +2,12 @@ For one-time items such as blockers, it probably makes sense to check them off u
 
 # Possible Blockers
 
-* [ ] https://github.com/racket/racket/issues/4791
+* [ ] https://github.com/racket/racket/issues/4791 (release regressions)
+
+* [ ] https://github.com/racket/racket/issues/4811
+
+I'd love it if someone could take a look at the (just-submitted-by-me) #4811 . I'm very much hoping that we don't consider this a release blocker, but I think someone else should take a look at it just in case. Actually probably @rfindler , if you have time. I'll also send email.
+
 
 # History Updates
 
