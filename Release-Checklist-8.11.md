@@ -51,26 +51,6 @@ I'd love it if someone could take a look at the (just-submitted-by-me) #4811 . I
    (require racket/sandbox)
    (define e (make-evaluator 'lang/htdp-beginner))
    ```
-  - [ ] Run COM tests
-   ```
-   racket -l tests/racket/com
-   ```
-  - [ ] Embed-in-c test
-   ```
-   racket -l tests/racket/embed-in-c
-   ```
-  - [ ] Try compiling with `-funsigned-char`
-   ```
-   configure CPPFLAGS=-funsigned-char ; make
-   ```
-  - [ ] Try compiling with `TEST_ALTERNATE_TARGET_REGISTER`
-   ```
-   configure CPPFLAGS=-DTEST_ALTERNATE_TARGET_REGISTER=1 ; make
-   ```
-  - [ ] Run the unix installer tests (in "distro-build-test" package)
-   ```
-   racket -l distro-build/tests/unix-installer <version>
-   ```
 
 * [ ] {Sam Tobin-Hochstadt <samth@ccs.neu.edu>}
   - [ ] Match Tests:
