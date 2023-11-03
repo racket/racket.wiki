@@ -11,10 +11,6 @@ I'd love it if someone could take a look at the (just-submitted-by-me) #4811 . I
 
 # History Updates
 
-* [ ] {Matthew Flatt <mflatt@cs.utah.edu>}
-  - [ ] Updates:
-    + [ ] Racket Updates: update HISTORY (updates should show `v8.11` as the most current version)
-
 * [ ] {John Clements <clements@racket-lang.org>}
   - [ ] Updates:
     + [ ] Stepper Updates: update HISTORY
@@ -38,36 +34,12 @@ I'd love it if someone could take a look at the (just-submitted-by-me) #4811 . I
    ```
    racket -l tests/racket/test
    ```
-  - [ ] Languages Tests
-   ```
-   racket -l tests/htdp-lang/test-htdp
-   ```
   - [ ] GRacket Tests (Also check that `gracket -z` and `gracket-text`
         still work in Windows and Mac OS X)
    ```
    racket -l tests/gracket/test
    gracket -z
    gracket-text
-   ```
-  - [ ] `mzc --exe` tests
-   ```
-   racket -l tests/compiler/embed/test
-   ```
-  - [ ] .plt-packing Tests
-   ```
-   racket -l tests/racket/test-pack
-   ```
-  - [ ] Games Tests
-   ```
-   plt-games
-   ```
-  - [ ] R6RS Tests
-   ```
-   racket -l tests/r6rs/run.sps   # 1 failure expected; 3 failures expected for BC
-   ```
-  - [ ] PCPS test suite (in "pcps-test" repo)
-   ```
-   racket <file in pcps-test repo>
    ```
   - [ ] Create an executable from a BSL program
    ```
