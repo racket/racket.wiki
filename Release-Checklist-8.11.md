@@ -12,13 +12,6 @@ EDIT 2023-11-04: checking the box, I agree that this should not block the releas
 
 # History Updates
 
-* [ ] {John Clements <clements@racket-lang.org>}
-  - [ ] Updates:
-    + [ ] Stepper Updates: update HISTORY
-      (updates should show `v8.11` as the most current version; include
-      the text "merge" in the commit message, or tell me if there
-      are no such changes.)
-
 * [ ] {Sam Tobin-Hochstadt <samth@ccs.neu.edu>}
   - [ ] Typed Racket Updates: update HISTORY
       (updates should show `v8.11` as the most current version; include
