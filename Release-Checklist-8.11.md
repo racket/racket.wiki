@@ -123,37 +123,6 @@ EDIT 2023-11-04: checking the box, I agree that this should not block the releas
     ```
 
 * [ ] {John Clements <clements@racket-lang.org>}
-  - [ ] Stepper Tests
-   ```
-   tests/stepper/run-manual-tests.rkt ;; run in DrRacket, ensure that expected failures occur.
-   tests/stepper/manual-tests.txt ;; follow the instructions in this file
-   ```
-  - [ ] Release tests for the Mac OS release:
-    + [ ] On MacOS: Build from sources using the minimal distribution. First thing is
-      to delete existing libraries you have for the test version, they will otherwise collide.
-      ```
-      rm -r ~/Library/Racket/8.11/
-      cd src
-      mkdir build
-      cd build
-      ../configure
-      make
-      make install
-      cd ../..
-      ```
-
-      then
-
-      ```
-      ./bin/raco pkg install --auto -i racket-lib
-      ./bin/raco pkg install --auto -i main-distribution
-      ```
-      
-      (Why not just test the full source release? 
-          "The problem is that when packages are already included in a source
-          bundle, then it doesn't include the right versions of packages that
-          have to be platform-specific, such as the one that supplies
-          "libintl.9.dylib".)
     + [ ] Test that every binary installer other than the 32-bit one for MacOS works (install, start DrRacket)
   - [ ] FrTime Tests (in frtime/demos) *set language level to frtime before running*
     + [ ] Test that expressions with time-varying values (e.g., `seconds`,
