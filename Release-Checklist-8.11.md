@@ -123,7 +123,6 @@ EDIT 2023-11-04: checking the box, I agree that this should not block the releas
     ```
 
 * [ ] {John Clements <clements@racket-lang.org>}
-    + [ ] Test that every binary installer other than the 32-bit one for MacOS works (install, start DrRacket)
   - [ ] FrTime Tests (in frtime/demos) *set language level to frtime before running*
     + [ ] Test that expressions with time-varying values (e.g., `seconds`,
         `(build-list (modulo seconds 10) identity)`) render and update as
