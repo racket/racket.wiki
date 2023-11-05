@@ -136,13 +136,7 @@ EDIT 2023-11-04: checking the box, I agree that this should not block the releas
    tests/stepper/manual-tests.txt ;; follow the instructions in this file
    ```
   - [ ] Release tests for (a chosen) linux release:
-    + [ ] Test that a `racket` source release compiles on linux
-          Hint:
-          ```
-          ../configure --enable-bc --enable-cs
-          ```
-    + [ ] Test that a `racket-minimal` source release compiles on linux
-    + [ ] Test that every binary installer for linux works in normal mode (install
+     + [ ] Test that every binary installer for linux works in normal mode (install
           then start racket) [FIXME: is this enough?]
     + [ ] Test that a binary installer for linux works in unix-style mode
           (install then start racket) [FIXME: is this enough?]
