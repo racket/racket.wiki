@@ -10,15 +10,6 @@ I'd love it if someone could take a look at the (just-submitted-by-me) #4811 . I
 EDIT 2023-11-04: checking the box, I agree that this should not block the release.
 
 
-# History Updates
-
-* [ ] {Sam Tobin-Hochstadt <samth@ccs.neu.edu>}
-  - [ ] Typed Racket Updates: update HISTORY
-      (updates should show `v8.11` as the most current version; include
-      the text "merge" in the commit message, or tell me if there 
-      are no such changes.)
-
-
 # Testing
 
 * [ ] {Blockers}
@@ -45,40 +36,6 @@ EDIT 2023-11-04: checking the box, I agree that this should not block the releas
    (require racket/sandbox)
    (define e (make-evaluator 'lang/htdp-beginner))
    ```
-
-* [ ] {Sam Tobin-Hochstadt <samth@ccs.neu.edu>}
-  - [ ] Match Tests:
-  ```
-  raco pkg install --skip-installed --auto racket-test
-  raco test -l tests/match/main
-  ```
-  
-  - [ ] Typed Racket Tests:
-  ```
-  raco pkg install --skip-installed --auto typed-racket-test
-  racket -l typed-racket-test -- --all
-  ```
-
-  - [ ] Unit Contract Tests
-    ```
-    raco test -l tests/units/test-unit-contracts
-    ```
-
-  - [ ] Contract Region Tests
-    ```
-    racket -l tests/racket/contract/define-contract
-    racket -l tests/racket/contract/with-contract
-    ```
-
-  - [ ] Class Contract Tests
-    ```
-    racket -l tests/racket/contract/class
-    ```
-
-  - [ ] EoPL Tests
-    ```
-    raco test -c eopl/tests
-    ```
 
 * [ ] {Stephen Chang <stchang@ccs.neu.edu>}
   - [ ] Lazy Racket Tests
