@@ -2,7 +2,7 @@ For one-time items such as blockers, it probably makes sense to check them off u
 
 # Possible Blockers
 
-* [ ] https://github.com/racket/racket/issues/4791 (release regressions)
+* [x] https://github.com/racket/racket/issues/4791 (release regressions)
 
 * [x] https://github.com/racket/racket/issues/4811
 
@@ -11,8 +11,6 @@ EDIT 2023-11-04: checking the box, I agree that this should not block the releas
 
 
 # Testing
-
-* [ ] {Blockers}
 
 * [ ] {Matthew Flatt <mflatt@cs.utah.edu>}
   - [ ] Racket Tests
