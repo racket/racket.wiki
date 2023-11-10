@@ -10,27 +10,3 @@ I'd love it if someone could take a look at the (just-submitted-by-me) #4811 . I
 EDIT 2023-11-04: checking the box, I agree that this should not block the release.
 
 
-# Testing
-
-* [ ] {Matthew Flatt <mflatt@cs.utah.edu>}
-  - [ ] Racket Tests
-   ```
-   racket -l tests/racket/test
-   ```
-  - [ ] GRacket Tests (Also check that `gracket -z` and `gracket-text`
-        still work in Windows and Mac OS X)
-   ```
-   racket -l tests/gracket/test
-   gracket -z
-   gracket-text
-   ```
-  - [ ] Create an executable from a BSL program
-   ```
-   # make big-bang program with literal image in DrRacket, 
-   # then create executable
-   ```
-  - [ ] Try creating a BSL sandbox in DrRacket
-   ```
-   (require racket/sandbox)
-   (define e (make-evaluator 'lang/htdp-beginner))
-   ```
