@@ -7,7 +7,7 @@ If you are new to Racket, check the [Getting started guide](https://docs.racket-
 
 * [How to Design Programs](https://www.htdp.org/)
 * [Racket Programming the Fun Way](https://nostarch.com/racket-programming-fun-way)
-* [Realm of Racket](https://www.realmofracket.com/)
+* [Realm of Racket](https://nostarch.com/realmofracket.htm) [old](https://www.realmofracket.com/)
 
 ## Programming language design and implementation 
 
