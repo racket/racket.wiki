@@ -2,7 +2,9 @@ If you are new to Racket, check the [Getting started guide](https://docs.racket-
 
 ## Learning to Program/Learning Racket
 
-* [Animated Problem Solving](https://rd.springer.com/book/10.1007/978-3-030-85091-3)
+* [Animated Problem Solving: An Introduction to Program Design Using Video Game Development](https://rd.springer.com/book/10.1007/978-3-030-85091-3) by Marco T. Morazán
+* [Animated Program Design: Intermediate Program Design Using Video Game Development](https://rd.springer.com/book/10.1007/978-3-031-04317-8) by Marco T. Morazán
+
 * [How to Design Programs](https://www.htdp.org/)
 * [Racket Programming the Fun Way](https://nostarch.com/racket-programming-fun-way)
 * [Realm of Racket](https://www.realmofracket.com/)
