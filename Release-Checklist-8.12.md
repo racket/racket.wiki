@@ -4,30 +4,30 @@ For one-time items such as blockers, it probably makes sense to check them off u
 
 * [ ] {Matthew Flatt <mflatt@cs.utah.edu>}
   - [ ] Updates:
-    + [ ] Racket Updates: update HISTORY (updates should show `v$RKTNVER` as the most current version)
+    + [ ] Racket Updates: update HISTORY (updates should show `v8.12` as the most current version)
 
 * [ ] {Robby Findler <robby@cs.northwestern.edu>}
    - [ ] Updates:
      + [ ] DrRacket Updates: update HISTORY
-     + [ ] Redex Updates: update HISTORY (updates should show `v$RKTNVER` as the most current version)
+     + [ ] Redex Updates: update HISTORY (updates should show `v8.12` as the most current version)
 
 * [ ] {John Clements <clements@racket-lang.org>}
   - [ ] Updates:
     + [ ] Stepper Updates: update HISTORY
-      (updates should show `v$RKTNVER` as the most current version; include
+      (updates should show `v8.12` as the most current version; include
       the text "merge" in the commit message, or tell me if there
       are no such changes.)
 
 * [ ] {Sam Tobin-Hochstadt <samth@ccs.neu.edu>}
   - [ ] Typed Racket Updates: update HISTORY
-      (updates should show `v$RKTNVER` as the most current version; include
+      (updates should show `v8.12` as the most current version; include
       the text "merge" in the commit message, or tell me if there 
       are no such changes.)
 
 * [ ] {Matthias Felleisen <matthias@ccs.neu.edu>}
   - [ ] Updates:
     + [ ] Teachpack Updates: update HISTORY
-      (updates should show `v$RKTNVER` as the most current version; include
+      (updates should show `v8.12` as the most current version; include
       the text "merge" in the commit message, or tell me if there are no such
       changes.)
 
@@ -280,7 +280,7 @@ For one-time items such as blockers, it probably makes sense to check them off u
     + [ ] On MacOS: Build from sources using the minimal distribution. First thing is
       to delete existing libraries you have for the test version, they will otherwise collide.
       ```
-      rm -r ~/Library/Racket/$RKTNVER/
+      rm -r ~/Library/Racket/8.11.900/
       cd src
       mkdir build
       cd build
