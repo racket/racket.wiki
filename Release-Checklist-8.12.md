@@ -9,7 +9,7 @@ For one-time items such as blockers, it probably makes sense to check them off u
 \
 # Testing
 
-* [ ] {Blockers}
+* [ ] Link to regressions tracking issue: https://github.com/racket/racket/issues/4898
 
 * [ ] {Matthew Flatt <mflatt@cs.utah.edu>}
   - [ ] Racket Tests
