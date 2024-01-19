@@ -6,7 +6,6 @@ For one-time items such as blockers, it probably makes sense to check them off u
   - [ ] Updates:
     + [ ] Racket Updates: update HISTORY (updates should show `v8.12` as the most current version)
 
-\
 # Testing
 
 * [ ] Link to regressions tracking issue: https://github.com/racket/racket/issues/4898
