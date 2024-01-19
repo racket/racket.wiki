@@ -80,7 +80,6 @@ For one-time items such as blockers, it probably makes sense to check them off u
 * [ ] {Robby Findler <robby@cs.northwestern.edu>}
 
   - [ ] Release tests for the Windows release:
-    + [ ] Test that the `racket-minimal` source release compiles fine; follow the instructions in `src/README`.
     + [ ] Test that the binary installers for both work.
 
 
