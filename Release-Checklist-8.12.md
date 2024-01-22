@@ -6,13 +6,6 @@ For one-time items such as blockers, it probably makes sense to check them off u
 
 * [ ] Link to regressions tracking issue: https://github.com/racket/racket/issues/4898
 
-* [ ] {Matthew Flatt <mflatt@cs.utah.edu>}
-  - [ ] Create an executable from a BSL program
-   ```
-   # make big-bang program with literal image in DrRacket, 
-   # then create executable
-   ```
-
 * [ ] {Robby Findler <robby@cs.northwestern.edu>}
 
   - [ ] Release tests for the Windows release:
