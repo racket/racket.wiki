@@ -6,12 +6,6 @@ For one-time items such as blockers, it probably makes sense to check them off u
 
 * [ ] Link to regressions tracking issue: https://github.com/racket/racket/issues/4898
 
-* [ ] {Robby Findler <robby@cs.northwestern.edu>}
-
-  - [ ] Release tests for the Windows release:
-    + [ ] Test that the binary installers for both work.
-
-
 * [ ] {Matthias Felleisen <matthias@ccs.neu.edu>}
   - [ ] Teachpacks Tests: check that new teachpacks are addable
       ```
