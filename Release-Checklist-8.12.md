@@ -4,7 +4,7 @@ For one-time items such as blockers, it probably makes sense to check them off u
 
 # Testing
 
-* [ ] Link to regressions tracking issue: https://github.com/racket/racket/issues/4898
+* [X] Link to regressions tracking issue: https://github.com/racket/racket/issues/4898
 
 * [ ] {Ryan Culpepper <ryanc@racket-lang.org>}
   - [ ] syntax-parse Tests
