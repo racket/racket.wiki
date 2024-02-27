@@ -53,7 +53,7 @@ Video tutorials or screencasts are also great (via tools like [OBS](https://obsp
 
 ## Rosetta Code
 
-Rosetta Code is a website that shows how to solve tasks using various programming languages. [Some tasks don't have a solution in Racket yet](http://rosettacode.org/wiki/Reports:Tasks_not_implemented_in_Racket). You can help by solving these tasks in Racket and post a solution to the site. 
+Rosetta Code is a website that shows how to solve tasks using various programming languages. [Some tasks don't have a solution in Racket yet](https://rosettacode.org/wiki/Tasks_not_implemented_in_Racket). You can help by solving these tasks in Racket and post a solution to the site. 
 
 See Racket statistics [here](http://www.timb.net/popular-languages.html)
 
