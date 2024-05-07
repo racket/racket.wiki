@@ -92,10 +92,6 @@ For one-time items such as blockers, it probably makes sense to check them off u
     racket -l tests/srfi/run-tests
     ```
 
-* [ ] {John Clements <clements@racket-lang.org>}
-  - [ ] Release tests for the Mac OS release:
-    + [ ] Test that every binary installer other than the 32-bit one for MacOS works (install, start DrRacket)
-
 * [ ] {Stephen Chang <stchang@ccs.neu.edu>}
   - [ ] Lazy Racket Tests
     
