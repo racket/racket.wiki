@@ -251,7 +251,8 @@ which contains the release bullets and one or more URLs for each one. This is pu
 the racket-lang-org repository, with the blog post retaining a DRAFT tag that prevents it
 from going live.
 
-The communications manager is responsible for building the blog post based on this input, and 
+The communications manager is responsible for building the blog post based on this input, 
+creating a pull request for this blog post update, and 
 also writing draft versions of the discourse post, the discord post, and posts for other media 
 outlets. These announcements should not be released yet.
 
