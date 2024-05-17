@@ -243,3 +243,19 @@ bracketed area with a version of the text that incorporates both
 changes.
 
 If you can't resolve the merge conflict, ask me for help.
+
+# Instructions for Communications Manager and Community Liason
+
+The release manager is responsible for constructing the announcements text.
+
+The announcements text contains the following:
+
+* A number, representing seconds since the epoch, which is the "release moment", if you will.
+It will generally be the moment at which the announcements text file is created.
+
+* A string, the version of Racket.
+
+* The release bullets. Each one may have one or more URLs attached, using the text `(see <URL> [and <URL>]*)`.
+
+The communications officer uses the announcements text to formulate a blog post, a discourse post, a discord post, and posts for other media outlets. These announcements should not be released until the final version is downloadable. Ideally, the blog post should go live not long after the final version is downloadable.
+
