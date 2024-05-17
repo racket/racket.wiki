@@ -244,7 +244,7 @@ changes.
 
 If you can't resolve the merge conflict, ask me for help.
 
-# Instructions for Communications Manager and Community Liason
+# Instructions for Communications Manager and Community Liaison
 
 The release manager is responsible for constructing the announcements text.
 
