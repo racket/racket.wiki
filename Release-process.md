@@ -246,16 +246,16 @@ If you can't resolve the merge conflict, ask me for help.
 
 # Instructions for Communications Manager and Community Liaison
 
-The release manager is responsible for constructing the announcements text.
+The release manager is responsible for constructing the preliminary version of the blog post,
+which contains the release bullets and one or more URLs for each one. This is pushed to 
+the racket-lang-org repository, with the blog post retaining a DRAFT tag that prevents it
+from going live.
 
-The announcements text contains the following:
+The communications manager is responsible for building the blog post based on this input, and 
+also writing draft versions of the discourse post, the discord post, and posts for other media 
+outlets. These announcements should not be released yet.
 
-* A number, representing seconds since the epoch, which is the "release moment", if you will.
-It will generally be the moment at which the announcements text file is created.
+After this is done, the release manager changes the DRAFT tag into the release-management tag,
+to allow simultaneous release of the blog post and the download link.
 
-* A string, the version of Racket.
-
-* The release bullets. Each one may have one or more URLs attached, using the text `(see <URL> [and <URL>]*)`.
-
-The communications officer uses the announcements text to formulate a blog post, a discourse post, a discord post, and posts for other media outlets. These announcements should not be released until the final version is downloadable. Ideally, the blog post should go live not long after the final version is downloadable.
-
+Once these are up, the communications manager posts to discourse, discord, and other outlets.
