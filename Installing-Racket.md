@@ -151,6 +151,11 @@ pacman -S racket
 
 `pkg_add racket-minimal`
 
+
+## FreeBSD
+
+`pkg install racket`
+
 ## NetBSD
 
 Not recommended. 
