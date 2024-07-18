@@ -85,51 +85,7 @@ For one-time items such as blockers, it probably makes sense to check them off u
    ```
 
 * [ ] {Robby Findler <robby@cs.northwestern.edu>}
-  - [ ] DrRacket Tests: 
-   ```
-   # from the top-level directory of the release bundle, run
-   cd "$(dirname "$(./bin/racket -e '(display (collection-file-path "io.rkt" "tests" "drracket"))')")"
-   chmod +x ./run.sh
-   # adjust the RACKET environment variable to point to the right binary, eg:
-   env RACKET=~/Desktop/Racket\ v6.3.90.900/bin/racket ./run.sh
-   ```
-     
-  - [ ] Framework Tests:
-   ```
-   # from the top-level directory of the release bundle, run
-   cd "$(dirname "$(./bin/racket -e '(display (collection-file-path "main.rkt" "framework" "tests"))')")"
-   raco test .
-   ```
 
-  - [ ] Contracts Tests:
-   ```
-   env PLT_RUN_UNRELIABLE_TESTS=timing racket -l tests/racket/contract/all
-   racket -l tests/racket/contract-stress-argmin
-   racket -l tests/racket/contract-stress-take-right
-   ```
-
-  - [ ] Games Tests: play a bunch of games (not automated)
-  - [ ] Teachpacks Tests: image tests
-   ```
-   racket -l 2htdp/tests/bitmap-as-image-in-universe
-   racket -l 2htdp/tests/image-equality-performance-htdp
-   racket -l 2htdp/tests/image-equality-performance
-   racket -l 2htdp/tests/image-too-large
-   racket -l 2htdp/tests/test-image
-   ```
-
-  - [ ] PLaneT Tests: 
-   ```
-   # (the output of these tests is hard to read)
-   raco test -l tests/planet/run-all
-   ```
-   
-   - [ ] Redex Tests:
-   ```
-   racket -l redex/tests/run-tests
-   # the results of color-tests require interpretation (and clicking)
-   racket -l redex/tests/color-test
-   ```
 
   - [ ] Pict Tests. Uncomment the tests disabled [here](https://github.com/racket/pict/commit/eec716eabe1018226cb674f672388f1f709c6423) then
 
