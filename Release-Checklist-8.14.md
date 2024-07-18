@@ -8,12 +8,6 @@ For one-time items such as blockers, it probably makes sense to check them off u
   - [ ] Updates:
     + [ ] Racket Updates: update HISTORY (updates should show `v8.14` as the most current version)
 
-* [ ] {John Clements <clements@racket-lang.org>}
-  - [ ] Updates:
-    + [ ] Stepper Updates: update HISTORY
-      (updates should show `v8.14` as the most current version; include
-      the text "merge" in the commit message, or tell me if there
-      are no such changes.)
 
 * [ ] {Sam Tobin-Hochstadt <samth@ccs.neu.edu>}
   - [ ] Typed Racket Updates: update HISTORY
