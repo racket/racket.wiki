@@ -139,6 +139,7 @@ For one-time items such as blockers, it probably makes sense to check them off u
    tests/stepper/run-manual-tests.rkt ;; run in DrRacket, ensure that expected failures occur.
    ```
   - [ ] Release tests for (a chosen) linux release:
+    WIP: shuffled source builds (2 1 0), now building first one 
     + [ ] Test that a `racket` source release compiles on linux
           Hint:
           ```
