@@ -273,8 +273,8 @@ For one-time items such as blockers, it probably makes sense to check them off u
    tests/stepper/run-manual-tests.rkt ;; run in DrRacket, ensure that expected failures occur.
    tests/stepper/manual-tests.txt ;; follow the instructions in this file
    ```
-  - [ ] Release tests for (a chosen) linux release:
-    + [ ] Test that a `racket` source release compiles on linux
+  - [ ] Linux source build:
+    + [ ] Test that a randomly chosen `racket` source release compiles on linux
           Hint:
           ```
           ../configure --prefix=/tmp/rkttmp/racket --enable-bc --enable-cs
@@ -283,7 +283,8 @@ For one-time items such as blockers, it probably makes sense to check them off u
           make bc
           make -j 1 install-bc
           ```
-    + [ ] Test that a `racket-minimal` source release compiles on linux
+    + [ ] Test that a randomly chosen `racket-minimal` source release compiles on linux.
+          Either this or the full build should be the `builtpkgs` bundle 
     + [ ] Test that every binary installer for linux works in normal mode (install
           then start racket) [FIXME: is this enough?]
     + [ ] Test that a binary installer for linux works in unix-style mode
