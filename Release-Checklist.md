@@ -276,13 +276,13 @@ For one-time items such as blockers, it probably makes sense to check them off u
   - [ ] Linux source build:
     + [ ] Test that a randomly chosen `racket` source release compiles on linux
           Hint:
-          ```
+    ```
           ../configure --prefix=/tmp/rkttmp/racket --enable-bc --enable-cs
           make cs
           make -j 1 install-cs
           make bc
           make -j 1 install-bc
-          ```
+    ```
     + [ ] Test that a randomly chosen `racket-minimal` source release compiles on linux.
           Either this or the full build should be the `builtpkgs` bundle 
     + [ ] Test that every binary installer for linux works in normal mode (install
