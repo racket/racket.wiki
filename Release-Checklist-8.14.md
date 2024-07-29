@@ -23,12 +23,6 @@ For one-time items such as blockers, it probably makes sense to check them off u
    racket -l distro-build/tests/unix-installer <version>
    ```
 
-* [ ] {Robby Findler <robby@cs.northwestern.edu>}
-
-
-  - [ ] Release tests for the Windows release:
-    + [ ] Test that the binary installers for both work.
-
 * [ ] {Sam Tobin-Hochstadt <samth@ccs.neu.edu>}
   - [ ] Match Tests:
   ```
