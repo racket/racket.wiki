@@ -69,7 +69,7 @@ For one-time items such as blockers, it probably makes sense to check them off u
           ```
           ../configure --enable-bc --enable-cs
           ```
-    + [ ] Test that a `racket-minimal` source release compiles on linux
+    + [x] Test that a `racket-minimal` source release compiles on linux
     + [ ] Test that every binary installer for linux works in normal mode (install
           then start racket) [FIXME: is this enough?]
     + [ ] Test that a binary installer for linux works in unix-style mode
