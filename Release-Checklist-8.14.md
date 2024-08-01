@@ -62,18 +62,6 @@ For one-time items such as blockers, it probably makes sense to check them off u
    ```
    tests/stepper/run-manual-tests.rkt ;; run in DrRacket, ensure that expected failures occur.
    ```
-  - [ ] Release tests for (a chosen) linux release:
-    WIP: shuffled source builds (2 1 0), now building first one 
-    + [x] Test that a `racket` source release compiles on linux
-          Hint:
-          ```
-          ../configure --enable-bc --enable-cs
-          ```
-    + [x] Test that a `racket-minimal` source release compiles on linux
-    + [ ] Test that every binary installer for linux works in normal mode (install
-          then start racket) [FIXME: is this enough?]
-    + [ ] Test that a binary installer for linux works in unix-style mode
-          (install then start racket) [FIXME: is this enough?]
   - [ ] Release tests for the Mac OS release:
     + [ ] On MacOS: Build from sources using the minimal distribution. First thing is
       to delete existing libraries you have for the test version, they will otherwise collide.
