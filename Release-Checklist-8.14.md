@@ -62,8 +62,6 @@ For one-time items such as blockers, it probably makes sense to check them off u
    ```
    tests/stepper/run-manual-tests.rkt ;; run in DrRacket, ensure that expected failures occur.
    ```
-  - [ ] Release tests for the Mac OS release:
-    + [ ] Test that every binary installer other than the 32-bit one for MacOS works (install, start DrRacket)
   - [ ] FrTime Tests (in frtime/demos) *set language level to frtime before running*
     + [ ] Test that expressions with time-varying values (e.g., `seconds`,
         `(build-list (modulo seconds 10) identity)`) render and update as
