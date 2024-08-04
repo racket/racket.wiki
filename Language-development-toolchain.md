@@ -1,4 +1,5 @@
 ### Contents
+* [Tutorials](#Tutorials)
 * [IDE(DrRacket)](#IDE-(DrRacket)) - Modern with specific support macros and language development.
 * [The C Foreign Function Interface](#the-c-foreign-function-interface) - to interface with stuff that isn't Racket
 * [Syntax Parse macros](#Syntax-Parse-macros) - Macro system with error messages
@@ -6,10 +7,11 @@
 * [Meta-DSL's](#Meta-DSL's) - DSL's to support language development
 * [Lexers and Parsers](#Lexers-and-Parsers) - for supporting a variety of syntaxes
 
-New:
-* https://school.racket-lang.org/2019/plan/index.html
-* https://soegaard.github.io/mythical-macros/
-* http://rmculpepper.github.io/malr/index.html
+### Tutorials
+
+* [Racket School 2019: The "How to Design Languages" Track](https://school.racket-lang.org/2019/plan/index.html).
+* [Mythical Macros](https://soegaard.github.io/mythical-macros/), by Jens Axel Søgaard.
+* [Macros and Languages in Racket](http://rmculpepper.github.io/malr/index.html), by Ryan Culpepper.
 
 
 ### IDE (DrRacket)
@@ -39,7 +41,7 @@ _The ffi/unsafe library enables the direct use of C-based APIs within Racket pro
 
 ### Libraries
 _libraries to aid languages construction_ 
-* [Rebellion](http://docs.racket-lang.org/rebellion@rebellion/index.html) "Rebellion is a set of infrastructure libraries for Racketeers to build new languages, new frameworks, and new tools with."
+* [Rebellion](http://docs.racket-lang.org/rebellion@rebellion/index.html) "The goal of Rebellion is to make high quality standard libraries accessible to all Racketeers."
 
 ### Meta-DSL's 
 _languages that can be used to create languages_ 
