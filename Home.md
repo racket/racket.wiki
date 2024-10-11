@@ -34,7 +34,7 @@ The [Racket Distribution](https://download.racket-lang.org) includes the Racket 
 * **[[Frequently Asked Questions]]** 
 * **[[Support Racket]]**: Racket needs your support!
 * **[[Ways to contribute to Racket]]**
-* Racket Templates: install `raco pkg install from-template` ; use `raco new gui-app` or `raco new web-app` 
+* Racket Templates: install `raco pkg install new` ; use `raco new gui-app` or `raco new web-app` 
   * More [Racket Templates](https://github.com/racket-templates) and [documentation](https://docs.racket-lang.org/from-template/index.html)
 * **[Rhombus Brainstorming](https://github.com/racket/rhombus-brainstorming)** designing a next generation language based on Racket.
 
