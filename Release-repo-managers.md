@@ -23,6 +23,7 @@ This page lists the repository managers for packages included in Racket's main d
  - **racket/mzcom**
  - **racket/mzscheme**
  - **racket/parser-tools**
+ - **racket/rhombus**
  - **racket/r5rs**
  - **racket/r6rs**
  - **racket/readline**
