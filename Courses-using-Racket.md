@@ -146,3 +146,6 @@ https://www.edx.org/course/how-code-complex-data-ubcx-htc2x
 * CS 3540 Programming Languages 
 and Paradigms, Spring Semester 2020
 https://www.cs.uni.edu/~wallingf/teaching/cs3540/
+
+#### International Institute of Information Technology - Hyderabad
+* CSC 415, Principles of Programming Languages, Monsoon (Fall), https://faculty.iiit.ac.in/~venkatesh.choppella/popl/
