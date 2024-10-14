@@ -148,4 +148,4 @@ and Paradigms, Spring Semester 2020
 https://www.cs.uni.edu/~wallingf/teaching/cs3540/
 
 #### International Institute of Information Technology - Hyderabad
-* CSC 415, Principles of Programming Languages, Monsoon (Fall), https://faculty.iiit.ac.in/~venkatesh.choppella/popl/
+* CSC 415, Principles of Programming Languages, 2024 Monsoon (Fall), https://faculty.iiit.ac.in/~venkatesh.choppella/popl/
