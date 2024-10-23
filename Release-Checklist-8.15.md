@@ -41,10 +41,6 @@ For one-time items such as blockers, it probably makes sense to check them off u
     raco test -p pict pict-lib pict-doc pict-test
     ```
 
-  - [ ] Release tests for the Windows release:
-    + [ ] Test that the `racket-minimal` source release compiles fine; follow the instructions in `src/README`.
-    + [ ] Test that the binary installers for both work.
-
   - [ ] Mac OS release tests
     + [ ] Test that the binary installer for 32-bit macOS works (install, start DrRacket)
 
