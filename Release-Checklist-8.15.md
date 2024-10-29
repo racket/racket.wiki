@@ -107,11 +107,6 @@ For one-time items such as blockers, it probably makes sense to check them off u
     racket -l tests/srfi/run-tests
     ```
 
-* [ ] {John Clements <clements@racket-lang.org>}
-  - [ ] Linux source build:(order 2, 3, 1)
-    + [ ] Test that a binary installer for linux works in unix-style mode
-          (install then start racket) [FIXME: is this enough?]
-
 * [ ] {Jay McCarthy <jay.mccarthy@gmail.com>}
   - [ ] Web Server Tests
     ```
