@@ -110,11 +110,10 @@ For one-time items such as blockers, it probably makes sense to check them off u
 * [ ] {John Clements <clements@racket-lang.org>}
   - [ ] Stepper Tests
    ```
-   tests/stepper/run-manual-tests.rkt ;; run in DrRacket, ensure that expected failures occur.
    tests/stepper/manual-tests.txt ;; follow the instructions in this file
    ```
   - [ ] Linux source build:
-    + [ ] Test that a randomly chosen `racket` source release compiles on linux
+    + [ ] Test that a randomly chosen `racket` source release compiles on linux (order 2, 3, 1)
           Hint:
     ```
           ../configure --prefix=/tmp/rkttmp/racket --enable-bc --enable-cs
