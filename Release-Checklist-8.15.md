@@ -10,13 +10,6 @@ For one-time items such as blockers, it probably makes sense to check them off u
 
 * [ ] {Blockers}
 
-* [ ] {Sam Tobin-Hochstadt <samth@ccs.neu.edu>}
-  - [ ] Typed Racket Tests:
-  ```
-  raco pkg install --skip-installed --auto typed-racket-test
-  racket -l typed-racket-test -- --all
-  ```
-
 * [ ] {Matthias Felleisen <matthias@ccs.neu.edu>}
   - [ ] Teachpacks Tests: check that new teachpacks are addable
       ```
