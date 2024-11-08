@@ -3,9 +3,4 @@ For one-time items such as blockers, it probably makes sense to check them off u
 
 # Potential Blockers
 
-[ ] https://github.com/racket/racket/issues/5092
-
-
-# Testing
-
-* [ ] {Blockers}
+[x] https://github.com/racket/racket/issues/5092
