@@ -8,5 +8,5 @@ Future Racket releases will be on the following schedule (these are times when t
 
 * January 2025 (8.16)
 * April 2025 (8.17)
-* July 2026 (8.18)
+* July 2025 (8.18)
 * October 2025 (8.19)
