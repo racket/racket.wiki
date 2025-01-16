@@ -33,7 +33,7 @@ For one-time items such as blockers, it probably makes sense to check them off u
 
 # Testing
 
-* [ ] {Blockers}
+* [ ] Blockers: https://github.com/racket/racket/issues/5179
 
 * [ ] {Matthew Flatt <mflatt@cs.utah.edu>}
   - [ ] Racket Tests
