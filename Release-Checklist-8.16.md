@@ -2,11 +2,6 @@ For one-time items such as blockers, it probably makes sense to check them off u
 
 # History Updates
 
-* [ ] {Robby Findler <robby@cs.northwestern.edu>}
-   - [ ] Updates:
-     + [ ] DrRacket Updates: update HISTORY
-     + [ ] Redex Updates: update HISTORY (updates should show `v8.16` as the most current version)
-
 * [ ] {John Clements <clements@racket-lang.org>}
   - [ ] Updates:
     + [ ] Stepper Updates: update HISTORY
@@ -39,26 +34,11 @@ For one-time items such as blockers, it probably makes sense to check them off u
    ```
 
 * [ ] {Robby Findler <robby@cs.northwestern.edu>}
-  - [ ] DrRacket Tests: 
-   ```
-   # from the top-level directory of the release bundle, run
-   cd "$(dirname "$(./bin/racket -e '(display (collection-file-path "io.rkt" "tests" "drracket"))')")"
-   chmod +x ./run.sh
-   # adjust the RACKET environment variable to point to the right binary, eg:
-   env RACKET=~/Desktop/Racket\ v6.3.90.900/bin/racket ./run.sh
-   ```
 
   - [ ] Quickscript Tests:
    ```
    raco test -c quickscript
    raco test -c quickscript-test
-   ```
-
-  - [ ] Framework Tests:
-   ```
-   # from the top-level directory of the release bundle, run
-   cd "$(dirname "$(./bin/racket -e '(display (collection-file-path "main.rkt" "framework" "tests"))')")"
-   raco test .
    ```
 
   - [ ] Contracts Tests:
