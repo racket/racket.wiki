@@ -35,11 +35,22 @@ For one-time items such as blockers, it probably makes sense to check them off u
 
 * [ ] {Robby Findler <robby@cs.northwestern.edu>}
 
-  - [ ] Quickscript Tests:
-   ```
-   raco test -c quickscript
-   raco test -c quickscript-test
-   ```
+  - [ ] Quickscript Tests passsed except:
+```
+$  raco test -l quickscript-test/drracket-hooks
+raco test: (file "/Users/robby/Desktop/Racket v8.15.900/share/pkgs/quickscript-test/drracket-hooks.rkt")
+raco test: @(test-responsible '(lorseau))
+hook check passed: '#(debug "qs-test: hook: on-startup\n" #f qs-test)
+hook check passed: '#(debug "qs-test: hook: after-create-new-drracket-frame\n[#:show? #f]\n" #f qs-test)
+hook check passed: '#(debug "qs-test: hook: after-load-file\n[#:file /Users/robby/Desktop/Racket v8.15.900/share/pkgs/quickscript-test/scripts/hooks/../string-reverse.rkt]\n[#:in-new-tab? #f]\n" #f qs-test)
+hook check passed: '#(debug "qs-test: hook: on-tab-change\n[#:tab-from #(struct:object:test-tab%-mixin178 ...)]\n[#:tab-to #(struct:object:test-tab%-mixin178 ...)]\n" #f qs-test)
+hook check passed: '#(debug "qs-test: hook: after-create-new-tab\n" #f qs-test)
+hook check passed: '#(debug "qs-test: hook: on-tab-change\n[#:tab-from #(struct:object:test-tab%-mixin178 ...)]\n[#:tab-to #(struct:object:test-tab%-mixin178 ...)]\n" #f qs-test)
+hook check passed: '#(debug "qs-test: hook: after-load-file\n[#:file /Users/robby/Desktop/Racket v8.15.900/share/pkgs/quickscript-test/scripts/hooks/all-hooks.rkt]\n[#:in-new-tab? #t]\n" #f qs-test)
+Bad hook message.
+ Got: #f
+ Expected: "qs-test: hook: on-close\n"
+```
 
   - [ ] Contracts Tests:
    ```
