@@ -170,8 +170,10 @@ For one-time items such as blockers, it probably makes sense to check them off u
     ```
 
   - [ ] Release tests for the Windows release:
-    + [ ] Test that the `racket-minimal` source release compiles fine; follow the instructions in `src/README`.
-    + [ ] Test that the binary installers for both work.
+    + [ ] Test that the `racket-minimal` source release compiles fine on x86 windows; follow the instructions in `src/README`.
+    + [ ] Test that the `racket-minimal` source release compiles fine on arm windows; follow the instructions in `src/README`.
+    + [ ] Test that all the x86 binary installers for work.
+    + [ ] Test that all the arm binary installers for work.
 
   - [ ] Mac OS release tests
     + [ ] Test that the binary installer for 32-bit macOS works (install, start DrRacket)
