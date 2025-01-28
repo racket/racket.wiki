@@ -50,7 +50,7 @@ Bad hook message.
     ```
 
   - [ ] Mac OS release tests
-    + [ ] Test that the binary installer for 32-bit macOS works (install, start DrRacket)
+    + I got a segfault in the 32bit mac build running under 10.13.6 intel machine (I get a warning about "not optimized for this mac" which I guess is something about some kind of emulation but I get that message each release and didn't get the segfault before.)
 
 * [ ] {Sam Tobin-Hochstadt <samth@ccs.neu.edu>}
   - [ ] Match Tests:
