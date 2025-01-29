@@ -92,7 +92,8 @@ Bad hook message.
    tests/stepper/run-manual-tests.rkt ;; run in DrRacket, ensure that expected failures occur.
    tests/stepper/manual-tests.txt ;; follow the instructions in this file
    ```
-  - [ ] Linux source build:
+  - [ ] Linux source build: (1 2 3)
+    
     + [ ] Test that a randomly chosen `racket` source release compiles on linux
           Hint:
     ```
