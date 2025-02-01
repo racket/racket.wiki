@@ -49,9 +49,6 @@ Bad hook message.
     raco test -p pict pict-lib pict-doc pict-test
     ```
 
-  - [ ] Mac OS release tests
-    + I got a segfault in the 32bit mac build running under 10.13.6 intel machine (I get a warning about "not optimized for this mac" which I guess is something about some kind of emulation but I get that message each release and didn't get the segfault before.)
-
 * [ ] {Sam Tobin-Hochstadt <samth@ccs.neu.edu>}
   - [ ] Match Tests:
   ```
