@@ -40,15 +40,6 @@ Bad hook message.
  Expected: "qs-test: hook: on-close\n"
 ```
 
-
-  - [ ] Games Tests: play a bunch of games (not automated)
-
-  - [ ] Pict Tests. Uncomment the tests disabled [here](https://github.com/racket/pict/commit/eec716eabe1018226cb674f672388f1f709c6423) then
-
-    ```
-    raco test -p pict pict-lib pict-doc pict-test
-    ```
-
 * [ ] {Sam Tobin-Hochstadt <samth@ccs.neu.edu>}
   - [ ] Match Tests:
   ```
