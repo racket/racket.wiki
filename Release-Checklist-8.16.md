@@ -68,11 +68,6 @@ Bad hook message.
     ```
 
 * [ ] {John Clements <clements@racket-lang.org>}
-  - [ ] Stepper Tests
-   ```
-   tests/stepper/run-manual-tests.rkt ;; run in DrRacket, ensure that expected failures occur.
-   tests/stepper/manual-tests.txt ;; follow the instructions in this file
-   ```
   - [ ] Linux source build: (1 2 3)
     
      + [ ] Test that every binary installer for linux works in normal mode (install
