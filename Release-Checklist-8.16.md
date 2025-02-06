@@ -68,12 +68,6 @@ Bad hook message.
     ```
 
 * [ ] {John Clements <clements@racket-lang.org>}
-  - [ ] Linux source build: (1 2 3)
-    
-     + [ ] Test that every binary installer for linux works in normal mode (install
-          then start racket) [FIXME: is this enough?]
-    + [ ] Test that a binary installer for linux works in unix-style mode
-          (install then start racket) [FIXME: is this enough?]
   - [ ] Release tests for the Mac OS release:
     + [ ] On MacOS: Build from sources using the minimal distribution. First thing is
       to delete existing libraries you have for the test version, they will otherwise collide.
