@@ -150,48 +150,6 @@ Bad hook message.
 
   - [ ] Test #lang htdp/* languages
 
-* [ ] {Ryan Culpepper <ryanc@racket-lang.org>}
-  - [ ] syntax-parse Tests
-    ```
-    raco test -c tests/stxparse
-    ```
-
-  - [ ] Data Tests
-    ```
-    raco test -c tests/data
-    ```
-
-  - [ ] Macro Debugger Tests
-    ```
-    racket -l tests/macro-debugger/all-tests -- --gui
-    ```
-
-  - [ ] RackUnit GUI Tests
-    ```
-    # not automated; use the Macro Stepper tests to exercise the RackUnit GUI
-    ```
-
-  - [ ] DB Tests
-    ```
-    # basic tests using sqlite3
-    raco test -c tests/db
-    # server-dependent tests: pg, my, etc
-    ./share/pkgs/db-test/tests/db/bin/docker-util.sh pg     # start server
-    racket -l tests/db/all-tests -- -t pg                   # run tests
-    ./share/pkgs/db-test/tests/db/bin/docker-util.sh stop   # stop server
-    ```
-
-  - [ ] Rackunit Tests
-    ```
-    # note: some tests are intended to fail
-    racket -l tests/rackunit/run-tests
-    ```
-
-  - [ ] SRFI Tests
-    ```
-    racket -l tests/srfi/run-tests
-    ```
-
 * [ ] {John Clements <clements@racket-lang.org>}
   - [ ] Stepper Tests
    ```
