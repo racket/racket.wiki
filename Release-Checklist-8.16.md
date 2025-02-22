@@ -92,8 +92,6 @@ Bad hook message.
    tests/stepper/manual-tests.txt ;; follow the instructions in this file
    ```
   - [ ] Linux source build:
-    + [ ] Test that every binary installer for linux works in normal mode (install
-          then start racket) [FIXME: is this enough?]
     + [ ] Test that a binary installer for linux works in unix-style mode
           (install then start racket) [FIXME: is this enough?]
   - [ ] Release tests for the Mac OS release:
