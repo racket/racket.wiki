@@ -91,9 +91,6 @@ Bad hook message.
    tests/stepper/run-manual-tests.rkt ;; run in DrRacket, ensure that expected failures occur.
    tests/stepper/manual-tests.txt ;; follow the instructions in this file
    ```
-  - [ ] Linux source build:
-    + [ ] Test that a binary installer for linux works in unix-style mode
-          (install then start racket) [FIXME: is this enough?]
   - [ ] Release tests for the Mac OS release:
     + [ ] On MacOS: Build from sources using the minimal distribution. First thing is
       to delete existing libraries you have for the test version, they will otherwise collide.
