@@ -85,12 +85,6 @@ Bad hook message.
 
   - [ ] Test #lang htdp/* languages
 
-* [ ] {John Clements <clements@racket-lang.org>}
-    + [ ] Test that every binary installer other than the 32-bit one for MacOS works (install, start DrRacket)
-  - [ ] Inspect icons
-    ```
-    raco docs icons # then look at them (look for icons, ensure no red error text on the page)
-    ```
 
 * [ ] {Jay McCarthy <jay.mccarthy@gmail.com>}
   - [ ] Web Server Tests
