@@ -45,17 +45,6 @@ Bad hook message.
 
   - [ ] Test #lang htdp/* languages
 
-* [ ] {Stephen Chang <stchang@ccs.neu.edu>}
-  - [ ] Lazy Racket Tests
-    
-    ```
-    raco test -l lazy/tests/main.rkt
-    ```
-  - [ ] Lazy stepper tests
 
-    ```
-    raco pkg install --skip-installed --auto htdp-test
-    raco test -l tests/stepper/automatic-tests.rkt
-    ```
 
 
