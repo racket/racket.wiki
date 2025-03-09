@@ -14,7 +14,7 @@ Note: Minimal Racket is probably not the right choice if you are new to Racket.
 ### Archlinux
 
 Full installation:
-`pacman -Syu Racket`
+`pacman -Syu racket`
 
 Minimal installation (without drracket and docs) :
 `pacman -Syu racket-minimal`
