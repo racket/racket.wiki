@@ -1,5 +1,7 @@
 The Inside Racket seminar seeks to expose the internal design and implementation of Racket features. It features Racketeers give a low-level walkthrough of the code that implements an important Racket feature. This is not a tutorial on the feature or the features of Racket used to implement it, but a kind of oral history of the software and how it works. Our hope is that this will increase the ability of others to build and maintain similar software as we share this kind of expertise in a way that doesn't fit our existing distribution mechanisms (research papers, RacketCon talks, documentation, etc.)
 
+[Inside Racket YouTube playlist](https://youtube.com/playlist?list=PLXr4KViVC0qLpdl-qauQR5dAJWmm4pZkc&si=Z6wXQYavTPvLMb_p)
+
 * 2017/09/22 - [[Alexis King on Hackett|Inside Racket Seminar 7. Alexis King on Hackett]]
 * 2016/11/17 - [[Sam Tobin-Hochstadt on match|Inside Racket Seminar 6. Sam Tobin-Hochstadt on match]]
 * 2016/09/07 - [[Robby Findler on Contracts|Inside Racket Seminar 5. Robby Findler on Contracts]]
