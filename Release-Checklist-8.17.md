@@ -38,10 +38,6 @@ For one-time items such as blockers, it probably makes sense to check them off u
    (require racket/sandbox)
    (define e (make-evaluator 'lang/htdp-beginner))
    ```
-  - [ ] Run the unix installer tests (in "distro-build-test" package)
-   ```
-   racket -l distro-build/tests/unix-installer <version>
-   ```
 
 * [ ] {Robby Findler <robby@cs.northwestern.edu>}
 
