@@ -100,8 +100,6 @@ For one-time items such as blockers, it probably makes sense to check them off u
 
 * [ ] {Robby Findler <robby@cs.northwestern.edu>}
 
-  - [ ] Games Tests: play a bunch of games (not automated)
-
   - [ ] Release tests for the Windows release:
     + [ ] Test that the `racket-minimal` source release compiles fine on x86 windows; follow the instructions in `src/README`.
     + [ ] Test that the `racket-minimal` source release compiles fine on arm windows; follow the instructions in `src/README`.
