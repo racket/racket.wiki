@@ -3,12 +3,6 @@ For one-time items such as blockers, it probably makes sense to check them off u
 
 # History Updates
 
-* [ ] {John Clements <clements@racket-lang.org>}
-  - [ ] Updates:
-    + [ ] Stepper Updates: update HISTORY
-      (updates should show `v8.17` as the most current version; include
-      the text "merge" in the commit message, or tell me if there
-      are no such changes.)
 
 * [ ] {Sam Tobin-Hochstadt <samth@ccs.neu.edu>}
   - [ ] Typed Racket Updates: update HISTORY
@@ -16,16 +10,9 @@ For one-time items such as blockers, it probably makes sense to check them off u
       the text "merge" in the commit message, or tell me if there 
       are no such changes.)
 
-* [ ] {Matthias Felleisen <matthias@ccs.neu.edu>}
-  - [ ] Updates:
-    + [ ] Teachpack Updates: update HISTORY
-      (updates should show `v8.17` as the most current version; include
-      the text "merge" in the commit message, or tell me if there are no such
-      changes.)
-
 # Testing
 
-* [ ] {Blockers: https://github.com/racket/racket/issues/5257 }
+* [x] {Blockers: https://github.com/racket/racket/issues/5257 }
 
 * [ ] {Robby Findler <robby@cs.northwestern.edu>}
 
