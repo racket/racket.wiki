@@ -14,11 +14,6 @@ For one-time items such as blockers, it probably makes sense to check them off u
 
 * [x] {Blockers: https://github.com/racket/racket/issues/5257 }
 
-* [ ] {Robby Findler <robby@cs.northwestern.edu>}
-
-  - [ ] Mac OS release tests
-    + [ ] Test that the binary installer for 32-bit macOS works (install, start DrRacket)
-
 * [ ] {Sam Tobin-Hochstadt <samth@ccs.neu.edu>}
   - [ ] Match Tests:
   ```
