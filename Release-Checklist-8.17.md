@@ -118,23 +118,10 @@ For one-time items such as blockers, it probably makes sense to check them off u
    tests/stepper/manual-tests.txt ;; follow the instructions in this file
    ```
   - [ ] Linux source build:
-    + [ ] Test that a randomly chosen `racket` source release compiles on linux
-          Hint:
-    ```
-          ../configure --prefix=/tmp/rkttmp/racket --enable-bc --enable-cs
-          make cs
-          PLT_SETUP_OPTIONS="-j 1" make install-cs
-          make bc
-          PLT_SETUP_OPTIONS="-j 1" make install-bc
-    ```
-    + [ ] Test that a randomly chosen `racket-minimal` source release compiles on linux.
-          Either this or the full build should be the `builtpkgs` bundle 
     + [ ] Test that every binary installer for linux works in normal mode (install
           then start racket) [FIXME: is this enough?]
     + [ ] Test that a binary installer for linux works in unix-style mode
           (install then start racket) [FIXME: is this enough?]
-  - [ ] Release tests for the Mac OS release:
-    + [ ] Test that every binary installer other than the 32-bit one for MacOS works (install, start DrRacket)
   - [ ] FrTime Tests (in frtime/demos) *set language level to frtime before running*
     + [ ] Test that expressions with time-varying values (e.g., `seconds`,
         `(build-list (modulo seconds 10) identity)`) render and update as
