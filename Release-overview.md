@@ -155,3 +155,11 @@ When something goes wrong with the release process (as it inevitably does) and p
 We imagine this power being used infrequently, and always with the limited scope of getting the current release process back on track. If this power is abused, we will discuss it, but only after the release, not before.
 
 Current senior management is Matthias.
+
+## other pages
+
+[[Release overview]]  
+[[Release process]]  
+[[Release repo managers]]  
+[[Release Calendar]]  
+[[Release Checklist]]  
