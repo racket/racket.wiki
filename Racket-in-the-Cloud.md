@@ -20,45 +20,20 @@ And a web ui https://r16.eutro.dev/ (in testing)
 
 To get started: `!rkt help` in the [Racket Discord `#bots` channel](https://discord.gg/2TQbR2Sgs8). https://discord.gg/2TQbR2Sgs8
 
-## [RacketScript Playground](http://racketscript.org)
 
-> RacketScript is an experimental lightweight Racket to JavaScript (ECMAScript 6) compiler. RacketScript aims to leverage both JavaScript and Racket's ecosystem, and make interoperability between them clean and smooth.
+## [RacketScript Playground http://racketscript.org
 
-> RacketScript takes in Racket source files, uses Racket's macro expander to produce Fully Expanded Programs, and then compile these fully expanded programs to JavaScript. RacketScript currently supports only a subset of Racket.
+ * https://github.com/racketscript/racketscript
+ * http://play.racketscript.org
 
-http://racketscript.org
 
-https://github.com/racketscript/racketscript
 
-http://play.racketscript.org
-
-## [Compiler Explorer](https://godbolt.org)
-
-Compiler Explorer is a multi-language playground aimed at advanced users and language toolchain developers who want to inspect how bits of source code along with various optimisation flags affect the assembly produced by the toolchain. It can also be useful to learn more about how language implementations work by seeing what they do with different inputs.
-
-[Racket example](https://godbolt.org/z/q7f93fMW7)
-
-https://godbolt.org
-
-## [PasteRack](http://pasterack.org/) 
+## PasteRack http://pasterack.org/) 
 
 PasteRack is an evaluating pastebin for Racket. e.g. http://pasterack.org/pastes/47258
 
-Supports rendering images in the output.
+Supports rendering images in the output. Uncheck the "Submit as text only" box to see the output.
 
-Uncheck the "Submit as text only" box to see the output.
-
-* DrRacket on RollApp https://www.rollapp.com/app/drracket 8.6
-* JDoodle https://www.jdoodle.com/execute-racket-online/ 8.3
-
-
-## Nextjournal
-
-* Racket 8.17 cs environment: https://nextjournal.com/spdegabrielle/racket-environment-817-cs?token=SoKqC7zkWQKkUZDVQpkDq5
-* Racket 8.17 cs template: https://nextjournal.com/spdegabrielle/Racket-template8.17?version=latest
-
-* Racket 7.5 template  <https://nextjournal.com/nextjournal/racket-template> to get started with Racket
-* Racket 7.5 environment https://nextjournal.com/nextjournal/racket-environment
 
 ## [WeScheme](https://www.wescheme.org/) 
 
@@ -68,13 +43,22 @@ WeScheme good for an introductory class; there are almost no visible differences
 
 https://www.wescheme.org/
 
-## [Try it online!](https://tio.run/)
-
-Racket 6.8 (24 Jan 2017) 
-[Racket example](https://tio.run/##XUzNCsIwDL73KSJekpMTnyhr4yirHYsV5tPXrA4pBpLw/Sr7WUqt58R5Am3IOVRZX1HlIC6TZFEui5JpQe4xC2wwdAgZRnKA7TylnEy/UWfwxv9qAM3WjaUx8WMM9gnwHSUFuBL9ub78Rq3X0761fgA)
 
 
+## Other
+* Compiler Explorer https://godbolt.org
+  * [Racket example](https://godbolt.org/z/q7f93fMW7)
+* Nextjournal Racket 8.17 cs environment: https://nextjournal.com/spdegabrielle/racket-environment-817-cs?token=SoKqC7zkWQKkUZDVQpkDq5
+* Nextjournal Racket 8.17 cs template: https://nextjournal.com/spdegabrielle/Racket-template8.17?version=latest
+* DrRacket on RollApp https://www.rollapp.com/app/drracket 8.6
+* JDoodle https://www.jdoodle.com/execute-racket-online/ 8.3
+* Nextjournal Racket 7.5 template  <https://nextjournal.com/nextjournal/racket-template> to get started with Racket
+* nextjournalRacket 7.5 environment https://nextjournal.com/nextjournal/racket-environment
+* Try it online! https://tio.run/#racket Racket 6.8 (24 Jan 2017) 
+  * [Racket example](https://tio.run/##XUzNCsIwDL73KSJekpMTnyhr4yirHYsV5tPXrA4pBpLw/Sr7WUqt58R5Am3IOVRZX1HlIC6TZFEui5JpQe4xC2wwdAgZRnKA7TylnEy/UWfwxv9qAM3WjaUx8WMM9gnwHSUFuBL9ub78Rq3X0761fgA)
 
-## Try Racket
+
+
+## Archived
 
 Archived project https://github.com/Bogdanp/try-racket
