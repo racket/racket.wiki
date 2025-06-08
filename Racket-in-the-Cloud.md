@@ -60,16 +60,6 @@ JDoodle is text-only. The designation of "interactive mode" means the text you t
 
 https://www.jdoodle.com/execute-racket-online/
 
-## Glitch online IDE
-
-Glitch is an online IDE. While Racket isn't an officially supported language it can run Racket on the backend.
-
-e.g. https://glitch.com/~rantstack
-
-You include an installation of Racket into your setup step and then your program runs the web connection to be visible.
-
-Glitch.com -> RantStack source code image so you can see what is involved in setting up your own server in Racket.
-see example <https://glitch.com/~rantstack> (includes a console)
 
 ## Nextjournal
 
