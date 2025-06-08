@@ -14,7 +14,7 @@ You can also use Racket in a variety of online environments:
 
 * Nextjournal Racket 8.17 cs environment: https://nextjournal.com/spdegabrielle/racket-environment-817-cs?token=SoKqC7zkWQKkUZDVQpkDq5
 * Nextjournal Racket 8.17 cs template: https://nextjournal.com/spdegabrielle/Racket-template8.17?version=latest
-* IRacket Jupyter notebook on free AWS instances https://github.com/pschmied/studio-lab-examples/tree/main/custom-environments/racket-lang) (installs Racket, the IRacket Jupyter kernel, and some dependencies in a mostly sandboxed Conda environment.) for more details see [the Racket Discourse thread](https://racket.discourse.group/t/running-racket-in-the-cloud/878/4).
+* IRacket (8.9) Jupyter notebook on free AWS instances https://github.com/pschmied/studio-lab-examples/tree/main/custom-environments/racket-lang) (installs Racket, the IRacket Jupyter kernel, and some dependencies in a mostly sandboxed Conda environment.) for more details see [the Racket Discourse thread](https://racket.discourse.group/t/running-racket-in-the-cloud/878/4).
 * Nextjournal Racket 7.5 template  <https://nextjournal.com/nextjournal/racket-template> to get started with Racket
 * nextjournalRacket 7.5 environment https://nextjournal.com/nextjournal/racket-environment
 
