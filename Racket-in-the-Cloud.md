@@ -48,17 +48,8 @@ Supports rendering images in the output.
 
 Uncheck the "Submit as text only" box to see the output.
 
-## [DrRacket on RollApp](https://www.rollapp.com/app/drracket) 
-
-DrRacket on RollApp application virtualization service. (free to try)
-
-note: free mode does not provide a method to save files. 
-
-## JDoodle
-
-JDoodle is text-only. The designation of "interactive mode" means the text you type is provided to your program on the standard input.
-
-https://www.jdoodle.com/execute-racket-online/
+* DrRacket on RollApp https://www.rollapp.com/app/drracket 8.6
+* JDoodle https://www.jdoodle.com/execute-racket-online/ 8.3
 
 
 ## Nextjournal
