@@ -17,7 +17,8 @@ The [getting-started](https://docs.racket-lang.org/getting-started/index.html) g
 IDE/Editor: 
 * DrRacket IDE (included in Racket installer)
 * Emacs: [Racket Mode](https://www.racket-mode.com) 
-* [[Vim, VSC, Neovim, and many others|IDE's and text editors]]
+* [Vim](https://docs.racket-lang.org/guide/Vim.html)
+* [[IDEs and text editors]]
 
 Environment:
 * [[Configure Command Line for Racket]]: set your PATH environment variable so you can use
