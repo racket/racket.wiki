@@ -21,7 +21,7 @@ And a web ui https://r16.eutro.dev/ (in testing)
 To get started: `!rkt help` in the [Racket Discord `#bots` channel](https://discord.gg/2TQbR2Sgs8). https://discord.gg/2TQbR2Sgs8
 
 
-## [RacketScript Playground http://racketscript.org
+## RacketScript Playground http://racketscript.org
 
  * https://github.com/racketscript/racketscript
  * http://play.racketscript.org
