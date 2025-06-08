@@ -14,22 +14,18 @@ The [getting-started](https://docs.racket-lang.org/getting-started/index.html) g
 
 ## Configuring your environment/editor
 
-IDE/Editor: 
+* [[IDEs and text editors]]
 * [DrRacket IDE](https://docs.racket-lang.org/drracket/index.html) (included in Racket installer)
-* Emacs https://docs.racket-lang.org/guide/Emacs.html 
-  * [Racket Mode](https://www.racket-mode.com) 
+* Emacs https://docs.racket-lang.org/guide/Emacs.html [Racket Mode](https://www.racket-mode.com) is recommended
 * [Vim](https://docs.racket-lang.org/guide/Vim.html)
-* VSCode - The [Magic Racket](https://marketplace.visualstudio.com/items?itemName=evzen-wybitul.magic-racket) extension provides Racket support including REPL integration and syntax highlighting in Visual Studio Code. https://github.com/Eugleo/magic-racket
-
-[[IDEs and text editors]]
+* VSCode [Magic Racket](https://marketplace.visualstudio.com/items?itemName=evzen-wybitul.magic-racket) extension is recommended
+* A Language Server is also available https://github.com/jeapostrophe/racket-langserver
 
 Environment:
 * [[Configure Command Line for Racket]]: set your PATH environment variable so you can use
   *  [`raco`](https://docs.racket-lang.org/raco/index.html) and other Racket command line tools (e.g. `scribble` & `slideshow`)
 
 Once configured you can install any packages you need from the command line
-
-
 
 ## First tasks 
 There are various tasks you can attempt to learn Racket; 
