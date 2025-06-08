@@ -3,7 +3,7 @@ Racket is supported by a number of IDE's and text editors.
 
 * [DrRacket](http://docs.racket-lang.org/drracket/index.html) is a graphical IDE.
 * [Emacs](https://docs.racket-lang.org/guide/Emacs.html) support including [**Racket Mode**](https://racket-mode.com)
-* [Vim(docs)](https://docs.racket-lang.org/guide/Vim.html) [[Vim]]
+* [Vim(docs)](https://docs.racket-lang.org/guide/Vim.html) 
 * **[Interactive evaluation for Neovim](https://github.com/Olical/conjure/wiki/Quick-start:-Racket-(stdio))**
 * [Racket for Visual Studio Code](https://marketplace.visualstudio.com/search?term=Racket&target=VSCode&category=Programming%20Languages&sortBy=Relevance) (search)
   * [Magic Racket](https://github.com/Eugleo/magic-racket)
