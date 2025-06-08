@@ -63,8 +63,8 @@ https://www.jdoodle.com/execute-racket-online/
 
 ## Nextjournal
 
-* Racket 8.4 cs template: https://nextjournal.com/spdegabrielle/racket-84-template?token=SWEUZkDLstVUWWgDVZzVBo
-* Racket 8.4 environment: https://nextjournal.com/spdegabrielle/racket-environment-8.4-cs?token=Abw64KkjqGYpmsUiMevhUg
+* Racket 8.17 cs environment: https://nextjournal.com/spdegabrielle/racket-environment-817-cs?token=SoKqC7zkWQKkUZDVQpkDq5
+* Racket 8.17 cs template: https://nextjournal.com/spdegabrielle/Racket-template8.17?version=latest
 
 * Racket 7.5 template  <https://nextjournal.com/nextjournal/racket-template> to get started with Racket
 * Racket 7.5 environment https://nextjournal.com/nextjournal/racket-environment
@@ -77,11 +77,12 @@ WeScheme good for an introductory class; there are almost no visible differences
 
 https://www.wescheme.org/
 
-## Try it online!
+## [Try it online!](https://tio.run/)
 
+Racket 6.8 (24 Jan 2017) 
 [Racket example](https://tio.run/##XUzNCsIwDL73KSJekpMTnyhr4yirHYsV5tPXrA4pBpLw/Sr7WUqt58R5Am3IOVRZX1HlIC6TZFEui5JpQe4xC2wwdAgZRnKA7TylnEy/UWfwxv9qAM3WjaUx8WMM9gnwHSUFuBL9ub78Rq3X0761fgA)
 
-https://tio.run/
+
 
 ## Try Racket
 
