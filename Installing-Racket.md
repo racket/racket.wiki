@@ -1,4 +1,4 @@
-We provide installers for the latest Racket Distribution(8.7) at <https://download.racket-lang.org>
+We provide installers for the latest Racket Distribution at <https://download.racket-lang.org>
 
 If you prefer to use your package manager, we will endeavour to provide installation instructions below
 
@@ -6,7 +6,7 @@ Distribution descriptions:
 * [Racket Distribution](https://github.com/racket/racket/wiki/Racket-Distribution)
 * [Minimal Racket Distribution](https://github.com/racket/racket/wiki/Minimal-Racket-Distribution)
 
-Note: Minimal Racket is probably not the right choice if you are new to Racket.
+**Note: Minimal Racket is probably not the right choice if you are new to Racket.**
 
 ****
 
