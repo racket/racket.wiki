@@ -46,8 +46,9 @@ To install the following scripts, you have 2 options:
 * [fmt](https://gist.github.com/Metaxal/f45ea1a893a1bdedaadbeafd11144e3d): Reformat (and not just reindent). Requires [fmt](https://github.com/sorawee/fmt) (`raco pkg install fmt`)
 * [Rectangle selection](https://gist.github.com/Metaxal/5860b23973b99aac247ed998136a0fd4): Select text in DrRacket as a rectangle. Useful to copy/delete some columns of a table for example ([explanatory pictures](https://gist.github.com/Metaxal/5860b23973b99aac247ed998136a0fd4?permalink_comment_id=4328588#gistcomment-4328588))
 * [Remove trailing spaces on save](https://gist.github.com/Metaxal/2628c2d4909cee135e5f6dd8254602a0). Requires Racket 8.10.3 (quickscript hooks).
-* [Newline, keep comments](https://gist.github.com/Metaxal/0b1dd0176f9d4700e68a14eba1ceff2a)
-* [Just one space](https://gist.github.com/sogaiu/4a33ab18ef707fba9f60367bd767d9bb) - Emulation of Emacs' `just-one-space` command
+* [Newline, keep comments](https://gist.github.com/Metaxal/0b1dd0176f9d4700e68a14eba1ceff2a) Press Ctrl-Enter to move code to the right of the cursor but not line comments to the next line
+* [Just one space](https://gist.github.com/sogaiu/4a33ab18ef707fba9f60367bd767d9bb) - Emulation of Emacs' [just-one-space](https://doc.endlessparentheses.com/Fun/just-one-space.html) command
+* [Exports](https://gist.github.com/Metaxal/b45c16c22ff9986977f47408a01d0c47) - See and navigate exports of the module name under the cursor (e.g., in a `require` line)
 
 * [add yours here] …
 <!--
