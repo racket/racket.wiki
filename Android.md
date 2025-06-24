@@ -9,6 +9,6 @@ Termux installing from source:
 ```bash
 git clone https://github.com/racket/racket --depth=1
 $ cd racket
-$ git branch v8.17
+$ git checkout v8.17
 $ time make in-place
 ```
