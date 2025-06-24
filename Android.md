@@ -1,8 +1,14 @@
 Racket can run on Android using Termux.
 
-```
+```bash
 $ pkg install unstable-repo
 $ pkg install racket
 ```
 
-![racket on android](https://cdn.discordapp.com/attachments/618895179343986688/704801213618847894/Screenshot_20200428-170526_VNC_Viewer2.png)
+Termux installing from source:
+```bash
+git clone https://github.com/racket/racket --depth=1
+$ cd racket
+$ git branch v8.17
+$ time make in-place
+```
