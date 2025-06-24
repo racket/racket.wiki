@@ -7,7 +7,8 @@ $ pkg install racket
 
 Termux installing from source:
 ```bash
-git clone https://github.com/racket/racket --depth=1
+$ pkg install binutils
+$ git clone https://github.com/racket/racket --depth=1
 $ cd racket
 $ git checkout v8.17
 $ time make in-place
