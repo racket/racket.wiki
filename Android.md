@@ -11,6 +11,6 @@ on your android device, install [termux](https://termux.dev/en/):
 $ pkg install git make clang binutils fontconfig libcairo pango 
 $ git clone https://github.com/racket/racket --depth=1
 $ cd racket
-$ git checkout v8.17
+$ git checkout stable
 $ time make in-place
 ```
