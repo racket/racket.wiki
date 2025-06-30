@@ -32,3 +32,12 @@ $ time make in-place
 $ ./racket/bin/racket
 ```
 The binary will be located at `racket/racket/bin/racket`
+
+# running drracket
+Download the termux-x11 apk(arm64-v8a is the most common android arch): https://github.com/termux/termux-x11/releases/tag/nightly
+
+```
+pkg install gtk
+termux-x11 :1 -xstartup "dbus-launch --exit-with-session drracket"
+```
+Switch to the termux-x11 app and it should be running
