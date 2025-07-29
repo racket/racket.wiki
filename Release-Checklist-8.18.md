@@ -104,41 +104,6 @@ For one-time items such as blockers, it probably makes sense to check them off u
    raco test .
    ```
 
-  - [ ] Contracts Tests:
-   ```
-   env PLT_RUN_UNRELIABLE_TESTS=timing racket -l tests/racket/contract/all
-   racket -l tests/racket/contract-stress-argmin
-   racket -l tests/racket/contract-stress-take-right
-   ```
-
-  - [ ] Teachpacks Tests: image tests
-   ```
-   racket -l 2htdp/tests/bitmap-as-image-in-universe
-   racket -l 2htdp/tests/image-equality-performance-htdp
-   racket -l 2htdp/tests/image-equality-performance
-   racket -l 2htdp/tests/image-too-large
-   racket -l 2htdp/tests/test-image
-   ```
-
-  - [ ] PLaneT Tests: 
-   ```
-   # (the output of these tests is hard to read)
-   raco test -l tests/planet/run-all
-   ```
-   
-   - [ ] Redex Tests:
-   ```
-   racket -l redex/tests/run-tests
-   # the results of color-tests require interpretation (and clicking)
-   racket -l redex/tests/color-test
-   ```
-
-  - [ ] Pict Tests. Uncomment the tests disabled [here](https://github.com/racket/pict/commit/eec716eabe1018226cb674f672388f1f709c6423) then
-
-    ```
-    raco test -p pict pict-lib pict-doc pict-test
-    ```
-
   - [ ] Release tests for the Windows release:
     + [ ] Test that the "Minimal Racket" source release compiles fine on x86 windows; follow the instructions in `src/README`.
     + [ ] Test that the "Racket" source release compiles fine on x86 windows; follow the instructions in `src/README`.
