@@ -111,7 +111,6 @@ For one-time items such as blockers, it probably makes sense to check them off u
    racket -l tests/racket/contract-stress-take-right
    ```
 
-  - [ ] Games Tests: play a bunch of games (not automated)
   - [ ] Teachpacks Tests: image tests
    ```
    racket -l 2htdp/tests/bitmap-as-image-in-universe
@@ -144,7 +143,6 @@ For one-time items such as blockers, it probably makes sense to check them off u
     + [ ] Test that the "Minimal Racket" source release compiles fine on x86 windows; follow the instructions in `src/README`.
     + [ ] Test that the "Racket" source release compiles fine on x86 windows; follow the instructions in `src/README`.
     + [ ] Test that all the x86 binary installers for work.
-    + [ ] Test that all the arm binary installers for work.
 
   - [ ] Mac OS release tests
     + [ ] Test that the binary installer for 32-bit macOS works (install, start DrRacket)
