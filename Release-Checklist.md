@@ -287,7 +287,7 @@ For one-time items such as blockers, it probably makes sense to check them off u
     + [ ] Test that a randomly chosen `racket` source release compiles on linux
           Hint:
     ```
-          ../configure --prefix=/tmp/rkttmp/racket --enable-bc --enable-cs
+          ../configure --enable-bc --enable-cs
           make cs
           PLT_SETUP_OPTIONS="-j 1" make install-cs
           make bc
