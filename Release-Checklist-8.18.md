@@ -14,9 +14,6 @@ For one-time items such as blockers, it probably makes sense to check them off u
 # Testing
 
 * [ ] {Robby Findler <robby@cs.northwestern.edu>}
-  - [ ] Release tests for the Windows release:
-    + [ ] Test that the "Minimal Racket" source release compiles fine on x86 windows; follow the instructions in `src/README`.
-
   - [ ] Mac OS release tests
     + [ ] Test that the binary installer for 32-bit macOS works (install, start DrRacket)
 
