@@ -178,7 +178,7 @@ For one-time items such as blockers, it probably makes sense to check them off u
     + [ ] Test that all the arm binary installers for work.
 
   - [ ] Mac OS release tests
-    + [ ] Test that the binary installer for 32-bit macOS works (copy the dmg contents, run `raco pkg install -i drracket`, start DrRacket)
+    + [ ] (first release of the year only) Test that the binary installer for 32-bit macOS works (copy the dmg contents, run `raco pkg install -i drracket`, start DrRacket)
 
 * [ ] {Sam Tobin-Hochstadt <samth@ccs.neu.edu>}
   - [ ] Match Tests:
