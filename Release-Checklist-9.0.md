@@ -37,12 +37,6 @@ For one-time items such as blockers, it probably makes sense to check them off u
    raco test -l tests/planet/run-all
    ```
 
-  - [ ] Pict Tests. Uncomment the tests disabled [here](https://github.com/racket/pict/commit/eec716eabe1018226cb674f672388f1f709c6423) then
-
-    ```
-    raco test -p pict pict-lib pict-doc pict-test
-    ```
-
   - [ ] Release tests for the Windows release:
     + [ ] Test that the "Minimal Racket" source release compiles fine on x86 windows; follow the instructions in `src/README`.
     + [ ] Test that the "Minimal Racket" source release compiles fine on arm windows; follow the instructions in `src/README`.
@@ -51,8 +45,6 @@ For one-time items such as blockers, it probably makes sense to check them off u
     + [ ] Test that all the x86 binary installers for work.
     + [ ] Test that all the arm binary installers for work.
 
-  - [ ] Mac OS release tests
-    + [ ] (first release of the year only) Test that the binary installer for 32-bit macOS works (copy the dmg contents, run `raco pkg install -i drracket`, start DrRacket)
 
 * [ ] {Sam Tobin-Hochstadt <samth@ccs.neu.edu>}
   - [ ] Match Tests:
