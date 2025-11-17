@@ -144,33 +144,7 @@ For one-time items such as blockers, it probably makes sense to check them off u
           then start racket) [FIXME: is this enough?]
     + [ ] Test that a binary installer for linux works in unix-style mode
           (install then start racket) [FIXME: is this enough?]
-  - [ ] Release tests for the Mac OS release:
-    + [ ] On MacOS: Build from sources using the minimal distribution. First thing is
-      to delete existing libraries you have for the test version, they will otherwise collide.
-      ```
-      rm -r ~/Library/Racket/8.90/
-      cd src
-      mkdir build
-      cd build
-      ../configure
-      make
-      make install
-      cd ../..
-      ```
-
-      then
-
-      ```
-      ./bin/raco pkg install --auto -i racket-lib
-      ./bin/raco pkg install --auto -i main-distribution
-      ```
-      
-      (Why not just test the full source release? 
-          "The problem is that when packages are already included in a source
-          bundle, then it doesn't include the right versions of packages that
-          have to be platform-specific, such as the one that supplies
-          "libintl.9.dylib".)
-    + [ ] Test that every binary installer other than the 32-bit one for MacOS works (install, start DrRacket)
+      + [ ] Test that every binary installer other than the 32-bit one for MacOS works (install, start DrRacket)
   - [ ] FrTime Tests (in frtime/demos) *set language level to frtime before running*
     + [ ] Test that expressions with time-varying values (e.g., `seconds`,
         `(build-list (modulo seconds 10) identity)`) render and update as
@@ -197,12 +171,4 @@ For one-time items such as blockers, it probably makes sense to check them off u
     raco test -l tests/stepper/automatic-tests.rkt
     ```
 
-* [X] {Mike Sperber <sperber@deinprogramm.de>}
-  - [X] DMdA Tests
-    [Test properties](https://gist.github.com/mikesperber/51851dc0540307721c24),
-    [World teachpack](https://gist.github.com/mikesperber/84273cd5d097edf1cf0f)
-  - [X] Stepper Tests
-    [Check format of lists, records](https://gist.github.com/mikesperber/47b614c59930c2fbc7f1)
-  - [X] Signature Tests
-    [Test signatures](https://gist.github.com/mikesperber/1ba48601a944ecb38309)
 
