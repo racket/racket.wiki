@@ -5,17 +5,7 @@ For one-time items such as blockers, it probably makes sense to check them off u
 
 # History Updates
 
-
-* [ ] {Sam Tobin-Hochstadt <samth@ccs.neu.edu>}
-  - [ ] Typed Racket Updates: update HISTORY
-      (updates should show `v9.0` as the most current version; include
-      the text "merge" in the commit message, or tell me if there 
-      are no such changes.)
-
-
 # Testing
-
-* [ ] {Blockers}
 
 * [ ] {Robby Findler <robby@cs.northwestern.edu>}
 
