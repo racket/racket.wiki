@@ -6,11 +6,3 @@ For one-time items such as blockers, it probably makes sense to check them off u
 # History Updates
 
 # Testing
-
-* [ ] {Robby Findler <robby@cs.northwestern.edu>}
-
-  - [ ] PLaneT Tests: 
-   ```
-   # (the output of these tests is hard to read)
-   raco test -l tests/planet/run-all
-   ```
