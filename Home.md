@@ -19,7 +19,7 @@ The [Racket Distribution](https://download.racket-lang.org) includes the Racket 
 * [Racket cookbooks](https://github.com/Racket-Cookbooks) for Plot, GUI, Slideshow & Scribble recipes 
 * [[Implementations]]
 * [[Installing Racket]]
-* Distribution description for maintainers hosting Racket distributions in package respositories:
+* Distribution description for maintainers hosting Racket distributions in package repositories:
   * [[Racket Distribution]]
   * [[Minimal Racket Distribution]]
 * [Use­ful Rack­et pack­ages for web de­v­elopment](https://serverracket.com/useful-packages/)
