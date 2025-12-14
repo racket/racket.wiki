@@ -9,6 +9,7 @@ DrRacket can be customised;
 3. [DrRacket Plugins](https://docs.racket-lang.org/tools/) - this is how many of the powerful tools included in DrRacket are created; e.g. macro-stepper and Quickscript.
 
 There are many more DrRacket plugins in the in the [official package catalog](https://pkgs.racket-lang.org) and you can install them either from the graphical package manager in DrRacket or the command-line.
+* [`drracket-cmdline-args`](https://pkgs.racket-lang.org/package/drracket-cmdline-args) - Accessible command-line arguments for DrRacket
 * `drracket-restore-workspace` - Restore workspace for DrRacket
 * `quickscript-extra` - useful Quickscript scripts.
 * `DrRacketTheme` - set the background image for DrRacket  menu: `View` -> `Set Background`
