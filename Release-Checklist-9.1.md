@@ -29,12 +29,6 @@ For one-time items such as blockers, it probably makes sense to check them off u
 # Testing
 
 * [ ] {Blockers}
- 
-* [ ] {Robby Findler <robby@cs.northwestern.edu>}
-
-  - [ ] Release tests for the Windows release:
-    + [ ] Test that all the x86 binary installers for work.
-    + [ ] Test that all the arm binary installers for work.
 
 * [ ] {Sam Tobin-Hochstadt <samth@ccs.neu.edu>}
   - [ ] Match Tests:
