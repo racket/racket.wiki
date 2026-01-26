@@ -32,14 +32,6 @@ For one-time items such as blockers, it probably makes sense to check them off u
  
 * [ ] {Robby Findler <robby@cs.northwestern.edu>}
 
-  - [ ] Games Tests: play a bunch of games (not automated)
-
-  - [ ] Pict Tests. Uncomment the tests disabled [here](https://github.com/racket/pict/commit/eec716eabe1018226cb674f672388f1f709c6423) then
-
-    ```
-    raco test -p pict pict-lib pict-doc pict-test
-    ```
-
   - [ ] Release tests for the Windows release:
     + [ ] Test that the "Minimal Racket" source release compiles fine on x86 windows; follow the instructions in `src/README`.
     + [ ] Test that the "Minimal Racket" source release compiles fine on arm windows; follow the instructions in `src/README`.
