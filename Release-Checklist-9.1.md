@@ -67,10 +67,7 @@ For one-time items such as blockers, it probably makes sense to check them off u
           then start racket) [FIXME: is this enough?]
     + [ ] Test that a binary installer for linux works in unix-style mode
           (install then start racket) [FIXME: is this enough?]
-  - [ ] Release tests for the Mac OS release:
-    + [x] Test that every binary installer other than the 32-bit one for MacOS works (install, start DrRacket) (ARM all done)
-    + [ ] Test the intel binary installers on an Intel machine
-
+ 
 * [ ] {Stephen Chang <stchang@ccs.neu.edu>}
   - [ ] Lazy Racket Tests
     
