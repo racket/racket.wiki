@@ -2,7 +2,7 @@ For one-time items such as blockers, it probably makes sense to check them off u
 
 # Blockers
 
-- [ ] tracking issue : #5487
+- [ ] tracking issue : https://github.com/racket/racket/issues/5487
 
 # History Updates
 
