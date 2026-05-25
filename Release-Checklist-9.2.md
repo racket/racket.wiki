@@ -31,13 +31,8 @@ For one-time items such as blockers, it probably makes sense to check them off u
 * [ ] {Blockers}
 
 * [ ] {John Clements <clements@racket-lang.org>}
-  - [ ] Stepper Tests
-   ```
-   tests/stepper/run-manual-tests.rkt ;; run in DrRacket, ensure that expected failures occur.
-   tests/stepper/manual-tests.txt ;; follow the instructions in this file
-   ```
   - [ ] Linux source build:
-    + [ ] Test that a randomly chosen `racket` source release compiles on linux
+    + [x] Test that a randomly chosen `racket` source release compiles on linux
           Hint:
     ```
           ../configure --enable-bc --enable-cs
