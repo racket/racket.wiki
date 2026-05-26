@@ -31,22 +31,6 @@ For one-time items such as blockers, it probably makes sense to check them off u
 * [ ] {Blockers}
 
 * [ ] {John Clements <clements@racket-lang.org>}
-  - [ ] Linux source build:
-    + [x] Test that a randomly chosen `racket` source release compiles on linux
-          Hint:
-    ```
-          ../configure --enable-bc --enable-cs
-          make cs
-          PLT_SETUP_OPTIONS="-j 1" make install-cs
-          make bc
-          PLT_SETUP_OPTIONS="-j 1" make install-bc
-    ```
-    + [x] Test that a randomly chosen `racket-minimal` source release compiles on linux.
-          Either this or the full build should be the `builtpkgs` bundle (under way)
-    + [ ] Test that every binary installer for linux works in normal mode (install
-          then start racket) [FIXME: is this enough?]
-    + [ ] Test that a binary installer for linux works in unix-style mode
-          (install then start racket) [FIXME: is this enough?]
   - [ ] Release tests for the Mac OS release:
     + [ ] Test that every binary installer other than the 32-bit one for MacOS works (install, start DrRacket)
   - [ ] FrTime Tests (in frtime/demos) *set language level to frtime before running*
@@ -74,13 +58,4 @@ For one-time items such as blockers, it probably makes sense to check them off u
     raco pkg install --skip-installed --auto htdp-test
     raco test -l tests/stepper/automatic-tests.rkt
     ```
-
-* [X] {Mike Sperber <sperber@deinprogramm.de>}
-  - [X] DMdA Tests
-    [Test properties](https://gist.github.com/mikesperber/51851dc0540307721c24),
-    [World teachpack](https://gist.github.com/mikesperber/84273cd5d097edf1cf0f)
-  - [X] Stepper Tests
-    [Check format of lists, records](https://gist.github.com/mikesperber/47b614c59930c2fbc7f1)
-  - [X] Signature Tests
-    [Test signatures](https://gist.github.com/mikesperber/1ba48601a944ecb38309)
 
