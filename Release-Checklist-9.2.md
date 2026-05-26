@@ -41,7 +41,7 @@ For one-time items such as blockers, it probably makes sense to check them off u
           make bc
           PLT_SETUP_OPTIONS="-j 1" make install-bc
     ```
-    + [ ] Test that a randomly chosen `racket-minimal` source release compiles on linux.
+    + [x] Test that a randomly chosen `racket-minimal` source release compiles on linux.
           Either this or the full build should be the `builtpkgs` bundle (under way)
     + [ ] Test that every binary installer for linux works in normal mode (install
           then start racket) [FIXME: is this enough?]
