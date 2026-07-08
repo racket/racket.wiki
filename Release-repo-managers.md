@@ -23,10 +23,10 @@ This page lists the repository managers for packages included in Racket's main d
  - **racket/mzcom**
  - **racket/mzscheme**
  - **racket/parser-tools**
- - **racket/rhombus**
  - **racket/r5rs**
  - **racket/r6rs**
  - **racket/readline**
+ - **racket/raco-cross**
  - **racket/scheme-lib**
  - **racket/scribble**
  - **racket/slideshow**
@@ -165,6 +165,7 @@ This page lists the repository managers for packages included in Racket's main d
  - **racket/racket** is managed by *clements*
  - **racket/racklog** is managed by *jay*
  - **racket/rackunit** is managed by *ryanc*
+ - **racket/raco-cross** is managed by *mflatt*
  - **racket/readline** is managed by *mflatt*
  - **racket/realm** is managed by *clements*
  - **racket/redex** is managed by *robby*
