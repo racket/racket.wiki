@@ -93,11 +93,6 @@ For one-time items such as blockers, it probably makes sense to check them off u
     ```
 
 * [ ] {John Clements <clements@racket-lang.org>}
-  - [ ] Stepper Tests
-   ```
-   tests/stepper/run-manual-tests.rkt ;; run in DrRacket, ensure that expected failures occur.
-   tests/stepper/manual-tests.txt ;; follow the instructions in this file
-   ```
   - [ ] Linux source build:
     + [ ] Test that a randomly chosen `racket` source release compiles on linux
           Hint:
@@ -122,10 +117,6 @@ For one-time items such as blockers, it probably makes sense to check them off u
     + [ ] Test that a sampling of graphical demos (e.g., `analog-clock.rkt`,
         `tetris.rkt`) work as expected, responding to relevant key and mouse
         events and interactions with control widgets.
-  - [ ] Inspect icons
-    ```
-    raco docs icons # then look at them (look for icons, ensure no red error text on the page)
-    ```
 
 * [ ] {Stephen Chang <stchang@ccs.neu.edu>}
   - [ ] Lazy Racket Tests
