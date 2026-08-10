@@ -2,7 +2,7 @@ For one-time items such as blockers, it probably makes sense to check them off u
 
 # Regressions
 
-* [ ] Regression issues at https://github.com/racket/racket/issues/5546
+* [x] Regression issues at https://github.com/racket/racket/issues/5546
 
 # History Updates
 
@@ -14,4 +14,3 @@ For one-time items such as blockers, it probably makes sense to check them off u
 
 # Testing
 
-* [ ] {Blockers}
