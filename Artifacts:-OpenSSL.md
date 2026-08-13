@@ -36,7 +36,9 @@ Idea courtesy of Neil Van Dyke. Control flow suggested by Neil Van Dyke, Robby F
 ```
 
 ***
+## Self Signed Cert Package
 
+There's also the [self signed cert package](https://pkgd.racket-lang.org/pkgn/package/racket-self-signed-cert) to create self-signed certificates. 
 
 ## OpenSSL on Amazon Linux
 
