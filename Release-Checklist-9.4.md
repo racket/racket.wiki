@@ -99,7 +99,7 @@ For one-time items such as blockers, it probably makes sense to check them off u
    tests/stepper/manual-tests.txt ;; follow the instructions in this file
    ```
   - [ ] Linux source build:
-    + [ ] Test that a randomly chosen `racket` source release compiles on linux
+    + [x] Test that a randomly chosen `racket` source release compiles on linux
           Hint:
     ```
           ../configure --enable-bc --enable-cs
