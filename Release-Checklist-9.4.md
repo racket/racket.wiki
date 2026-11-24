@@ -99,18 +99,7 @@ For one-time items such as blockers, it probably makes sense to check them off u
    tests/stepper/manual-tests.txt ;; follow the instructions in this file
    ```
   - [ ] Linux source build:
-    + [x] Test that a randomly chosen `racket` source release compiles on linux
-          Hint:
-    ```
-          ../configure --enable-bc --enable-cs
-          make cs
-          PLT_SETUP_OPTIONS="-j 1" make install-cs
-          make bc
-          PLT_SETUP_OPTIONS="-j 1" make install-bc
-    ```
-    + [ ] Test that a randomly chosen `racket-minimal` source release compiles on linux.
-          Either this or the full build should be the `builtpkgs` bundle 
-    + [ ] Test that every binary installer for linux works in normal mode (install
+     + [ ] Test that every binary installer for linux works in normal mode (install
           then start racket) [FIXME: is this enough?]
     + [ ] Test that a binary installer for linux works in unix-style mode
           (install then start racket) [FIXME: is this enough?]
