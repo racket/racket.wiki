@@ -325,7 +325,8 @@ For one-time items such as blockers, it probably makes sense to check them off u
           bundle, then it doesn't include the right versions of packages that
           have to be platform-specific, such as the one that supplies
           "libintl.9.dylib".)
-    + [ ] Test that every binary installer other than the 32-bit one for MacOS works (install, start DrRacket)
+     + [ ] Test that every aarch64 binary installer works (install, start DrRacket)
+     + [ ] Test Intel binary installer (install, start DrRacket)
   - [ ] FrTime Tests (in frtime/demos) *set language level to frtime before running*
     + [ ] Test that expressions with time-varying values (e.g., `seconds`,
         `(build-list (modulo seconds 10) identity)`) render and update as
