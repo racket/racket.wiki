@@ -99,12 +99,9 @@ For one-time items such as blockers, it probably makes sense to check them off u
    tests/stepper/manual-tests.txt ;; follow the instructions in this file
    ```
   - [ ] Linux source build:
-     + [ ] Test that every binary installer for linux works in normal mode (install
-          then start racket) [FIXME: is this enough?]
     + [ ] Test that a binary installer for linux works in unix-style mode
           (install then start racket) [FIXME: is this enough?]
   - [ ] Release tests for the Mac OS release:
-      + [x] Test that every aarch64 binary installer works (install, start DrRacket)
       + [ ] Test Intel binary installer (install, start DrRacket)
   - [ ] FrTime Tests (in frtime/demos) *set language level to frtime before running*
     + [ ] Test that expressions with time-varying values (e.g., `seconds`,
