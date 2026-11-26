@@ -41,11 +41,6 @@ For one-time items such as blockers, it probably makes sense to check them off u
    racket -l redex/tests/color-test
    ```
 
-  - [ ] Pict Tests. Uncomment the tests disabled [here](https://github.com/racket/pict/commit/eec716eabe1018226cb674f672388f1f709c6423) then
-
-    ```
-    raco test -p pict pict-lib pict-doc pict-test
-    ```
 
 
 * [ ] {Sam Tobin-Hochstadt <samth@ccs.neu.edu>}
