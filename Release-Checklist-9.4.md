@@ -31,16 +31,7 @@ For one-time items such as blockers, it probably makes sense to check them off u
 * [ ] {Robby Findler <robby@cs.northwestern.edu>}
 
 
-
   - [ ] Games Tests: play a bunch of games (not automated)
-
-   - [ ] Redex Tests:
-   ```
-   racket -l redex/tests/run-tests
-   # the results of color-tests require interpretation (and clicking)
-   racket -l redex/tests/color-test
-   ```
-
 
 
 * [ ] {Sam Tobin-Hochstadt <samth@ccs.neu.edu>}
