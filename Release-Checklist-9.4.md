@@ -28,12 +28,6 @@ For one-time items such as blockers, it probably makes sense to check them off u
 
 * [ ] {Blockers}
 
-* [ ] {Robby Findler <robby@cs.northwestern.edu>}
-
-
-  - [ ] Games Tests: play a bunch of games (not automated)
-
-
 * [ ] {Sam Tobin-Hochstadt <samth@ccs.neu.edu>}
   - [ ] Match Tests:
   ```
