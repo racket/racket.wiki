@@ -47,7 +47,6 @@ For one-time items such as blockers, it probably makes sense to check them off u
     raco test -p pict pict-lib pict-doc pict-test
     ```
 
--i drracket`, start DrRacket)
 
 * [ ] {Sam Tobin-Hochstadt <samth@ccs.neu.edu>}
   - [ ] Match Tests:
