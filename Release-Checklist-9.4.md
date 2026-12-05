@@ -55,12 +55,6 @@ For one-time items such as blockers, it probably makes sense to check them off u
     raco test -c eopl/tests
     ```
 
-* [ ] {John Clements <clements@racket-lang.org>}
-  - [ ] Stepper Tests
-   ```
-   tests/stepper/run-manual-tests.rkt ;; run in DrRacket, ensure that expected failures occur.
-   tests/stepper/manual-tests.txt ;; follow the instructions in this file
-   ```
 
 * [ ] {Jay McCarthy <jay.mccarthy@gmail.com>}
   - [ ] Web Server Tests
